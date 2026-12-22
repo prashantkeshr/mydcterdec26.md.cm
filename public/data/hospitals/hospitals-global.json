@@ -1,0 +1,458 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-dxb-gh",
+   "slug": "demo-gulf-horizon-hospital",
+   "name": "Demo Gulf Horizon Hospital",
+   "category": "multispecialty",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Gulf Horizon Hospital is a fictional demonstration multispecialty hospital in Dubai. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Dubai",
+    "cityId": "dubai",
+    "stateId": "ae-dubai",
+    "countryId": "united-arab-emirates",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "cardiology",
+    "orthopaedics",
+    "neurology",
+    "gynaecology",
+    "dermatology",
+    "general-medicine"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Intensive care",
+    "Diagnostic imaging",
+    "Laboratory services",
+    "Pharmacy",
+    "Emergency department"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-auh-os",
+   "slug": "demo-oasis-specialty-hospital",
+   "name": "Demo Oasis Specialty Hospital",
+   "category": "specialty",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Oasis Specialty Hospital is a fictional demonstration specialty hospital in Abu Dhabi. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Abu Dhabi",
+    "cityId": "abu-dhabi",
+    "stateId": "ae-abu-dhabi",
+    "countryId": "united-arab-emirates",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 24.4539,
+    "lng": 54.3773,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "oncology",
+    "gastroenterology",
+    "endocrinology"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Day-care procedures",
+    "Specialised diagnostics",
+    "Inpatient care"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-lon-th",
+   "slug": "demo-thameside-clinic",
+   "name": "Demo Thameside Clinic",
+   "category": "clinic",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Thameside Clinic is a fictional demonstration clinic in London. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, London",
+    "cityId": "london",
+    "stateId": "gb-england",
+    "countryId": "united-kingdom",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "gynaecology",
+    "ophthalmology",
+    "general-medicine"
+   ],
+   "facilities": [
+    "Consultation rooms",
+    "Basic diagnostics",
+    "Vaccination services"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-nyc-hm",
+   "slug": "demo-hudson-medical-institute",
+   "name": "Demo Hudson Medical Institute",
+   "category": "institution",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Hudson Medical Institute is a fictional demonstration medical institution in New York City. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, New York City",
+    "cityId": "new-york-city",
+    "stateId": "us-new-york",
+    "countryId": "united-states",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 40.7128,
+    "lng": -74.006,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "neurology",
+    "paediatrics",
+    "oncology",
+    "cardiology"
+   ],
+   "facilities": [
+    "Teaching hospital",
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Research programmes"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-hou-ls",
+   "slug": "demo-lone-star-heart-hospital",
+   "name": "Demo Lone Star Heart Hospital",
+   "category": "specialty",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Lone Star Heart Hospital is a fictional demonstration specialty hospital in Houston. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Houston",
+    "cityId": "houston",
+    "stateId": "us-texas",
+    "countryId": "united-states",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "cardiology"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Day-care procedures",
+    "Specialised diagnostics",
+    "Inpatient care"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-sin-lc",
+   "slug": "demo-lion-city-multispecialty-hospital",
+   "name": "Demo Lion City Multispecialty Hospital",
+   "category": "multispecialty",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Lion City Multispecialty Hospital is a fictional demonstration multispecialty hospital in Singapore. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Singapore",
+    "cityId": "singapore",
+    "stateId": null,
+    "countryId": "singapore",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "dermatology",
+    "gastroenterology",
+    "cardiology",
+    "oncology",
+    "general-medicine"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Intensive care",
+    "Diagnostic imaging",
+    "Laboratory services",
+    "Pharmacy",
+    "Emergency department"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-bkk-cp",
+   "slug": "demo-chao-phraya-international-hospital",
+   "name": "Demo Chao Phraya International Hospital",
+   "category": "multispecialty",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Chao Phraya International Hospital is a fictional demonstration multispecialty hospital in Bangkok. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Bangkok",
+    "cityId": "bangkok",
+    "stateId": "th-bangkok",
+    "countryId": "thailand",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "orthopaedics",
+    "cardiology",
+    "dermatology",
+    "general-medicine"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Intensive care",
+    "Diagnostic imaging",
+    "Laboratory services",
+    "Pharmacy",
+    "Emergency department"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-ber-su",
+   "slug": "demo-spree-university-hospital",
+   "name": "Demo Spree University Hospital",
+   "category": "institution",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Spree University Hospital is a fictional demonstration medical institution in Berlin. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Berlin",
+    "cityId": "berlin",
+    "stateId": "de-berlin",
+    "countryId": "germany",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 52.52,
+    "lng": 13.405,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "psychiatry",
+    "neurology",
+    "oncology"
+   ],
+   "facilities": [
+    "Teaching hospital",
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Research programmes"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-muc-io",
+   "slug": "demo-isar-orthopaedic-centre",
+   "name": "Demo Isar Orthopaedic Centre",
+   "category": "specialty",
+   "partition": "global",
+   "isDemo": true,
+   "overview": "Demo Isar Orthopaedic Centre is a fictional demonstration specialty hospital in Munich. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Munich",
+    "cityId": "munich",
+    "stateId": "de-bavaria",
+    "countryId": "germany",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 48.1351,
+    "lng": 11.582,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "orthopaedics",
+    "rheumatology"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Day-care procedures",
+    "Specialised diagnostics",
+    "Inpatient care"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "asia",
+   "slug": "asia",
+   "name": "Asia"
+  },
+  {
+   "id": "europe",
+   "slug": "europe",
+   "name": "Europe"
+  },
+  {
+   "id": "north-america",
+   "slug": "north-america",
+   "name": "North America"
+  },
+  {
+   "id": "africa",
+   "slug": "africa",
+   "name": "Africa"
+  },
+  {
+   "id": "south-america",
+   "slug": "south-america",
+   "name": "South America"
+  },
+  {
+   "id": "oceania",
+   "slug": "oceania",
+   "name": "Oceania"
+  }
+ ]
+}

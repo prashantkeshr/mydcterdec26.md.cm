@@ -1,0 +1,115 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "india",
+   "slug": "india",
+   "name": "India",
+   "continentId": "asia",
+   "iso2": "IN",
+   "subdivisionLabel": "State / Union Territory",
+   "summary": "A large and varied healthcare landscape with major referral hospitals in its metropolitan cities.",
+   "medicalNotes": [
+    "Doctors are generally registered with a state medical council and the National Medical Commission.",
+    "Confirm the registration status of any doctor directly with the relevant council before relying on a profile."
+   ],
+   "regulators": [
+    "National Medical Commission",
+    "State medical councils"
+   ]
+  },
+  {
+   "id": "united-arab-emirates",
+   "slug": "united-arab-emirates",
+   "name": "United Arab Emirates",
+   "continentId": "asia",
+   "iso2": "AE",
+   "subdivisionLabel": "Emirate",
+   "summary": "Healthcare is licensed by emirate-level authorities, with a high concentration of international hospitals.",
+   "medicalNotes": [
+    "Licensing is handled per emirate, so a licence in one emirate does not automatically apply in another."
+   ],
+   "regulators": [
+    "Dubai Health Authority",
+    "Department of Health – Abu Dhabi",
+    "Ministry of Health and Prevention"
+   ]
+  },
+  {
+   "id": "singapore",
+   "slug": "singapore",
+   "name": "Singapore",
+   "continentId": "asia",
+   "iso2": "SG",
+   "subdivisionLabel": null,
+   "summary": "A city-state without a state or province tier. Hospitals and doctors are listed directly under the city.",
+   "medicalNotes": [
+    "Registered practitioners appear on the public register of the Singapore Medical Council."
+   ],
+   "regulators": [
+    "Singapore Medical Council"
+   ]
+  },
+  {
+   "id": "thailand",
+   "slug": "thailand",
+   "name": "Thailand",
+   "continentId": "asia",
+   "iso2": "TH",
+   "subdivisionLabel": "Province",
+   "summary": "A well-established destination for international patients, with several large private hospitals in Bangkok.",
+   "medicalNotes": [
+    "Doctors practising in Thailand hold a licence from the Medical Council of Thailand."
+   ],
+   "regulators": [
+    "Medical Council of Thailand"
+   ]
+  },
+  {
+   "id": "united-kingdom",
+   "slug": "united-kingdom",
+   "name": "United Kingdom",
+   "continentId": "europe",
+   "iso2": "GB",
+   "subdivisionLabel": "Nation",
+   "summary": "Healthcare is delivered through both the public NHS and a private sector, regulated across the four nations.",
+   "medicalNotes": [
+    "Doctors must be on the General Medical Council register with a licence to practise."
+   ],
+   "regulators": [
+    "General Medical Council"
+   ]
+  },
+  {
+   "id": "germany",
+   "slug": "germany",
+   "name": "Germany",
+   "continentId": "europe",
+   "iso2": "DE",
+   "subdivisionLabel": "State (Bundesland)",
+   "summary": "A federal country where healthcare regulation involves both federal and state bodies.",
+   "medicalNotes": [
+    "Physicians are members of the medical chamber of the state in which they practise."
+   ],
+   "regulators": [
+    "State medical chambers (Landesärztekammern)"
+   ]
+  },
+  {
+   "id": "united-states",
+   "slug": "united-states",
+   "name": "United States",
+   "continentId": "north-america",
+   "iso2": "US",
+   "subdivisionLabel": "State",
+   "summary": "Licensing and board certification are separate: licences are issued by state medical boards.",
+   "medicalNotes": [
+    "A licence is issued per state. Board certification is a separate, voluntary credential."
+   ],
+   "regulators": [
+    "State medical boards",
+    "American Board of Medical Specialties member boards"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "src-demo",
+   "name": "Fictional demonstration data",
+   "type": "demonstration",
+   "status": "active",
+   "licence": "Project-authored",
+   "permittedUse": "Interface demonstration only",
+   "robotsReviewed": null,
+   "notes": "All demonstration doctors and hospitals are fictional."
+  },
+  {
+   "id": "src-medical-registries",
+   "name": "Official medical registries",
+   "type": "registry",
+   "status": "planned",
+   "licence": "Per registry terms",
+   "permittedUse": "Registration checks where the registry permits lookup or data licensing",
+   "robotsReviewed": null,
+   "notes": "Check each registry terms of use and robots.txt before any automated access."
+  },
+  {
+   "id": "src-hospital-sites",
+   "name": "Hospital websites",
+   "type": "hospital-website",
+   "status": "planned",
+   "licence": "Permission required",
+   "permittedUse": "Permitted extraction or manual transcription with attribution",
+   "robotsReviewed": null,
+   "notes": "Respect robots.txt, copyright and image licences."
+  },
+  {
+   "id": "src-orcid",
+   "name": "ORCID",
+   "type": "academic",
+   "status": "planned",
+   "licence": "ORCID public API terms",
+   "permittedUse": "Public record lookups via the official API",
+   "robotsReviewed": null,
+   "notes": "Only link records the doctor has made public."
+  },
+  {
+   "id": "src-pubmed",
+   "name": "PubMed",
+   "type": "academic",
+   "status": "planned",
+   "licence": "NCBI E-utilities usage policy",
+   "permittedUse": "Publication metadata via E-utilities",
+   "robotsReviewed": null,
+   "notes": "Author name matches are never assumed to be the same person."
+  },
+  {
+   "id": "src-doctor-submitted",
+   "name": "Doctor-submitted profiles",
+   "type": "self-submitted",
+   "status": "planned",
+   "licence": "Granted by the doctor",
+   "permittedUse": "As consented by the submitting doctor",
+   "robotsReviewed": null,
+   "notes": "Marked doctor-claimed only after identity checks."
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "version": 1,
+ "categories": [
+  "Doctor selection",
+  "Hospital selection",
+  "International healthcare",
+  "Specialty guides",
+  "General health"
+ ],
+ "items": [
+  {
+   "id": "how-to-choose-a-doctor",
+   "slug": "how-to-choose-a-doctor",
+   "title": "How to choose a doctor for your condition",
+   "category": "Doctor selection",
+   "summary": "A practical checklist for comparing doctors on training, experience, language and location.",
+   "readMinutes": 5,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "Start with the right specialty",
+     "body": [
+      "Different specialties treat different problems. If you are unsure which applies, a general physician can usually refer you, or you can ask our coordination team to help you narrow it down."
+     ]
+    },
+    {
+     "heading": "Check registration and training",
+     "body": [
+      "Look for the regulator that licenses the doctor in their country and confirm the registration directly with that regulator. Qualifications, residency and fellowship training show how a doctor reached their specialty.",
+      "On this site, each profile states what has and has not been verified."
+     ]
+    },
+    {
+     "heading": "Consider practicalities",
+     "body": [
+      "Consultation language, travel distance, hospital facilities and whether online consultation is offered all affect your experience. Write down your questions before the first visit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "choosing-a-hospital",
+   "slug": "choosing-a-hospital",
+   "title": "What to look at when choosing a hospital",
+   "category": "Hospital selection",
+   "summary": "Departments, facilities, accreditation and how to ask the right questions.",
+   "readMinutes": 5,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "Match the hospital to the need",
+     "body": [
+      "A large multispecialty hospital suits complex or multi-team care. A specialty hospital or clinic can be a better fit for focused, routine needs."
+     ]
+    },
+    {
+     "heading": "Ask about accreditation",
+     "body": [
+      "Accreditation is granted by independent bodies and should be confirmed with the accrediting organisation. We list accreditation only when it has been checked at source."
+     ]
+    },
+    {
+     "heading": "Ask about costs and aftercare",
+     "body": [
+      "Request a written estimate, ask what is included, and ask who to contact after you leave the hospital."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preparing-for-international-treatment",
+   "slug": "preparing-for-international-treatment",
+   "title": "Preparing for medical treatment abroad",
+   "category": "International healthcare",
+   "summary": "Records, visas, language support and follow-up planning for international patients.",
+   "readMinutes": 7,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "Gather your records",
+     "body": [
+      "Bring recent reports, imaging, a medication list and a short summary from your current doctor. Share only what is needed, and only through secure channels."
+     ]
+    },
+    {
+     "heading": "Plan travel and stay",
+     "body": [
+      "Medical visas, travel insurance and accommodation near the hospital need to be arranged well ahead. Rules differ by country, so check official government sources."
+     ]
+    },
+    {
+     "heading": "Plan your follow-up",
+     "body": [
+      "Ask how follow-up care will be coordinated with your doctor at home, and what to do if a complication arises after you return."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "getting-a-second-opinion",
+   "slug": "getting-a-second-opinion",
+   "title": "When and how to get a second opinion",
+   "category": "International healthcare",
+   "summary": "A second opinion can confirm or refine a diagnosis or treatment plan before a major decision.",
+   "readMinutes": 4,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "When it helps",
+     "body": [
+      "Consider a second opinion before major surgery, for a rare or complex diagnosis, or when you are unsure about a recommended treatment."
+     ]
+    },
+    {
+     "heading": "How it works",
+     "body": [
+      "You share your existing reports and questions with a second specialist, who reviews them and gives an independent view. Your own doctor remains central to your care."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "understanding-cardiology",
+   "slug": "understanding-cardiology",
+   "title": "Understanding cardiology: when to see a heart specialist",
+   "category": "Specialty guides",
+   "summary": "What cardiologists do, and the kinds of concerns that lead to a referral.",
+   "readMinutes": 5,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "What a cardiologist does",
+     "body": [
+      "Cardiologists assess and treat conditions of the heart and blood vessels, including high blood pressure, rhythm disorders, coronary disease and heart failure."
+     ]
+    },
+    {
+     "heading": "When to seek care",
+     "body": [
+      "Persistent chest discomfort, unexplained breathlessness or fainting should be assessed promptly by a doctor. In an emergency, contact local emergency services immediately; this website cannot help in emergencies."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "understanding-orthopaedics",
+   "slug": "understanding-orthopaedics",
+   "title": "Understanding orthopaedics: bones, joints and the spine",
+   "category": "Specialty guides",
+   "summary": "How orthopaedic care works, from physiotherapy-led treatment to joint replacement.",
+   "readMinutes": 5,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "A wide field",
+     "body": [
+      "Orthopaedic doctors treat injury and long-term wear in bones, joints, ligaments and the spine. Many problems are managed without surgery."
+     ]
+    },
+    {
+     "heading": "Questions to ask",
+     "body": [
+      "Ask about non-surgical options, expected recovery time, rehabilitation and what outcome is realistic for your situation."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "what-is-teleconsultation",
+   "slug": "what-is-teleconsultation",
+   "title": "What to expect from an online consultation",
+   "category": "General health",
+   "summary": "How video consultations work and what they cannot do.",
+   "readMinutes": 4,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "Good for",
+     "body": [
+      "Follow-up visits, discussing test results and initial advice are often suited to video consultation."
+     ]
+    },
+    {
+     "heading": "Not for",
+     "body": [
+      "Emergencies, and conditions that need a physical examination or tests. Rules for teleconsultation differ between countries, so a doctor may be unable to see patients located in some places."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preventive-health-checkups",
+   "slug": "preventive-health-checkups",
+   "title": "Preventive health check-ups: what they are for",
+   "category": "General health",
+   "summary": "Why check-ups are tailored to age, history and risk rather than being one-size-fits-all.",
+   "readMinutes": 4,
+   "publishedAt": "2026-12-01",
+   "reviewStatus": "editorial-draft",
+   "sections": [
+    {
+     "heading": "Tailored, not generic",
+     "body": [
+      "The right tests depend on your age, family history and current health. A general physician can recommend a suitable schedule."
+     ]
+    },
+    {
+     "heading": "Treat results with care",
+     "body": [
+      "Results should be interpreted by a doctor who knows your history. Do not change medication without medical advice."
+     ]
+    }
+   ]
+  }
+ ]
+}

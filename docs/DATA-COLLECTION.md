@@ -1,0 +1,36 @@
+# Doctor data collection architecture
+
+`src/data-pipeline/index.ts` provides tested building blocks. `npm run pipeline:check` exercises them against the current dataset.
+
+| Stage | Building block | Notes |
+| --- | --- | --- |
+| 1 Source manager | `public/data/sources/data-sources.json` | Each source records type, licence, permitted use, robots review and status. A source is `planned` until its terms are reviewed. |
+| 2 Authorised import | `RawDoctorRecord` + `SourceAttribution` | Every imported record carries `sourceId`, URL, retrieval time and licence. |
+| 3 Extraction and normalisation | `normaliseName`, `normaliseDegree`, `normaliseText` | Deterministic cleanup. AI may help extract text, but its output is a suggestion. |
+| 4 Specialty mapping | `mapSpecialty` | Uses `medical-terminology.json`. Returns confidence and `needsReview`. |
+| 5 Duplicate detection | `assessDuplicate`, `findDuplicateCandidates` | Never merges. Names alone cannot reach "likely-same"; registration number (same authority) or ORCID is required. |
+| 6 Hospital matching | `matchHospital` | Exact normalised match within the city, otherwise "ambiguous" or "none" for review. |
+| 7 Identity resolution | `IdentityKey` + human decision | Uncertain identities stay separate until a reviewer decides. |
+| 8 Verification workflow | `applyVerification` | Requires method, named human checker and timestamp. AI/bots are rejected as checkers. Statuses: unverified, partially-verified, professionally-verified, doctor-claimed. |
+| 9 Image licensing | `canShowPhoto` | A photo is shown only with a credit and licence. Otherwise initials are used. |
+| 10 Update monitoring | `isStale`, `updatedAt`, `verifiedAt` | Re-check on a schedule. Stale records can be flagged in the UI. |
+| 11 JSON export | `exportPartitions` + `validate:data` | Writes partitioned files then validates before publishing. |
+
+## Rules
+
+- Use only authorised APIs, licensed datasets, permitted extraction, or submissions from the doctor.
+- Respect robots.txt, terms of service, copyright and privacy law. Do not scrape restricted sources.
+- Keep source attribution and timestamps for every record. Preserve registration jurisdiction.
+- Do not describe third-party profiles as company partners.
+- Display registration numbers only when appropriate (`numberDisplay: public`).
+- AI may classify and extract. It cannot certify credentials.
+
+## Typical run
+
+1. Add the source to `data-sources.json` and record the licence decision.
+2. Import raw rows into `RawDoctorRecord[]`.
+3. Normalise, map specialties, match hospitals, find duplicate candidates.
+4. A reviewer resolves candidates and low-confidence mappings.
+5. Convert accepted rows to `Doctor` records with `verification.status = "unverified"`.
+6. A human verifies against the regulator or other authority and calls `applyVerification`.
+7. Export partitions and the index, run `npm run validate:data`, deploy.

@@ -1,0 +1,1934 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "d-layla-haddad",
+   "slug": "dr-layla-haddad",
+   "isDemo": true,
+   "name": "Dr. Layla Haddad",
+   "title": "Consultant Cardiology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Haddad practises cardiology, with a focus on interventional cardiology, and is shown here as consulting at Demo Gulf Horizon Hospital in Dubai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--interventional-cardiology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Dubai",
+     "country": "United Arab Emirates",
+     "year": 2000
+    },
+    {
+     "degree": "Board training in Cardiology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United Arab Emirates",
+     "year": 2004
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Cardiology",
+     "institution": "Demo University Hospital",
+     "startYear": 2001,
+     "endYear": 2004
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Interventional Cardiology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2005,
+     "endYear": 2007
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Cardiology",
+     "organisation": "Demo Gulf Horizon Hospital",
+     "hospitalId": "h-dxb-gh",
+     "startYear": 2009,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2004,
+     "endYear": 2009
+    }
+   ],
+   "experienceYears": 17,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Interventional Cardiology",
+    "Hypertension"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Arabic"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-dxb-gh"
+   ],
+   "locations": [
+    {
+     "label": "Demo Gulf Horizon Hospital",
+     "hospitalId": "h-dxb-gh",
+     "address": "Demo address line, Dubai",
+     "cityId": "dubai",
+     "countryId": "united-arab-emirates",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [
+    {
+     "title": "A demonstration abstract on coronary artery disease outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: coronary angiography",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Emirate health authority",
+     "number": null,
+     "jurisdiction": "United Arab Emirates",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-omar-al-farsi",
+   "slug": "dr-omar-al-farsi",
+   "isDemo": true,
+   "name": "Dr. Omar Al-Farsi",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Al-Farsi practises orthopaedics, with a focus on spine surgery and sports medicine, and is shown here as consulting at Demo Gulf Horizon Hospital in Dubai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--spine-surgery",
+    "orthopaedics--sports-medicine"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Dubai",
+     "country": "United Arab Emirates",
+     "year": 1997
+    },
+    {
+     "degree": "Board training in Orthopaedics",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United Arab Emirates",
+     "year": 2001
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Orthopaedics",
+     "institution": "Demo University Hospital",
+     "startYear": 1998,
+     "endYear": 2001
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Spine Surgery",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2002,
+     "endYear": 2004
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Orthopaedics",
+     "organisation": "Demo Gulf Horizon Hospital",
+     "hospitalId": "h-dxb-gh",
+     "startYear": 2006,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2001,
+     "endYear": 2006
+    }
+   ],
+   "experienceYears": 20,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Spine Surgery",
+    "Sports Medicine",
+    "Fractures"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Arabic"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-dxb-gh"
+   ],
+   "locations": [
+    {
+     "label": "Demo Gulf Horizon Hospital",
+     "hospitalId": "h-dxb-gh",
+     "address": "Demo address line, Dubai",
+     "cityId": "dubai",
+     "countryId": "united-arab-emirates",
+     "primary": true
+    }
+   ],
+   "awards": [
+    {
+     "title": "Demonstration recognition award",
+     "year": 2022,
+     "issuer": "Demo Medical Society"
+    }
+   ],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Emirate health authority",
+     "number": null,
+     "jurisdiction": "United Arab Emirates",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-elena-petrova",
+   "slug": "dr-elena-petrova",
+   "isDemo": true,
+   "name": "Dr. Elena Petrova",
+   "title": "Consultant Oncology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Petrova practises oncology, with a focus on medical oncology, and is shown here as consulting at Demo Oasis Specialty Hospital in Abu Dhabi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "oncology",
+   "subspecialtyIds": [
+    "oncology--medical-oncology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Abu Dhabi",
+     "country": "United Arab Emirates",
+     "year": 1999
+    },
+    {
+     "degree": "Board training in Oncology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United Arab Emirates",
+     "year": 2003
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Oncology",
+     "institution": "Demo University Hospital",
+     "startYear": 2000,
+     "endYear": 2003
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Medical Oncology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2004,
+     "endYear": 2006
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Oncology",
+     "organisation": "Demo Oasis Specialty Hospital",
+     "hospitalId": "h-auh-os",
+     "startYear": 2008,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2003,
+     "endYear": 2008
+    }
+   ],
+   "experienceYears": 18,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Medical Oncology",
+    "Lung cancer"
+   ],
+   "conditions": [
+    "Breast cancer",
+    "Lung cancer",
+    "Colorectal cancer",
+    "Lymphoma"
+   ],
+   "procedures": [
+    "Chemotherapy",
+    "Radiotherapy",
+    "Immunotherapy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Russian"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-auh-os"
+   ],
+   "locations": [
+    {
+     "label": "Demo Oasis Specialty Hospital",
+     "hospitalId": "h-auh-os",
+     "address": "Demo address line, Abu Dhabi",
+     "cityId": "abu-dhabi",
+     "countryId": "united-arab-emirates",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Emirate health authority",
+     "number": null,
+     "jurisdiction": "United Arab Emirates",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-hannah-whitfield",
+   "slug": "dr-hannah-whitfield",
+   "isDemo": true,
+   "name": "Dr. Hannah Whitfield",
+   "title": "Consultant Gynaecology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Whitfield practises gynaecology, with a focus on obstetrics and reproductive medicine, and is shown here as consulting at Demo Thameside Clinic in London. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [
+    "gynaecology--obstetrics",
+    "gynaecology--reproductive-medicine"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, London",
+     "country": "United Kingdom",
+     "year": 2001
+    },
+    {
+     "degree": "Board training in Gynaecology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United Kingdom",
+     "year": 2005
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Gynaecology",
+     "institution": "Demo University Hospital",
+     "startYear": 2002,
+     "endYear": 2005
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Obstetrics",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2006,
+     "endYear": 2008
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Gynaecology",
+     "organisation": "Demo Thameside Clinic",
+     "hospitalId": "h-lon-th",
+     "startYear": 2010,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2005,
+     "endYear": 2010
+    }
+   ],
+   "experienceYears": 16,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Obstetrics",
+    "Reproductive Medicine",
+    "Endometriosis"
+   ],
+   "conditions": [
+    "Polycystic ovary syndrome",
+    "Endometriosis",
+    "Fibroids",
+    "Infertility"
+   ],
+   "procedures": [
+    "Hysteroscopy",
+    "Laparoscopic surgery",
+    "Antenatal care"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-lon-th"
+   ],
+   "locations": [
+    {
+     "label": "Demo Thameside Clinic",
+     "hospitalId": "h-lon-th",
+     "address": "Demo address line, London",
+     "cityId": "london",
+     "countryId": "united-kingdom",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "General Medical Council",
+     "number": null,
+     "jurisdiction": "United Kingdom",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-james-okafor",
+   "slug": "dr-james-okafor",
+   "isDemo": true,
+   "name": "Dr. James Okafor",
+   "title": "Consultant Neurology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Okafor practises neurology, with a focus on stroke neurology, and is shown here as consulting at Demo Hudson Medical Institute in New York City. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "neurology",
+   "subspecialtyIds": [
+    "neurology--stroke-neurology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, New York City",
+     "country": "United States",
+     "year": 1994
+    },
+    {
+     "degree": "Board training in Neurology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United States",
+     "year": 1998
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Neurology",
+     "institution": "Demo University Hospital",
+     "startYear": 1995,
+     "endYear": 1998
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Stroke Neurology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 1999,
+     "endYear": 2001
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Neurology",
+     "organisation": "Demo Hudson Medical Institute",
+     "hospitalId": "h-nyc-hm",
+     "startYear": 2003,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 1998,
+     "endYear": 2003
+    }
+   ],
+   "experienceYears": 23,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Stroke Neurology",
+    "Epilepsy"
+   ],
+   "conditions": [
+    "Stroke",
+    "Epilepsy",
+    "Migraine",
+    "Parkinson's disease"
+   ],
+   "procedures": [
+    "EEG",
+    "Nerve conduction study",
+    "Lumbar puncture"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-nyc-hm"
+   ],
+   "locations": [
+    {
+     "label": "Demo Hudson Medical Institute",
+     "hospitalId": "h-nyc-hm",
+     "address": "Demo address line, New York City",
+     "cityId": "new-york-city",
+     "countryId": "united-states",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [
+    {
+     "title": "Demo Neurology Congress",
+     "role": "Speaker",
+     "year": 2024
+    }
+   ],
+   "registrations": [
+    {
+     "authority": "State medical board",
+     "number": null,
+     "jurisdiction": "United States",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-sofia-ramirez",
+   "slug": "dr-sofia-ramirez",
+   "isDemo": true,
+   "name": "Dr. Sofia Ramirez",
+   "title": "Consultant Paediatrics",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Ramirez practises paediatrics, with a focus on developmental paediatrics, and is shown here as consulting at Demo Hudson Medical Institute in New York City. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [
+    "paediatrics--developmental-paediatrics"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, New York City",
+     "country": "United States",
+     "year": 2005
+    },
+    {
+     "degree": "Board training in Paediatrics",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United States",
+     "year": 2009
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Paediatrics",
+     "institution": "Demo University Hospital",
+     "startYear": 2006,
+     "endYear": 2009
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Developmental Paediatrics",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2010,
+     "endYear": 2012
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Paediatrics",
+     "organisation": "Demo Hudson Medical Institute",
+     "hospitalId": "h-nyc-hm",
+     "startYear": 2014,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2009,
+     "endYear": 2014
+    }
+   ],
+   "experienceYears": 12,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Developmental Paediatrics",
+    "Neonatal jaundice"
+   ],
+   "conditions": [
+    "Childhood asthma",
+    "Neonatal jaundice",
+    "Developmental delay",
+    "Childhood infections"
+   ],
+   "procedures": [
+    "Childhood immunisation",
+    "Developmental assessment",
+    "Newborn screening"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Spanish"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-nyc-hm"
+   ],
+   "locations": [
+    {
+     "label": "Demo Hudson Medical Institute",
+     "hospitalId": "h-nyc-hm",
+     "address": "Demo address line, New York City",
+     "cityId": "new-york-city",
+     "countryId": "united-states",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [
+    {
+     "title": "A demonstration abstract on childhood asthma outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: childhood immunisation",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical board",
+     "number": null,
+     "jurisdiction": "United States",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-daniel-brooks",
+   "slug": "dr-daniel-brooks",
+   "isDemo": true,
+   "name": "Dr. Daniel Brooks",
+   "title": "Consultant Cardiology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Brooks practises cardiology, with a focus on interventional cardiology and heart failure, and is shown here as consulting at Demo Lone Star Heart Hospital in Houston. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--interventional-cardiology",
+    "cardiology--heart-failure"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Houston",
+     "country": "United States",
+     "year": 1992
+    },
+    {
+     "degree": "Board training in Cardiology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United States",
+     "year": 1996
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Cardiology",
+     "institution": "Demo University Hospital",
+     "startYear": 1993,
+     "endYear": 1996
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Interventional Cardiology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 1997,
+     "endYear": 1999
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Cardiology",
+     "organisation": "Demo Lone Star Heart Hospital",
+     "hospitalId": "h-hou-ls",
+     "startYear": 2001,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 1996,
+     "endYear": 2001
+    }
+   ],
+   "experienceYears": 25,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Interventional Cardiology",
+    "Heart Failure",
+    "Hypertension"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-hou-ls"
+   ],
+   "locations": [
+    {
+     "label": "Demo Lone Star Heart Hospital",
+     "hospitalId": "h-hou-ls",
+     "address": "Demo address line, Houston",
+     "cityId": "houston",
+     "countryId": "united-states",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical board",
+     "number": null,
+     "jurisdiction": "United States",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-wei-ling-tan",
+   "slug": "dr-wei-ling-tan",
+   "isDemo": true,
+   "name": "Dr. Wei Ling Tan",
+   "title": "Consultant Dermatology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Tan practises dermatology, with a focus on cosmetic dermatology, and is shown here as consulting at Demo Lion City Multispecialty Hospital in Singapore. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [
+    "dermatology--cosmetic-dermatology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Singapore",
+     "country": "Singapore",
+     "year": 2004
+    },
+    {
+     "degree": "Board training in Dermatology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "Singapore",
+     "year": 2008
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Dermatology",
+     "institution": "Demo University Hospital",
+     "startYear": 2005,
+     "endYear": 2008
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Cosmetic Dermatology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2009,
+     "endYear": 2011
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Dermatology",
+     "organisation": "Demo Lion City Multispecialty Hospital",
+     "hospitalId": "h-sin-lc",
+     "startYear": 2013,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2008,
+     "endYear": 2013
+    }
+   ],
+   "experienceYears": 13,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Cosmetic Dermatology",
+    "Eczema"
+   ],
+   "conditions": [
+    "Acne",
+    "Eczema",
+    "Psoriasis",
+    "Alopecia"
+   ],
+   "procedures": [
+    "Skin biopsy",
+    "Phototherapy",
+    "Laser treatment"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Mandarin",
+     "Malay"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-sin-lc"
+   ],
+   "locations": [
+    {
+     "label": "Demo Lion City Multispecialty Hospital",
+     "hospitalId": "h-sin-lc",
+     "address": "Demo address line, Singapore",
+     "cityId": "singapore",
+     "countryId": "singapore",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Singapore Medical Council",
+     "number": null,
+     "jurisdiction": "Singapore",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-rajesh-subramaniam",
+   "slug": "dr-rajesh-subramaniam",
+   "isDemo": true,
+   "name": "Dr. Rajesh Subramaniam",
+   "title": "Consultant Gastroenterology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Subramaniam practises gastroenterology, with a focus on therapeutic endoscopy, and is shown here as consulting at Demo Lion City Multispecialty Hospital in Singapore. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [
+    "gastroenterology--therapeutic-endoscopy"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Singapore",
+     "country": "Singapore",
+     "year": 1998
+    },
+    {
+     "degree": "Board training in Gastroenterology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "Singapore",
+     "year": 2002
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Gastroenterology",
+     "institution": "Demo University Hospital",
+     "startYear": 1999,
+     "endYear": 2002
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Therapeutic Endoscopy",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2003,
+     "endYear": 2005
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Gastroenterology",
+     "organisation": "Demo Lion City Multispecialty Hospital",
+     "hospitalId": "h-sin-lc",
+     "startYear": 2007,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2002,
+     "endYear": 2007
+    }
+   ],
+   "experienceYears": 19,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Therapeutic Endoscopy",
+    "Irritable bowel syndrome"
+   ],
+   "conditions": [
+    "GERD",
+    "Irritable bowel syndrome",
+    "Crohn's disease",
+    "Fatty liver disease"
+   ],
+   "procedures": [
+    "Colonoscopy",
+    "Upper GI endoscopy",
+    "ERCP"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Tamil",
+     "Malay"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-sin-lc"
+   ],
+   "locations": [
+    {
+     "label": "Demo Lion City Multispecialty Hospital",
+     "hospitalId": "h-sin-lc",
+     "address": "Demo address line, Singapore",
+     "cityId": "singapore",
+     "countryId": "singapore",
+     "primary": true
+    }
+   ],
+   "awards": [
+    {
+     "title": "Demonstration recognition award",
+     "year": 2022,
+     "issuer": "Demo Medical Society"
+    }
+   ],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Singapore Medical Council",
+     "number": null,
+     "jurisdiction": "Singapore",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-somchai-wattana",
+   "slug": "dr-somchai-wattana",
+   "isDemo": true,
+   "name": "Dr. Somchai Wattana",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Wattana practises orthopaedics, with a focus on joint replacement, and is shown here as consulting at Demo Chao Phraya International Hospital in Bangkok. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--joint-replacement"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Bangkok",
+     "country": "Thailand",
+     "year": 2002
+    },
+    {
+     "degree": "Board training in Orthopaedics",
+     "institution": "Demo University of Medical Sciences",
+     "country": "Thailand",
+     "year": 2006
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Orthopaedics",
+     "institution": "Demo University Hospital",
+     "startYear": 2003,
+     "endYear": 2006
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Joint Replacement",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2007,
+     "endYear": 2009
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Orthopaedics",
+     "organisation": "Demo Chao Phraya International Hospital",
+     "hospitalId": "h-bkk-cp",
+     "startYear": 2011,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2006,
+     "endYear": 2011
+    }
+   ],
+   "experienceYears": 15,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Joint Replacement",
+    "Fractures"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Thai"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-bkk-cp"
+   ],
+   "locations": [
+    {
+     "label": "Demo Chao Phraya International Hospital",
+     "hospitalId": "h-bkk-cp",
+     "address": "Demo address line, Bangkok",
+     "cityId": "bangkok",
+     "countryId": "thailand",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Medical Council of Thailand",
+     "number": null,
+     "jurisdiction": "Thailand",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-klara-neumann",
+   "slug": "dr-klara-neumann",
+   "isDemo": true,
+   "name": "Dr. Klara Neumann",
+   "title": "Consultant Psychiatry",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Neumann practises psychiatry, with a focus on child and adolescent psychiatry, and is shown here as consulting at Demo Spree University Hospital in Berlin. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [
+    "psychiatry--child-and-adolescent-psychiatry"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Berlin",
+     "country": "Germany",
+     "year": 2003
+    },
+    {
+     "degree": "Board training in Psychiatry",
+     "institution": "Demo University of Medical Sciences",
+     "country": "Germany",
+     "year": 2007
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Psychiatry",
+     "institution": "Demo University Hospital",
+     "startYear": 2004,
+     "endYear": 2007
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Child and Adolescent Psychiatry",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2008,
+     "endYear": 2010
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Psychiatry",
+     "organisation": "Demo Spree University Hospital",
+     "hospitalId": "h-ber-su",
+     "startYear": 2012,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2007,
+     "endYear": 2012
+    }
+   ],
+   "experienceYears": 14,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Child and Adolescent Psychiatry",
+    "Anxiety disorders"
+   ],
+   "conditions": [
+    "Depression",
+    "Anxiety disorders",
+    "Bipolar disorder",
+    "Schizophrenia"
+   ],
+   "procedures": [
+    "Psychiatric assessment",
+    "Pharmacotherapy",
+    "Neuromodulation"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "German"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-ber-su"
+   ],
+   "locations": [
+    {
+     "label": "Demo Spree University Hospital",
+     "hospitalId": "h-ber-su",
+     "address": "Demo address line, Berlin",
+     "cityId": "berlin",
+     "countryId": "germany",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [
+    {
+     "title": "A demonstration abstract on depression outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: psychiatric assessment",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [
+    {
+     "title": "Demo Psychiatry Congress",
+     "role": "Speaker",
+     "year": 2024
+    }
+   ],
+   "registrations": [
+    {
+     "authority": "State medical chamber (Landesärztekammer)",
+     "number": null,
+     "jurisdiction": "Germany",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-markus-hoffmann",
+   "slug": "dr-markus-hoffmann",
+   "isDemo": true,
+   "name": "Dr. Markus Hoffmann",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Hoffmann practises orthopaedics, with a focus on spine surgery and joint replacement, and is shown here as consulting at Demo Isar Orthopaedic Centre in Munich. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--spine-surgery",
+    "orthopaedics--joint-replacement"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Munich",
+     "country": "Germany",
+     "year": 1995
+    },
+    {
+     "degree": "Board training in Orthopaedics",
+     "institution": "Demo University of Medical Sciences",
+     "country": "Germany",
+     "year": 1999
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Orthopaedics",
+     "institution": "Demo University Hospital",
+     "startYear": 1996,
+     "endYear": 1999
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Spine Surgery",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2000,
+     "endYear": 2002
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Orthopaedics",
+     "organisation": "Demo Isar Orthopaedic Centre",
+     "hospitalId": "h-muc-io",
+     "startYear": 2004,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 1999,
+     "endYear": 2004
+    }
+   ],
+   "experienceYears": 22,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Spine Surgery",
+    "Joint Replacement",
+    "Fractures"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "German"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-muc-io"
+   ],
+   "locations": [
+    {
+     "label": "Demo Isar Orthopaedic Centre",
+     "hospitalId": "h-muc-io",
+     "address": "Demo address line, Munich",
+     "cityId": "munich",
+     "countryId": "germany",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical chamber (Landesärztekammer)",
+     "number": null,
+     "jurisdiction": "Germany",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-amira-nasser",
+   "slug": "dr-amira-nasser",
+   "isDemo": true,
+   "name": "Dr. Amira Nasser",
+   "title": "Consultant Endocrinology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Nasser practises endocrinology, with a focus on diabetology, and is shown here as consulting at Demo Oasis Specialty Hospital in Abu Dhabi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [
+    "endocrinology--diabetology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": "Demo Medical College, Abu Dhabi",
+     "country": "United Arab Emirates",
+     "year": 2006
+    },
+    {
+     "degree": "Board training in Endocrinology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United Arab Emirates",
+     "year": 2010
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Endocrinology",
+     "institution": "Demo University Hospital",
+     "startYear": 2007,
+     "endYear": 2010
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Diabetology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2011,
+     "endYear": 2013
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Endocrinology",
+     "organisation": "Demo Oasis Specialty Hospital",
+     "hospitalId": "h-auh-os",
+     "startYear": 2015,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2010,
+     "endYear": 2015
+    }
+   ],
+   "experienceYears": 11,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Diabetology",
+    "Type 1 diabetes"
+   ],
+   "conditions": [
+    "Type 2 diabetes",
+    "Type 1 diabetes",
+    "Hypothyroidism",
+    "Hyperthyroidism"
+   ],
+   "procedures": [
+    "Continuous glucose monitoring",
+    "Thyroid ultrasound",
+    "Hormone testing"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Arabic"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-auh-os"
+   ],
+   "locations": [
+    {
+     "label": "Demo Oasis Specialty Hospital",
+     "hospitalId": "h-auh-os",
+     "address": "Demo address line, Abu Dhabi",
+     "cityId": "abu-dhabi",
+     "countryId": "united-arab-emirates",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "Emirate health authority",
+     "number": null,
+     "jurisdiction": "United Arab Emirates",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  },
+  {
+   "id": "d-chloe-laurent",
+   "slug": "dr-chloe-laurent",
+   "isDemo": true,
+   "name": "Dr. Chloe Laurent",
+   "title": "Consultant Ophthalmology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Laurent practises ophthalmology, with a focus on glaucoma, and is shown here as consulting at Demo Thameside Clinic in London. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [
+    "ophthalmology--glaucoma"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, London",
+     "country": "United Kingdom",
+     "year": 2007
+    },
+    {
+     "degree": "Board training in Ophthalmology",
+     "institution": "Demo University of Medical Sciences",
+     "country": "United Kingdom",
+     "year": 2011
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Ophthalmology",
+     "institution": "Demo University Hospital",
+     "startYear": 2008,
+     "endYear": 2011
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Glaucoma",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2012,
+     "endYear": 2014
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Ophthalmology",
+     "organisation": "Demo Thameside Clinic",
+     "hospitalId": "h-lon-th",
+     "startYear": 2016,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2011,
+     "endYear": 2016
+    }
+   ],
+   "experienceYears": 10,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Glaucoma",
+    "Glaucoma"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "French"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-lon-th"
+   ],
+   "locations": [
+    {
+     "label": "Demo Thameside Clinic",
+     "hospitalId": "h-lon-th",
+     "address": "Demo address line, London",
+     "cityId": "london",
+     "countryId": "united-kingdom",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "General Medical Council",
+     "number": null,
+     "jurisdiction": "United Kingdom",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "global"
+  }
+ ]
+}

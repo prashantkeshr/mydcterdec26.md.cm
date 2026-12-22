@@ -1,0 +1,77 @@
+# mydoctar: global healthcare discovery and consultancy platform
+
+A static, frontend-first website for discovering doctors and hospitals worldwide and requesting appointments through a coordination team.
+Built with React 19, TypeScript, Vite, Tailwind CSS 4 and Lucide icons. All directory data is loaded from JSON in `public/data/`.
+
+> **The bundled records are fictional.** Every doctor and hospital is flagged `isDemo: true`, labelled "Demonstration record" in the UI, set to `noindex`, and excluded from the sitemap. Replace them with real, licensed and verified data before launch (see `docs/DATA-COLLECTION.md`).
+
+## Quick start
+
+```powershell
+npm install
+npm run dev          # http://localhost:5173
+npm run validate:data  # schema + referential-integrity check of every dataset
+npm run typecheck
+npm run build        # type-check, bundle, then generate static routes, sitemap.xml, robots.txt, 404.html
+npm run preview
+```
+
+Requires Node 20+.
+
+## What is included
+
+| Area | Where |
+| --- | --- |
+| Design tokens (navy / teal, light and dark) | `src/index.css` |
+| Pages (home, directory, profiles, locations, services, library, legal) | `src/pages/` |
+| Reusable components (Header, GlobalSearch, DoctorCard, FilterSidebar, DoctorSearch, DoctorProfile, HospitalProfile, DoctorComparison, AppointmentForm, ContactSection, LocationSelector, Breadcrumbs, ThemeToggle, Footer …) | `src/components/` |
+| Data service (fetch, cache, partition loading) | `src/lib/data.ts` |
+| Search engine (typo tolerance, synonyms, aliases, ranking, suggestions) | `src/lib/search.ts` |
+| Medical terminology and specialty mapping | `public/data/specialties/medical-terminology.json` |
+| Zod schemas and inferred types | `src/types/schemas.ts` |
+| SEO (meta, canonical, JSON-LD) | `src/lib/seo.ts`, `scripts/postbuild.mjs` |
+| Doctor data collection toolkit | `src/data-pipeline/`, `docs/DATA-COLLECTION.md` |
+| Site configuration and navigation | `src/config/site.ts` |
+
+### Feature summary
+
+- Doctor search by name, specialty, subspecialty, condition, treatment, hospital, country, state, city, experience, qualification, language, consultation type and verification status. Case-insensitive, typo-tolerant, synonym-aware ("heart specialist" finds cardiologists, "bone doctor" finds orthopaedic specialists, "brain specialist" finds neurologists). Query, filters, sort and page live in the URL, so results are shareable.
+- Profiles for every doctor and hospital with career timeline, verification panel, sources, registration and "Not provided" markers. Missing data is never invented.
+- Hierarchical specialties, a location hierarchy that does not assume every country has states (Singapore goes straight to its city), country information, and a map-ready SVG city plot.
+- Appointment request workflow (4 steps, validation, honeypot, consent, acknowledgement and error states). A request is clearly *not* a confirmed booking, and no availability slots are ever shown.
+- Compare up to three doctors, expertise explorer, recently viewed (localStorage), profile-claim interface, teleconsultation and second-opinion pages, health knowledge centre.
+
+## Configuration
+
+| Setting | How |
+| --- | --- |
+| Site name, nav, limits | `src/config/site.ts` |
+| Public site URL (canonical, sitemap) | env `SITE_URL` (postbuild) and `VITE_SITE_URL` (runtime) |
+| Sub-path hosting (GitHub project pages) | env `BASE_PATH=/repo-name/` |
+| Enquiry endpoint | `public/data/appointments/appointment-config.json` → `submission.endpoint`, or env `VITE_ENQUIRY_ENDPOINT` |
+| Enquiry email, WhatsApp | same config file → `contact`. WhatsApp is hidden until `whatsappNumber` is set (digits with country code). |
+| Allow search engines to index demo records | env `VITE_INDEX_DEMO=true` (not recommended) |
+
+### Connecting appointment submissions
+
+With no endpoint configured, "Send appointment request" opens a pre-filled **email draft** to `contact.email`, and the form says so. To submit directly, set `submission.endpoint` to a secure form service URL that accepts JSON `POST` (for example a Formspree or Basin form, or your own function). The payload has `status: "requested-not-confirmed"` and contains only the form fields, never medical records. Replace the placeholder `enquiries@mydoctar.example` address before launch.
+
+## Deploying to GitHub Pages
+
+1. Push to a GitHub repository whose default branch is `main`.
+2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
+3. The workflow in `.github/workflows/deploy.yml` validates the data and builds with the right `BASE_PATH` and `SITE_URL`, then publishes `dist/`.
+4. For a custom domain or a user site (`user.github.io`), set `BASE_PATH=/` and `SITE_URL` to the real origin in the workflow.
+
+**Routing.** The app uses `BrowserRouter` with clean URLs. `scripts/postbuild.mjs` writes a real `index.html` for each of ~130 known routes (every doctor, hospital, specialty, country, state, city, article and service) with its own title, description, canonical and Open Graph tags, and also writes `404.html` as an SPA fallback for any other deep link. Direct navigation therefore works after static deployment. Locally, `npm run build && npm run preview` behaves the same way.
+
+## Documentation
+
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): structure, data model, search, lazy loading, SEO, accessibility, privacy.
+- [`docs/BACKEND-INTEGRATION.md`](docs/BACKEND-INTEGRATION.md): how to move to APIs and a backend.
+- [`docs/DATA-COLLECTION.md`](docs/DATA-COLLECTION.md): data sources, verification workflow and rules.
+- [`docs/STATIC-LIMITATIONS.md`](docs/STATIC-LIMITATIONS.md): what a static version cannot do.
+
+## Adding data
+
+Edit the JSON files under `public/data/`, then run `npm run validate:data`. The demo records come from `scripts/generate-demo-data.mjs` and `scripts/generate-content.mjs`. Once you have real data, delete these scripts and maintain the JSON directly or through your import pipeline. Adding a specialty requires only a new entry in `specialties.json` (and subspecialties / terminology); no component changes.

@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "cardiology--interventional-cardiology",
+   "specialtyId": "cardiology",
+   "name": "Interventional Cardiology",
+   "slug": "interventional-cardiology",
+   "aliases": []
+  },
+  {
+   "id": "cardiology--electrophysiology",
+   "specialtyId": "cardiology",
+   "name": "Electrophysiology",
+   "slug": "electrophysiology",
+   "aliases": []
+  },
+  {
+   "id": "cardiology--heart-failure",
+   "specialtyId": "cardiology",
+   "name": "Heart Failure",
+   "slug": "heart-failure",
+   "aliases": []
+  },
+  {
+   "id": "cardiology--paediatric-cardiology",
+   "specialtyId": "cardiology",
+   "name": "Paediatric Cardiology",
+   "slug": "paediatric-cardiology",
+   "aliases": []
+  },
+  {
+   "id": "cardiology--preventive-cardiology",
+   "specialtyId": "cardiology",
+   "name": "Preventive Cardiology",
+   "slug": "preventive-cardiology",
+   "aliases": []
+  },
+  {
+   "id": "neurology--epilepsy",
+   "specialtyId": "neurology",
+   "name": "Epilepsy",
+   "slug": "epilepsy",
+   "aliases": []
+  },
+  {
+   "id": "neurology--stroke-neurology",
+   "specialtyId": "neurology",
+   "name": "Stroke Neurology",
+   "slug": "stroke-neurology",
+   "aliases": []
+  },
+  {
+   "id": "neurology--movement-disorders",
+   "specialtyId": "neurology",
+   "name": "Movement Disorders",
+   "slug": "movement-disorders",
+   "aliases": []
+  },
+  {
+   "id": "neurology--headache-medicine",
+   "specialtyId": "neurology",
+   "name": "Headache Medicine",
+   "slug": "headache-medicine",
+   "aliases": []
+  },
+  {
+   "id": "neurology--neuromuscular-medicine",
+   "specialtyId": "neurology",
+   "name": "Neuromuscular Medicine",
+   "slug": "neuromuscular-medicine",
+   "aliases": []
+  },
+  {
+   "id": "oncology--medical-oncology",
+   "specialtyId": "oncology",
+   "name": "Medical Oncology",
+   "slug": "medical-oncology",
+   "aliases": []
+  },
+  {
+   "id": "oncology--radiation-oncology",
+   "specialtyId": "oncology",
+   "name": "Radiation Oncology",
+   "slug": "radiation-oncology",
+   "aliases": []
+  },
+  {
+   "id": "oncology--surgical-oncology",
+   "specialtyId": "oncology",
+   "name": "Surgical Oncology",
+   "slug": "surgical-oncology",
+   "aliases": []
+  },
+  {
+   "id": "oncology--haemato-oncology",
+   "specialtyId": "oncology",
+   "name": "Haemato-oncology",
+   "slug": "haemato-oncology",
+   "aliases": []
+  },
+  {
+   "id": "oncology--paediatric-oncology",
+   "specialtyId": "oncology",
+   "name": "Paediatric Oncology",
+   "slug": "paediatric-oncology",
+   "aliases": []
+  },
+  {
+   "id": "orthopaedics--joint-replacement",
+   "specialtyId": "orthopaedics",
+   "name": "Joint Replacement",
+   "slug": "joint-replacement",
+   "aliases": []
+  },
+  {
+   "id": "orthopaedics--sports-medicine",
+   "specialtyId": "orthopaedics",
+   "name": "Sports Medicine",
+   "slug": "sports-medicine",
+   "aliases": []
+  },
+  {
+   "id": "orthopaedics--spine-surgery",
+   "specialtyId": "orthopaedics",
+   "name": "Spine Surgery",
+   "slug": "spine-surgery",
+   "aliases": []
+  },
+  {
+   "id": "orthopaedics--paediatric-orthopaedics",
+   "specialtyId": "orthopaedics",
+   "name": "Paediatric Orthopaedics",
+   "slug": "paediatric-orthopaedics",
+   "aliases": []
+  },
+  {
+   "id": "orthopaedics--orthopaedic-trauma",
+   "specialtyId": "orthopaedics",
+   "name": "Orthopaedic Trauma",
+   "slug": "orthopaedic-trauma",
+   "aliases": []
+  },
+  {
+   "id": "dermatology--cosmetic-dermatology",
+   "specialtyId": "dermatology",
+   "name": "Cosmetic Dermatology",
+   "slug": "cosmetic-dermatology",
+   "aliases": []
+  },
+  {
+   "id": "dermatology--paediatric-dermatology",
+   "specialtyId": "dermatology",
+   "name": "Paediatric Dermatology",
+   "slug": "paediatric-dermatology",
+   "aliases": []
+  },
+  {
+   "id": "dermatology--dermatopathology",
+   "specialtyId": "dermatology",
+   "name": "Dermatopathology",
+   "slug": "dermatopathology",
+   "aliases": []
+  },
+  {
+   "id": "dermatology--trichology",
+   "specialtyId": "dermatology",
+   "name": "Trichology",
+   "slug": "trichology",
+   "aliases": []
+  },
+  {
+   "id": "gastroenterology--hepatology",
+   "specialtyId": "gastroenterology",
+   "name": "Hepatology",
+   "slug": "hepatology",
+   "aliases": []
+  },
+  {
+   "id": "gastroenterology--therapeutic-endoscopy",
+   "specialtyId": "gastroenterology",
+   "name": "Therapeutic Endoscopy",
+   "slug": "therapeutic-endoscopy",
+   "aliases": []
+  },
+  {
+   "id": "gastroenterology--inflammatory-bowel-disease",
+   "specialtyId": "gastroenterology",
+   "name": "Inflammatory Bowel Disease",
+   "slug": "inflammatory-bowel-disease",
+   "aliases": []
+  },
+  {
+   "id": "gastroenterology--pancreatic-and-biliary-disease",
+   "specialtyId": "gastroenterology",
+   "name": "Pancreatic and Biliary Disease",
+   "slug": "pancreatic-and-biliary-disease",
+   "aliases": []
+  },
+  {
+   "id": "nephrology--dialysis",
+   "specialtyId": "nephrology",
+   "name": "Dialysis",
+   "slug": "dialysis",
+   "aliases": []
+  },
+  {
+   "id": "nephrology--transplant-nephrology",
+   "specialtyId": "nephrology",
+   "name": "Transplant Nephrology",
+   "slug": "transplant-nephrology",
+   "aliases": []
+  },
+  {
+   "id": "nephrology--glomerular-disease",
+   "specialtyId": "nephrology",
+   "name": "Glomerular Disease",
+   "slug": "glomerular-disease",
+   "aliases": []
+  },
+  {
+   "id": "urology--endourology",
+   "specialtyId": "urology",
+   "name": "Endourology",
+   "slug": "endourology",
+   "aliases": []
+  },
+  {
+   "id": "urology--uro-oncology",
+   "specialtyId": "urology",
+   "name": "Uro-oncology",
+   "slug": "uro-oncology",
+   "aliases": []
+  },
+  {
+   "id": "urology--andrology",
+   "specialtyId": "urology",
+   "name": "Andrology",
+   "slug": "andrology",
+   "aliases": []
+  },
+  {
+   "id": "urology--paediatric-urology",
+   "specialtyId": "urology",
+   "name": "Paediatric Urology",
+   "slug": "paediatric-urology",
+   "aliases": []
+  },
+  {
+   "id": "gynaecology--obstetrics",
+   "specialtyId": "gynaecology",
+   "name": "Obstetrics",
+   "slug": "obstetrics",
+   "aliases": []
+  },
+  {
+   "id": "gynaecology--reproductive-medicine",
+   "specialtyId": "gynaecology",
+   "name": "Reproductive Medicine",
+   "slug": "reproductive-medicine",
+   "aliases": []
+  },
+  {
+   "id": "gynaecology--gynaecological-oncology",
+   "specialtyId": "gynaecology",
+   "name": "Gynaecological Oncology",
+   "slug": "gynaecological-oncology",
+   "aliases": []
+  },
+  {
+   "id": "gynaecology--minimally-invasive-gynaecology",
+   "specialtyId": "gynaecology",
+   "name": "Minimally Invasive Gynaecology",
+   "slug": "minimally-invasive-gynaecology",
+   "aliases": []
+  },
+  {
+   "id": "paediatrics--neonatology",
+   "specialtyId": "paediatrics",
+   "name": "Neonatology",
+   "slug": "neonatology",
+   "aliases": []
+  },
+  {
+   "id": "paediatrics--paediatric-neurology",
+   "specialtyId": "paediatrics",
+   "name": "Paediatric Neurology",
+   "slug": "paediatric-neurology",
+   "aliases": []
+  },
+  {
+   "id": "paediatrics--paediatric-gastroenterology",
+   "specialtyId": "paediatrics",
+   "name": "Paediatric Gastroenterology",
+   "slug": "paediatric-gastroenterology",
+   "aliases": []
+  },
+  {
+   "id": "paediatrics--developmental-paediatrics",
+   "specialtyId": "paediatrics",
+   "name": "Developmental Paediatrics",
+   "slug": "developmental-paediatrics",
+   "aliases": []
+  },
+  {
+   "id": "ophthalmology--cataract-and-refractive-surgery",
+   "specialtyId": "ophthalmology",
+   "name": "Cataract and Refractive Surgery",
+   "slug": "cataract-and-refractive-surgery",
+   "aliases": []
+  },
+  {
+   "id": "ophthalmology--retina",
+   "specialtyId": "ophthalmology",
+   "name": "Retina",
+   "slug": "retina",
+   "aliases": []
+  },
+  {
+   "id": "ophthalmology--glaucoma",
+   "specialtyId": "ophthalmology",
+   "name": "Glaucoma",
+   "slug": "glaucoma",
+   "aliases": []
+  },
+  {
+   "id": "ophthalmology--cornea",
+   "specialtyId": "ophthalmology",
+   "name": "Cornea",
+   "slug": "cornea",
+   "aliases": []
+  },
+  {
+   "id": "ophthalmology--paediatric-ophthalmology",
+   "specialtyId": "ophthalmology",
+   "name": "Paediatric Ophthalmology",
+   "slug": "paediatric-ophthalmology",
+   "aliases": []
+  },
+  {
+   "id": "psychiatry--child-and-adolescent-psychiatry",
+   "specialtyId": "psychiatry",
+   "name": "Child and Adolescent Psychiatry",
+   "slug": "child-and-adolescent-psychiatry",
+   "aliases": []
+  },
+  {
+   "id": "psychiatry--addiction-psychiatry",
+   "specialtyId": "psychiatry",
+   "name": "Addiction Psychiatry",
+   "slug": "addiction-psychiatry",
+   "aliases": []
+  },
+  {
+   "id": "psychiatry--geriatric-psychiatry",
+   "specialtyId": "psychiatry",
+   "name": "Geriatric Psychiatry",
+   "slug": "geriatric-psychiatry",
+   "aliases": []
+  },
+  {
+   "id": "pulmonology--interventional-pulmonology",
+   "specialtyId": "pulmonology",
+   "name": "Interventional Pulmonology",
+   "slug": "interventional-pulmonology",
+   "aliases": []
+  },
+  {
+   "id": "pulmonology--sleep-medicine",
+   "specialtyId": "pulmonology",
+   "name": "Sleep Medicine",
+   "slug": "sleep-medicine",
+   "aliases": []
+  },
+  {
+   "id": "pulmonology--critical-care",
+   "specialtyId": "pulmonology",
+   "name": "Critical Care",
+   "slug": "critical-care",
+   "aliases": []
+  },
+  {
+   "id": "endocrinology--diabetology",
+   "specialtyId": "endocrinology",
+   "name": "Diabetology",
+   "slug": "diabetology",
+   "aliases": []
+  },
+  {
+   "id": "endocrinology--thyroid-disease",
+   "specialtyId": "endocrinology",
+   "name": "Thyroid Disease",
+   "slug": "thyroid-disease",
+   "aliases": []
+  },
+  {
+   "id": "endocrinology--paediatric-endocrinology",
+   "specialtyId": "endocrinology",
+   "name": "Paediatric Endocrinology",
+   "slug": "paediatric-endocrinology",
+   "aliases": []
+  },
+  {
+   "id": "endocrinology--metabolic-bone-disease",
+   "specialtyId": "endocrinology",
+   "name": "Metabolic Bone Disease",
+   "slug": "metabolic-bone-disease",
+   "aliases": []
+  },
+  {
+   "id": "rheumatology--inflammatory-arthritis",
+   "specialtyId": "rheumatology",
+   "name": "Inflammatory Arthritis",
+   "slug": "inflammatory-arthritis",
+   "aliases": []
+  },
+  {
+   "id": "rheumatology--connective-tissue-disease",
+   "specialtyId": "rheumatology",
+   "name": "Connective Tissue Disease",
+   "slug": "connective-tissue-disease",
+   "aliases": []
+  },
+  {
+   "id": "rheumatology--vasculitis",
+   "specialtyId": "rheumatology",
+   "name": "Vasculitis",
+   "slug": "vasculitis",
+   "aliases": []
+  },
+  {
+   "id": "dentistry--orthodontics",
+   "specialtyId": "dentistry",
+   "name": "Orthodontics",
+   "slug": "orthodontics",
+   "aliases": []
+  },
+  {
+   "id": "dentistry--endodontics",
+   "specialtyId": "dentistry",
+   "name": "Endodontics",
+   "slug": "endodontics",
+   "aliases": []
+  },
+  {
+   "id": "dentistry--periodontics",
+   "specialtyId": "dentistry",
+   "name": "Periodontics",
+   "slug": "periodontics",
+   "aliases": []
+  },
+  {
+   "id": "dentistry--oral-and-maxillofacial-surgery",
+   "specialtyId": "dentistry",
+   "name": "Oral and Maxillofacial Surgery",
+   "slug": "oral-and-maxillofacial-surgery",
+   "aliases": []
+  },
+  {
+   "id": "dentistry--implantology",
+   "specialtyId": "dentistry",
+   "name": "Implantology",
+   "slug": "implantology",
+   "aliases": []
+  },
+  {
+   "id": "general-medicine--internal-medicine",
+   "specialtyId": "general-medicine",
+   "name": "Internal Medicine",
+   "slug": "internal-medicine",
+   "aliases": []
+  },
+  {
+   "id": "general-medicine--preventive-medicine",
+   "specialtyId": "general-medicine",
+   "name": "Preventive Medicine",
+   "slug": "preventive-medicine",
+   "aliases": []
+  },
+  {
+   "id": "general-medicine--geriatrics",
+   "specialtyId": "general-medicine",
+   "name": "Geriatrics",
+   "slug": "geriatrics",
+   "aliases": []
+  },
+  {
+   "id": "general-surgery--laparoscopic-surgery",
+   "specialtyId": "general-surgery",
+   "name": "Laparoscopic Surgery",
+   "slug": "laparoscopic-surgery",
+   "aliases": []
+  },
+  {
+   "id": "general-surgery--colorectal-surgery",
+   "specialtyId": "general-surgery",
+   "name": "Colorectal Surgery",
+   "slug": "colorectal-surgery",
+   "aliases": []
+  },
+  {
+   "id": "general-surgery--breast-surgery",
+   "specialtyId": "general-surgery",
+   "name": "Breast Surgery",
+   "slug": "breast-surgery",
+   "aliases": []
+  },
+  {
+   "id": "general-surgery--bariatric-surgery",
+   "specialtyId": "general-surgery",
+   "name": "Bariatric Surgery",
+   "slug": "bariatric-surgery",
+   "aliases": []
+  }
+ ]
+}

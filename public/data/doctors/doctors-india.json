@@ -1,0 +1,2808 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "d-meera-iyer",
+   "slug": "dr-meera-iyer",
+   "isDemo": true,
+   "name": "Dr. Meera Iyer",
+   "title": "Consultant Cardiology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Iyer practises cardiology, with a focus on interventional cardiology and electrophysiology, and is shown here as consulting at Demo Meridian Multispecialty Hospital in Mumbai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--interventional-cardiology",
+    "cardiology--electrophysiology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Mumbai",
+     "country": "India",
+     "year": 1998
+    },
+    {
+     "degree": "MD (Cardiology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2002
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Cardiology",
+     "institution": "Demo University Hospital",
+     "startYear": 1999,
+     "endYear": 2002
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Interventional Cardiology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2003,
+     "endYear": 2005
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Cardiology",
+     "organisation": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "startYear": 2007,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2002,
+     "endYear": 2007
+    }
+   ],
+   "experienceYears": 19,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Interventional Cardiology",
+    "Electrophysiology",
+    "Hypertension"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Marathi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "locations": [
+    {
+     "label": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [
+    {
+     "title": "Demonstration recognition award",
+     "year": 2022,
+     "issuer": "Demo Medical Society"
+    }
+   ],
+   "publications": [
+    {
+     "title": "A demonstration abstract on coronary artery disease outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: coronary angiography",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [
+    {
+     "title": "Demo Cardiology Congress",
+     "role": "Speaker",
+     "year": 2024
+    }
+   ],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-rohan-deshpande",
+   "slug": "dr-rohan-deshpande",
+   "isDemo": true,
+   "name": "Dr. Rohan Deshpande",
+   "title": "Consultant Cardiology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Deshpande practises cardiology, with a focus on heart failure, and is shown here as consulting at Demo Evergreen Heart and Vascular Centre in Bengaluru. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--heart-failure"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Bengaluru",
+     "country": "India",
+     "year": 2003
+    },
+    {
+     "degree": "MD (Cardiology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2007
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Cardiology",
+     "institution": "Demo University Hospital",
+     "startYear": 2004,
+     "endYear": 2007
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Heart Failure",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2008,
+     "endYear": 2010
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Cardiology",
+     "organisation": "Demo Evergreen Heart and Vascular Centre",
+     "hospitalId": "h-blr-ev",
+     "startYear": 2012,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2007,
+     "endYear": 2012
+    }
+   ],
+   "experienceYears": 14,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Heart Failure",
+    "Hypertension"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Kannada",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-blr-ev"
+   ],
+   "locations": [
+    {
+     "label": "Demo Evergreen Heart and Vascular Centre",
+     "hospitalId": "h-blr-ev",
+     "address": "Demo address line, Bengaluru",
+     "cityId": "bengaluru",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-kavya-menon",
+   "slug": "dr-kavya-menon",
+   "isDemo": true,
+   "name": "Dr. Kavya Menon",
+   "title": "Consultant Neurology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Menon practises neurology, with a focus on epilepsy and movement disorders, and is shown here as consulting at Demo Meridian Multispecialty Hospital in Mumbai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "neurology",
+   "subspecialtyIds": [
+    "neurology--epilepsy",
+    "neurology--movement-disorders"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Mumbai",
+     "country": "India",
+     "year": 2001
+    },
+    {
+     "degree": "MD (Neurology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2005
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Neurology",
+     "institution": "Demo University Hospital",
+     "startYear": 2002,
+     "endYear": 2005
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Epilepsy",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2006,
+     "endYear": 2008
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Neurology",
+     "organisation": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "startYear": 2010,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2005,
+     "endYear": 2010
+    }
+   ],
+   "experienceYears": 16,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Epilepsy",
+    "Movement Disorders",
+    "Epilepsy"
+   ],
+   "conditions": [
+    "Stroke",
+    "Epilepsy",
+    "Migraine",
+    "Parkinson's disease"
+   ],
+   "procedures": [
+    "EEG",
+    "Nerve conduction study",
+    "Lumbar puncture"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Malayalam",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-mum-mer",
+    "h-mum-rh"
+   ],
+   "locations": [
+    {
+     "label": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": true
+    },
+    {
+     "label": "Demo Renew Rehabilitation Centre",
+     "hospitalId": "h-mum-rh",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": false
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-arjun-malhotra",
+   "slug": "dr-arjun-malhotra",
+   "isDemo": true,
+   "name": "Dr. Arjun Malhotra",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Malhotra practises orthopaedics, with a focus on joint replacement and sports medicine, and is shown here as consulting at Demo Crestview Institute of Medical Sciences in New Delhi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--joint-replacement",
+    "orthopaedics--sports-medicine"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, New Delhi",
+     "country": "India",
+     "year": 1996
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2000
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Orthopaedics",
+     "institution": "Demo University Hospital",
+     "startYear": 1997,
+     "endYear": 2000
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Joint Replacement",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2001,
+     "endYear": 2003
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Orthopaedics",
+     "organisation": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "startYear": 2005,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2000,
+     "endYear": 2005
+    }
+   ],
+   "experienceYears": 21,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Joint Replacement",
+    "Sports Medicine",
+    "Fractures"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Punjabi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "locations": [
+    {
+     "label": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-farah-qureshi",
+   "slug": "dr-farah-qureshi",
+   "isDemo": true,
+   "name": "Dr. Farah Qureshi",
+   "title": "Consultant Dermatology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Qureshi practises dermatology, with a focus on cosmetic dermatology and trichology, and is shown here as consulting at Demo Meridian Multispecialty Hospital in Mumbai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [
+    "dermatology--cosmetic-dermatology",
+    "dermatology--trichology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Mumbai",
+     "country": "India",
+     "year": 2006
+    },
+    {
+     "degree": "MD (Dermatology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2010
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Dermatology",
+     "institution": "Demo University Hospital",
+     "startYear": 2007,
+     "endYear": 2010
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Cosmetic Dermatology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2011,
+     "endYear": 2013
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Dermatology",
+     "organisation": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "startYear": 2015,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2010,
+     "endYear": 2015
+    }
+   ],
+   "experienceYears": 11,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Cosmetic Dermatology",
+    "Trichology",
+    "Eczema"
+   ],
+   "conditions": [
+    "Acne",
+    "Eczema",
+    "Psoriasis",
+    "Alopecia"
+   ],
+   "procedures": [
+    "Skin biopsy",
+    "Phototherapy",
+    "Laser treatment"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Urdu"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "locations": [
+    {
+     "label": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-sanjay-pillai",
+   "slug": "dr-sanjay-pillai",
+   "isDemo": true,
+   "name": "Dr. Sanjay Pillai",
+   "title": "Consultant Gastroenterology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Pillai practises gastroenterology, with a focus on hepatology and therapeutic endoscopy, and is shown here as consulting at Demo Crestview Institute of Medical Sciences in New Delhi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [
+    "gastroenterology--hepatology",
+    "gastroenterology--therapeutic-endoscopy"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, New Delhi",
+     "country": "India",
+     "year": 1999
+    },
+    {
+     "degree": "MD (Gastroenterology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2003
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Gastroenterology",
+     "institution": "Demo University Hospital",
+     "startYear": 2000,
+     "endYear": 2003
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Hepatology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2004,
+     "endYear": 2006
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Gastroenterology",
+     "organisation": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "startYear": 2008,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2003,
+     "endYear": 2008
+    }
+   ],
+   "experienceYears": 18,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Hepatology",
+    "Therapeutic Endoscopy",
+    "Irritable bowel syndrome"
+   ],
+   "conditions": [
+    "GERD",
+    "Irritable bowel syndrome",
+    "Crohn's disease",
+    "Fatty liver disease"
+   ],
+   "procedures": [
+    "Colonoscopy",
+    "Upper GI endoscopy",
+    "ERCP"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Malayalam"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "locations": [
+    {
+     "label": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [
+    {
+     "title": "A demonstration abstract on gerd outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: colonoscopy",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-ishita-banerjee",
+   "slug": "dr-ishita-banerjee",
+   "isDemo": true,
+   "name": "Dr. Ishita Banerjee",
+   "title": "Consultant Oncology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Banerjee practises oncology, with a focus on medical oncology and haemato-oncology, and is shown here as consulting at Demo Crestview Institute of Medical Sciences in New Delhi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "oncology",
+   "subspecialtyIds": [
+    "oncology--medical-oncology",
+    "oncology--haemato-oncology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, New Delhi",
+     "country": "India",
+     "year": 2002
+    },
+    {
+     "degree": "MD (Oncology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2006
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Oncology",
+     "institution": "Demo University Hospital",
+     "startYear": 2003,
+     "endYear": 2006
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Medical Oncology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2007,
+     "endYear": 2009
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Oncology",
+     "organisation": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "startYear": 2011,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2006,
+     "endYear": 2011
+    }
+   ],
+   "experienceYears": 15,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Medical Oncology",
+    "Haemato-oncology",
+    "Lung cancer"
+   ],
+   "conditions": [
+    "Breast cancer",
+    "Lung cancer",
+    "Colorectal cancer",
+    "Lymphoma"
+   ],
+   "procedures": [
+    "Chemotherapy",
+    "Radiotherapy",
+    "Immunotherapy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Bengali"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "locations": [
+    {
+     "label": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [
+    {
+     "title": "Demo Oncology Congress",
+     "role": "Speaker",
+     "year": 2024
+    }
+   ],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-vikram-reddy",
+   "slug": "dr-vikram-reddy",
+   "isDemo": true,
+   "name": "Dr. Vikram Reddy",
+   "title": "Consultant Urology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Reddy practises urology, with a focus on endourology, and is shown here as consulting at Demo Aarogya Multispecialty Hospital in Hyderabad. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "urology",
+   "subspecialtyIds": [
+    "urology--endourology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Hyderabad",
+     "country": "India",
+     "year": 2000
+    },
+    {
+     "degree": "MS (Urology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2004
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Urology",
+     "institution": "Demo University Hospital",
+     "startYear": 2001,
+     "endYear": 2004
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Endourology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2005,
+     "endYear": 2007
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Urology",
+     "organisation": "Demo Aarogya Multispecialty Hospital",
+     "hospitalId": "h-hyd-ap",
+     "startYear": 2009,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2004,
+     "endYear": 2009
+    }
+   ],
+   "experienceYears": 17,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Endourology",
+    "Enlarged prostate"
+   ],
+   "conditions": [
+    "Kidney stones",
+    "Enlarged prostate",
+    "Urinary incontinence",
+    "Urinary tract infection"
+   ],
+   "procedures": [
+    "Cystoscopy",
+    "Lithotripsy",
+    "Prostate surgery"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Telugu",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-hyd-ap"
+   ],
+   "locations": [
+    {
+     "label": "Demo Aarogya Multispecialty Hospital",
+     "hospitalId": "h-hyd-ap",
+     "address": "Demo address line, Hyderabad",
+     "cityId": "hyderabad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [
+    {
+     "title": "Demonstration recognition award",
+     "year": 2022,
+     "issuer": "Demo Medical Society"
+    }
+   ],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-ananya-krishnan",
+   "slug": "dr-ananya-krishnan",
+   "isDemo": true,
+   "name": "Dr. Ananya Krishnan",
+   "title": "Consultant Gynaecology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Krishnan practises gynaecology, with a focus on obstetrics and reproductive medicine, and is shown here as consulting at Demo Marina Women and Children's Hospital in Chennai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [
+    "gynaecology--obstetrics",
+    "gynaecology--reproductive-medicine"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Chennai",
+     "country": "India",
+     "year": 2004
+    },
+    {
+     "degree": "MS (Gynaecology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2008
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Gynaecology",
+     "institution": "Demo University Hospital",
+     "startYear": 2005,
+     "endYear": 2008
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Obstetrics",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2009,
+     "endYear": 2011
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Gynaecology",
+     "organisation": "Demo Marina Women and Children's Hospital",
+     "hospitalId": "h-che-ma",
+     "startYear": 2013,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2008,
+     "endYear": 2013
+    }
+   ],
+   "experienceYears": 13,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Obstetrics",
+    "Reproductive Medicine",
+    "Endometriosis"
+   ],
+   "conditions": [
+    "Polycystic ovary syndrome",
+    "Endometriosis",
+    "Fibroids",
+    "Infertility"
+   ],
+   "procedures": [
+    "Hysteroscopy",
+    "Laparoscopic surgery",
+    "Antenatal care"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Tamil"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-che-ma"
+   ],
+   "locations": [
+    {
+     "label": "Demo Marina Women and Children's Hospital",
+     "hospitalId": "h-che-ma",
+     "address": "Demo address line, Chennai",
+     "cityId": "chennai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-neha-kulkarni",
+   "slug": "dr-neha-kulkarni",
+   "isDemo": true,
+   "name": "Dr. Neha Kulkarni",
+   "title": "Consultant Paediatrics",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Kulkarni practises paediatrics, with a focus on neonatology and paediatric neurology, and is shown here as consulting at Demo Meridian Multispecialty Hospital in Mumbai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [
+    "paediatrics--neonatology",
+    "paediatrics--paediatric-neurology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Mumbai",
+     "country": "India",
+     "year": 2008
+    },
+    {
+     "degree": "MD (Paediatrics)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2012
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Paediatrics",
+     "institution": "Demo University Hospital",
+     "startYear": 2009,
+     "endYear": 2012
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Neonatology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2013,
+     "endYear": 2015
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Paediatrics",
+     "organisation": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "startYear": 2017,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2012,
+     "endYear": 2017
+    }
+   ],
+   "experienceYears": 9,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Neonatology",
+    "Paediatric Neurology",
+    "Neonatal jaundice"
+   ],
+   "conditions": [
+    "Childhood asthma",
+    "Neonatal jaundice",
+    "Developmental delay",
+    "Childhood infections"
+   ],
+   "procedures": [
+    "Childhood immunisation",
+    "Developmental assessment",
+    "Newborn screening"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Marathi",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "locations": [
+    {
+     "label": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-dev-sharma",
+   "slug": "dr-dev-sharma",
+   "isDemo": true,
+   "name": "Dr. Dev Sharma",
+   "title": "Consultant Ophthalmology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Sharma practises ophthalmology, with a focus on cataract and refractive surgery, and is shown here as consulting at Demo Vision Care Eye Hospital in Chennai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [
+    "ophthalmology--cataract-and-refractive-surgery"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Chennai",
+     "country": "India",
+     "year": 2000
+    },
+    {
+     "degree": "MS (Ophthalmology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2004
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Ophthalmology",
+     "institution": "Demo University Hospital",
+     "startYear": 2001,
+     "endYear": 2004
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Cataract and Refractive Surgery",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2005,
+     "endYear": 2007
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Ophthalmology",
+     "organisation": "Demo Vision Care Eye Hospital",
+     "hospitalId": "h-che-vi",
+     "startYear": 2009,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2004,
+     "endYear": 2009
+    }
+   ],
+   "experienceYears": 17,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Cataract and Refractive Surgery",
+    "Glaucoma"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Tamil"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-che-vi"
+   ],
+   "locations": [
+    {
+     "label": "Demo Vision Care Eye Hospital",
+     "hospitalId": "h-che-vi",
+     "address": "Demo address line, Chennai",
+     "cityId": "chennai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [
+    {
+     "title": "A demonstration abstract on cataract outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: cataract surgery",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-priya-natarajan",
+   "slug": "dr-priya-natarajan",
+   "isDemo": true,
+   "name": "Dr. Priya Natarajan",
+   "title": "Consultant Ophthalmology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Natarajan practises ophthalmology, with a focus on retina, and is shown here as consulting at Demo Vision Care Eye Hospital in Chennai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [
+    "ophthalmology--retina"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Chennai",
+     "country": "India",
+     "year": 2009
+    },
+    {
+     "degree": "MS (Ophthalmology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2013
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Ophthalmology",
+     "institution": "Demo University Hospital",
+     "startYear": 2010,
+     "endYear": 2013
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Retina",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2014,
+     "endYear": 2016
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Ophthalmology",
+     "organisation": "Demo Vision Care Eye Hospital",
+     "hospitalId": "h-che-vi",
+     "startYear": 2018,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2013,
+     "endYear": 2018
+    }
+   ],
+   "experienceYears": 8,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Retina",
+    "Glaucoma"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Tamil"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-che-vi"
+   ],
+   "locations": [
+    {
+     "label": "Demo Vision Care Eye Hospital",
+     "hospitalId": "h-che-vi",
+     "address": "Demo address line, Chennai",
+     "cityId": "chennai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-aditya-rao",
+   "slug": "dr-aditya-rao",
+   "isDemo": true,
+   "name": "Dr. Aditya Rao",
+   "title": "Consultant Psychiatry",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Rao practises psychiatry, with a focus on child and adolescent psychiatry, and is shown here as consulting at Demo Aarogya Multispecialty Hospital in Hyderabad. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [
+    "psychiatry--child-and-adolescent-psychiatry"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Hyderabad",
+     "country": "India",
+     "year": 2005
+    },
+    {
+     "degree": "MD (Psychiatry)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2009
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Psychiatry",
+     "institution": "Demo University Hospital",
+     "startYear": 2006,
+     "endYear": 2009
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Child and Adolescent Psychiatry",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2010,
+     "endYear": 2012
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Psychiatry",
+     "organisation": "Demo Aarogya Multispecialty Hospital",
+     "hospitalId": "h-hyd-ap",
+     "startYear": 2014,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2009,
+     "endYear": 2014
+    }
+   ],
+   "experienceYears": 12,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Child and Adolescent Psychiatry",
+    "Anxiety disorders"
+   ],
+   "conditions": [
+    "Depression",
+    "Anxiety disorders",
+    "Bipolar disorder",
+    "Schizophrenia"
+   ],
+   "procedures": [
+    "Psychiatric assessment",
+    "Pharmacotherapy",
+    "Neuromodulation"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Telugu",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-hyd-ap"
+   ],
+   "locations": [
+    {
+     "label": "Demo Aarogya Multispecialty Hospital",
+     "hospitalId": "h-hyd-ap",
+     "address": "Demo address line, Hyderabad",
+     "cityId": "hyderabad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [
+    {
+     "title": "Demo Psychiatry Congress",
+     "role": "Speaker",
+     "year": 2024
+    }
+   ],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-sunita-verma",
+   "slug": "dr-sunita-verma",
+   "isDemo": true,
+   "name": "Dr. Sunita Verma",
+   "title": "Consultant Endocrinology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Verma practises endocrinology, with a focus on diabetology and thyroid disease, and is shown here as consulting at Demo Crestview Institute of Medical Sciences in New Delhi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [
+    "endocrinology--diabetology",
+    "endocrinology--thyroid-disease"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, New Delhi",
+     "country": "India",
+     "year": 1995
+    },
+    {
+     "degree": "MD (Endocrinology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 1999
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Endocrinology",
+     "institution": "Demo University Hospital",
+     "startYear": 1996,
+     "endYear": 1999
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Diabetology",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2000,
+     "endYear": 2002
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Endocrinology",
+     "organisation": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "startYear": 2004,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 1999,
+     "endYear": 2004
+    }
+   ],
+   "experienceYears": 22,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Diabetology",
+    "Thyroid Disease",
+    "Type 1 diabetes"
+   ],
+   "conditions": [
+    "Type 2 diabetes",
+    "Type 1 diabetes",
+    "Hypothyroidism",
+    "Hyperthyroidism"
+   ],
+   "procedures": [
+    "Continuous glucose monitoring",
+    "Thyroid ultrasound",
+    "Hormone testing"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "locations": [
+    {
+     "label": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-imran-sheikh",
+   "slug": "dr-imran-sheikh",
+   "isDemo": true,
+   "name": "Dr. Imran Sheikh",
+   "title": "Consultant Pulmonology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Sheikh practises pulmonology, with a focus on sleep medicine, and is shown here as consulting at Demo Meridian Multispecialty Hospital in Mumbai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [
+    "pulmonology--sleep-medicine"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Mumbai",
+     "country": "India",
+     "year": 2004
+    },
+    {
+     "degree": "MD (Pulmonology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2008
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Pulmonology",
+     "institution": "Demo University Hospital",
+     "startYear": 2005,
+     "endYear": 2008
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Sleep Medicine",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2009,
+     "endYear": 2011
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Pulmonology",
+     "organisation": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "startYear": 2013,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2008,
+     "endYear": 2013
+    }
+   ],
+   "experienceYears": 13,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Sleep Medicine",
+    "COPD"
+   ],
+   "conditions": [
+    "Asthma",
+    "COPD",
+    "Pneumonia",
+    "Sleep apnoea"
+   ],
+   "procedures": [
+    "Bronchoscopy",
+    "Spirometry",
+    "Sleep study"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Urdu"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "locations": [
+    {
+     "label": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [
+    {
+     "title": "Demonstration recognition award",
+     "year": 2022,
+     "issuer": "Demo Medical Society"
+    }
+   ],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-lakshmi-venkatesh",
+   "slug": "dr-lakshmi-venkatesh",
+   "isDemo": true,
+   "name": "Dr. Lakshmi Venkatesh",
+   "title": "Dental Surgeon",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Venkatesh practises dentistry, with a focus on orthodontics and implantology, and is shown here as consulting at Demo SmileWorks Dental Hospital in Hyderabad. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [
+    "dentistry--orthodontics",
+    "dentistry--implantology"
+   ],
+   "qualifications": [
+    {
+     "degree": "BDS",
+     "institution": "Demo Medical College, Hyderabad",
+     "country": "India",
+     "year": 2007
+    },
+    {
+     "degree": "MDS",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2011
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Dentistry",
+     "institution": "Demo University Hospital",
+     "startYear": 2008,
+     "endYear": 2011
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Orthodontics",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2012,
+     "endYear": 2014
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Dentistry",
+     "organisation": "Demo SmileWorks Dental Hospital",
+     "hospitalId": "h-hyd-sm",
+     "startYear": 2016,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2011,
+     "endYear": 2016
+    }
+   ],
+   "experienceYears": 10,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Orthodontics",
+    "Implantology",
+    "Gum disease"
+   ],
+   "conditions": [
+    "Dental caries",
+    "Gum disease",
+    "Malocclusion",
+    "Impacted wisdom teeth"
+   ],
+   "procedures": [
+    "Root canal treatment",
+    "Dental implants",
+    "Braces and aligners"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Telugu",
+     "Tamil"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-hyd-sm"
+   ],
+   "locations": [
+    {
+     "label": "Demo SmileWorks Dental Hospital",
+     "hospitalId": "h-hyd-sm",
+     "address": "Demo address line, Hyderabad",
+     "cityId": "hyderabad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [
+    {
+     "title": "A demonstration abstract on dental caries outcomes",
+     "venue": "Demo Journal of Clinical Practice",
+     "year": 2023,
+     "identifier": null
+    },
+    {
+     "title": "Demonstration case series: root canal treatment",
+     "venue": "Demo Medical Review",
+     "year": 2021,
+     "identifier": null
+    }
+   ],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-harpreet-gill",
+   "slug": "dr-harpreet-gill",
+   "isDemo": true,
+   "name": "Dr. Harpreet Gill",
+   "title": "General Surgeon",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Gill practises general surgery, with a focus on laparoscopic surgery and colorectal surgery, and is shown here as consulting at Demo Crestview Institute of Medical Sciences in New Delhi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [
+    "general-surgery--laparoscopic-surgery",
+    "general-surgery--colorectal-surgery"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, New Delhi",
+     "country": "India",
+     "year": 1993
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 1997
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in General Surgery",
+     "institution": "Demo University Hospital",
+     "startYear": 1994,
+     "endYear": 1997
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Laparoscopic Surgery",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 1998,
+     "endYear": 2000
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Surgery",
+     "organisation": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "startYear": 2002,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 1997,
+     "endYear": 2002
+    }
+   ],
+   "experienceYears": 24,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [
+    {
+     "role": "Visiting faculty",
+     "institution": "Demo University of Medical Sciences"
+    }
+   ],
+   "clinicalInterests": [
+    "Laparoscopic Surgery",
+    "Colorectal Surgery",
+    "Gallstones"
+   ],
+   "conditions": [
+    "Hernia",
+    "Gallstones",
+    "Appendicitis",
+    "Obesity requiring surgery"
+   ],
+   "procedures": [
+    "Hernia repair",
+    "Laparoscopic cholecystectomy",
+    "Appendectomy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Punjabi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-del-cr",
+    "h-del-fc"
+   ],
+   "locations": [
+    {
+     "label": "Demo Crestview Institute of Medical Sciences",
+     "hospitalId": "h-del-cr",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": true
+    },
+    {
+     "label": "Demo FamilyFirst Clinic",
+     "hospitalId": "h-del-fc",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": false
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-tarun-joshi",
+   "slug": "dr-tarun-joshi",
+   "isDemo": true,
+   "name": "Dr. Tarun Joshi",
+   "title": "General Physician",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Joshi practises general medicine, with a focus on internal medicine, and is shown here as consulting at Demo FamilyFirst Clinic in New Delhi. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [
+    "general-medicine--internal-medicine"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, New Delhi",
+     "country": "India",
+     "year": 2010
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2014
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in General Medicine",
+     "institution": "Demo University Hospital",
+     "startYear": 2011,
+     "endYear": 2014
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Internal Medicine",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2015,
+     "endYear": 2017
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Medicine",
+     "organisation": "Demo FamilyFirst Clinic",
+     "hospitalId": "h-del-fc",
+     "startYear": 2019,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2014,
+     "endYear": 2019
+    }
+   ],
+   "experienceYears": 7,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Internal Medicine",
+    "Diabetes follow-up"
+   ],
+   "conditions": [
+    "Fever",
+    "Diabetes follow-up",
+    "Hypertension follow-up",
+    "Preventive health check"
+   ],
+   "procedures": [
+    "Health check-up",
+    "Vaccination advice"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-del-fc"
+   ],
+   "locations": [
+    {
+     "label": "Demo FamilyFirst Clinic",
+     "hospitalId": "h-del-fc",
+     "address": "Demo address line, New Delhi",
+     "cityId": "new-delhi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-rhea-dsouza",
+   "slug": "dr-rhea-dsouza",
+   "isDemo": true,
+   "name": "Dr. Rhea Dsouza",
+   "title": "Consultant Rheumatology",
+   "gender": "female",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Dsouza practises rheumatology, with a focus on inflammatory arthritis, and is shown here as consulting at Demo Meridian Multispecialty Hospital in Mumbai. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "rheumatology",
+   "subspecialtyIds": [
+    "rheumatology--inflammatory-arthritis"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Mumbai",
+     "country": "India",
+     "year": 2006
+    },
+    {
+     "degree": "MD (Rheumatology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2010
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Rheumatology",
+     "institution": "Demo University Hospital",
+     "startYear": 2007,
+     "endYear": 2010
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Inflammatory Arthritis",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2011,
+     "endYear": 2013
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Rheumatology",
+     "organisation": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "startYear": 2015,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2010,
+     "endYear": 2015
+    }
+   ],
+   "experienceYears": 11,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Inflammatory Arthritis",
+    "Lupus"
+   ],
+   "conditions": [
+    "Rheumatoid arthritis",
+    "Lupus",
+    "Ankylosing spondylitis",
+    "Gout"
+   ],
+   "procedures": [
+    "Joint injection",
+    "Biologic therapy",
+    "Autoantibody testing"
+   ],
+   "consultation": {
+    "types": [
+     "in-person",
+     "online"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Konkani"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "locations": [
+    {
+     "label": "Demo Meridian Multispecialty Hospital",
+     "hospitalId": "h-mum-mer",
+     "address": "Demo address line, Mumbai",
+     "cityId": "mumbai",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [
+    {
+     "title": "Demo Rheumatology Congress",
+     "role": "Speaker",
+     "year": 2024
+    }
+   ],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  },
+  {
+   "id": "d-nikhil-bhatt",
+   "slug": "dr-nikhil-bhatt",
+   "isDemo": true,
+   "name": "Dr. Nikhil Bhatt",
+   "title": "Consultant Nephrology",
+   "gender": "male",
+   "photo": null,
+   "bio": "This is a fictional demonstration profile. Dr. Bhatt practises nephrology, with a focus on dialysis and transplant nephrology, and is shown here as consulting at Demo Aarogya Multispecialty Hospital in Hyderabad. All details exist only to demonstrate the layout of a verified profile.",
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [
+    "nephrology--dialysis",
+    "nephrology--transplant-nephrology"
+   ],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Demo Medical College, Hyderabad",
+     "country": "India",
+     "year": 2002
+    },
+    {
+     "degree": "MD (Nephrology)",
+     "institution": "Demo University of Medical Sciences",
+     "country": "India",
+     "year": 2006
+    }
+   ],
+   "training": [
+    {
+     "type": "residency",
+     "title": "Residency in Nephrology",
+     "institution": "Demo University Hospital",
+     "startYear": 2003,
+     "endYear": 2006
+    },
+    {
+     "type": "fellowship",
+     "title": "Fellowship in Dialysis",
+     "institution": "Demo Institute of Advanced Medicine",
+     "startYear": 2007,
+     "endYear": 2009
+    }
+   ],
+   "positions": [
+    {
+     "title": "Consultant Nephrology",
+     "organisation": "Demo Aarogya Multispecialty Hospital",
+     "hospitalId": "h-hyd-ap",
+     "startYear": 2011,
+     "endYear": null
+    },
+    {
+     "title": "Senior Resident",
+     "organisation": "Demo University Hospital",
+     "hospitalId": null,
+     "startYear": 2006,
+     "endYear": 2011
+    }
+   ],
+   "experienceYears": 15,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [
+    "Dialysis",
+    "Transplant Nephrology",
+    "Kidney stones"
+   ],
+   "conditions": [
+    "Chronic kidney disease",
+    "Kidney stones",
+    "Nephrotic syndrome",
+    "Acute kidney injury"
+   ],
+   "procedures": [
+    "Haemodialysis",
+    "Peritoneal dialysis",
+    "Kidney biopsy"
+   ],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [
+     "English",
+     "Hindi",
+     "Gujarati"
+    ],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-hyd-ap"
+   ],
+   "locations": [
+    {
+     "label": "Demo Aarogya Multispecialty Hospital",
+     "hospitalId": "h-hyd-ap",
+     "address": "Demo address line, Hyderabad",
+     "cityId": "hyderabad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [
+    {
+     "authority": "State medical council / National Medical Commission",
+     "number": null,
+     "jurisdiction": "India",
+     "year": null,
+     "numberDisplay": "not-collected"
+    }
+   ],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Fictional demonstration record. No credential check has been performed."
+   },
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-01",
+   "partition": "india"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "mumbai",
+   "slug": "mumbai",
+   "name": "Mumbai",
+   "countryId": "india",
+   "stateId": "in-maharashtra",
+   "lat": 19.076,
+   "lng": 72.8777
+  },
+  {
+   "id": "new-delhi",
+   "slug": "new-delhi",
+   "name": "New Delhi",
+   "countryId": "india",
+   "stateId": "in-delhi",
+   "lat": 28.6139,
+   "lng": 77.209
+  },
+  {
+   "id": "bengaluru",
+   "slug": "bengaluru",
+   "name": "Bengaluru",
+   "countryId": "india",
+   "stateId": "in-karnataka",
+   "lat": 12.9716,
+   "lng": 77.5946
+  },
+  {
+   "id": "chennai",
+   "slug": "chennai",
+   "name": "Chennai",
+   "countryId": "india",
+   "stateId": "in-tamil-nadu",
+   "lat": 13.0827,
+   "lng": 80.2707
+  },
+  {
+   "id": "hyderabad",
+   "slug": "hyderabad",
+   "name": "Hyderabad",
+   "countryId": "india",
+   "stateId": "in-telangana",
+   "lat": 17.385,
+   "lng": 78.4867
+  },
+  {
+   "id": "dubai",
+   "slug": "dubai",
+   "name": "Dubai",
+   "countryId": "united-arab-emirates",
+   "stateId": "ae-dubai",
+   "lat": 25.2048,
+   "lng": 55.2708
+  },
+  {
+   "id": "abu-dhabi",
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "countryId": "united-arab-emirates",
+   "stateId": "ae-abu-dhabi",
+   "lat": 24.4539,
+   "lng": 54.3773
+  },
+  {
+   "id": "singapore",
+   "slug": "singapore",
+   "name": "Singapore",
+   "countryId": "singapore",
+   "stateId": null,
+   "lat": 1.3521,
+   "lng": 103.8198
+  },
+  {
+   "id": "bangkok",
+   "slug": "bangkok",
+   "name": "Bangkok",
+   "countryId": "thailand",
+   "stateId": "th-bangkok",
+   "lat": 13.7563,
+   "lng": 100.5018
+  },
+  {
+   "id": "london",
+   "slug": "london",
+   "name": "London",
+   "countryId": "united-kingdom",
+   "stateId": "gb-england",
+   "lat": 51.5072,
+   "lng": -0.1276
+  },
+  {
+   "id": "berlin",
+   "slug": "berlin",
+   "name": "Berlin",
+   "countryId": "germany",
+   "stateId": "de-berlin",
+   "lat": 52.52,
+   "lng": 13.405
+  },
+  {
+   "id": "munich",
+   "slug": "munich",
+   "name": "Munich",
+   "countryId": "germany",
+   "stateId": "de-bavaria",
+   "lat": 48.1351,
+   "lng": 11.582
+  },
+  {
+   "id": "new-york-city",
+   "slug": "new-york-city",
+   "name": "New York City",
+   "countryId": "united-states",
+   "stateId": "us-new-york",
+   "lat": 40.7128,
+   "lng": -74.006
+  },
+  {
+   "id": "houston",
+   "slug": "houston",
+   "name": "Houston",
+   "countryId": "united-states",
+   "stateId": "us-texas",
+   "lat": 29.7604,
+   "lng": -95.3698
+  }
+ ]
+}

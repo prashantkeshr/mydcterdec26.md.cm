@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-mum-mer",
+   "slug": "demo-meridian-multispecialty-hospital",
+   "name": "Demo Meridian Multispecialty Hospital",
+   "category": "multispecialty",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Meridian Multispecialty Hospital is a fictional demonstration multispecialty hospital in Mumbai. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Mumbai",
+    "cityId": "mumbai",
+    "stateId": "in-maharashtra",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 19.076,
+    "lng": 72.8777,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "cardiology",
+    "neurology",
+    "orthopaedics",
+    "dermatology",
+    "oncology",
+    "paediatrics",
+    "pulmonology",
+    "rheumatology",
+    "general-medicine",
+    "general-surgery",
+    "gastroenterology",
+    "psychiatry"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Intensive care",
+    "Diagnostic imaging",
+    "Laboratory services",
+    "Pharmacy",
+    "Emergency department"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-del-cr",
+   "slug": "demo-crestview-institute-of-medical-sciences",
+   "name": "Demo Crestview Institute of Medical Sciences",
+   "category": "institution",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Crestview Institute of Medical Sciences is a fictional demonstration medical institution in New Delhi. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, New Delhi",
+    "cityId": "new-delhi",
+    "stateId": "in-delhi",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 28.6139,
+    "lng": 77.209,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "orthopaedics",
+    "gastroenterology",
+    "oncology",
+    "endocrinology",
+    "general-surgery",
+    "neurology",
+    "cardiology",
+    "nephrology",
+    "urology"
+   ],
+   "facilities": [
+    "Teaching hospital",
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Research programmes"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-blr-ev",
+   "slug": "demo-evergreen-heart-and-vascular-centre",
+   "name": "Demo Evergreen Heart and Vascular Centre",
+   "category": "specialty",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Evergreen Heart and Vascular Centre is a fictional demonstration specialty hospital in Bengaluru. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Bengaluru",
+    "cityId": "bengaluru",
+    "stateId": "in-karnataka",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "cardiology",
+    "general-medicine"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Day-care procedures",
+    "Specialised diagnostics",
+    "Inpatient care"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-blr-dx",
+   "slug": "demo-lumen-diagnostic-centre",
+   "name": "Demo Lumen Diagnostic Centre",
+   "category": "diagnostic",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Lumen Diagnostic Centre is a fictional demonstration diagnostic centre in Bengaluru. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Bengaluru",
+    "cityId": "bengaluru",
+    "stateId": "in-karnataka",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "general-medicine"
+   ],
+   "facilities": [
+    "Imaging services",
+    "Laboratory services",
+    "Health check-up packages"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-che-vi",
+   "slug": "demo-vision-care-eye-hospital",
+   "name": "Demo Vision Care Eye Hospital",
+   "category": "eye",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Vision Care Eye Hospital is a fictional demonstration eye hospital in Chennai. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Chennai",
+    "cityId": "chennai",
+    "stateId": "in-tamil-nadu",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "ophthalmology"
+   ],
+   "facilities": [
+    "Eye examination suites",
+    "Operating theatres",
+    "Retina laser services"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-che-ma",
+   "slug": "demo-marina-women-and-children-s-hospital",
+   "name": "Demo Marina Women and Children's Hospital",
+   "category": "specialty",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Marina Women and Children's Hospital is a fictional demonstration specialty hospital in Chennai. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Chennai",
+    "cityId": "chennai",
+    "stateId": "in-tamil-nadu",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "gynaecology",
+    "paediatrics"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Day-care procedures",
+    "Specialised diagnostics",
+    "Inpatient care"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-hyd-ap",
+   "slug": "demo-aarogya-multispecialty-hospital",
+   "name": "Demo Aarogya Multispecialty Hospital",
+   "category": "multispecialty",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Aarogya Multispecialty Hospital is a fictional demonstration multispecialty hospital in Hyderabad. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Hyderabad",
+    "cityId": "hyderabad",
+    "stateId": "in-telangana",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 17.385,
+    "lng": 78.4867,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "urology",
+    "nephrology",
+    "psychiatry",
+    "general-medicine",
+    "cardiology",
+    "gastroenterology"
+   ],
+   "facilities": [
+    "Outpatient clinics",
+    "Inpatient wards",
+    "Intensive care",
+    "Diagnostic imaging",
+    "Laboratory services",
+    "Pharmacy",
+    "Emergency department"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-hyd-sm",
+   "slug": "demo-smileworks-dental-hospital",
+   "name": "Demo SmileWorks Dental Hospital",
+   "category": "dental",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo SmileWorks Dental Hospital is a fictional demonstration dental hospital in Hyderabad. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Hyderabad",
+    "cityId": "hyderabad",
+    "stateId": "in-telangana",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 17.385,
+    "lng": 78.4867,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "dentistry"
+   ],
+   "facilities": [
+    "Dental surgery suites",
+    "Dental imaging",
+    "Orthodontic clinic"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-mum-rh",
+   "slug": "demo-renew-rehabilitation-centre",
+   "name": "Demo Renew Rehabilitation Centre",
+   "category": "rehabilitation",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo Renew Rehabilitation Centre is a fictional demonstration rehabilitation centre in Mumbai. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, Mumbai",
+    "cityId": "mumbai",
+    "stateId": "in-maharashtra",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 19.076,
+    "lng": 72.8777,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "orthopaedics",
+    "neurology"
+   ],
+   "facilities": [
+    "Physiotherapy",
+    "Occupational therapy",
+    "Inpatient rehabilitation"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "id": "h-del-fc",
+   "slug": "demo-familyfirst-clinic",
+   "name": "Demo FamilyFirst Clinic",
+   "category": "clinic",
+   "partition": "india",
+   "isDemo": true,
+   "overview": "Demo FamilyFirst Clinic is a fictional demonstration clinic in New Delhi. It exists only to show how a hospital profile page is structured and must not be read as a real facility.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Demo address line, New Delhi",
+    "cityId": "new-delhi",
+    "stateId": "in-delhi",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 28.6139,
+    "lng": 77.209,
+    "precision": "city"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [
+    "general-medicine",
+    "general-surgery",
+    "paediatrics"
+   ],
+   "facilities": [
+    "Consultation rooms",
+    "Basic diagnostics",
+    "Vaccination services"
+   ],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-demo",
+     "url": null,
+     "retrievedAt": "2026-12-01",
+     "note": "Fictional demonstration record"
+    }
+   ],
+   "updatedAt": "2026-12-01"
+  }
+ ]
+}

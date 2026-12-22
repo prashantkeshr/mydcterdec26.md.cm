@@ -1,0 +1,1668 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-01",
+ "partitions": {
+  "india": "doctors-india.json",
+  "global": "doctors-global.json"
+ },
+ "items": [
+  {
+   "id": "d-meera-iyer",
+   "slug": "dr-meera-iyer",
+   "name": "Dr. Meera Iyer",
+   "title": "Consultant Cardiology",
+   "gender": "female",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--interventional-cardiology",
+    "cardiology--electrophysiology"
+   ],
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Marathi"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 19,
+   "qualifications": [
+    "MBBS",
+    "MD (Cardiology)"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "interests": [
+    "Interventional Cardiology",
+    "Electrophysiology",
+    "Hypertension"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-rohan-deshpande",
+   "slug": "dr-rohan-deshpande",
+   "name": "Dr. Rohan Deshpande",
+   "title": "Consultant Cardiology",
+   "gender": "male",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--heart-failure"
+   ],
+   "hospitalIds": [
+    "h-blr-ev"
+   ],
+   "cityId": "bengaluru",
+   "stateId": "in-karnataka",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Kannada",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 14,
+   "qualifications": [
+    "MBBS",
+    "MD (Cardiology)"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "interests": [
+    "Heart Failure",
+    "Hypertension"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-kavya-menon",
+   "slug": "dr-kavya-menon",
+   "name": "Dr. Kavya Menon",
+   "title": "Consultant Neurology",
+   "gender": "female",
+   "specialtyId": "neurology",
+   "subspecialtyIds": [
+    "neurology--epilepsy",
+    "neurology--movement-disorders"
+   ],
+   "hospitalIds": [
+    "h-mum-mer",
+    "h-mum-rh"
+   ],
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Malayalam",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 16,
+   "qualifications": [
+    "MBBS",
+    "MD (Neurology)"
+   ],
+   "conditions": [
+    "Stroke",
+    "Epilepsy",
+    "Migraine",
+    "Parkinson's disease"
+   ],
+   "procedures": [
+    "EEG",
+    "Nerve conduction study",
+    "Lumbar puncture"
+   ],
+   "interests": [
+    "Epilepsy",
+    "Movement Disorders",
+    "Epilepsy"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-arjun-malhotra",
+   "slug": "dr-arjun-malhotra",
+   "name": "Dr. Arjun Malhotra",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--joint-replacement",
+    "orthopaedics--sports-medicine"
+   ],
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Punjabi"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 21,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "interests": [
+    "Joint Replacement",
+    "Sports Medicine",
+    "Fractures"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-farah-qureshi",
+   "slug": "dr-farah-qureshi",
+   "name": "Dr. Farah Qureshi",
+   "title": "Consultant Dermatology",
+   "gender": "female",
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [
+    "dermatology--cosmetic-dermatology",
+    "dermatology--trichology"
+   ],
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Urdu"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 11,
+   "qualifications": [
+    "MBBS",
+    "MD (Dermatology)"
+   ],
+   "conditions": [
+    "Acne",
+    "Eczema",
+    "Psoriasis",
+    "Alopecia"
+   ],
+   "procedures": [
+    "Skin biopsy",
+    "Phototherapy",
+    "Laser treatment"
+   ],
+   "interests": [
+    "Cosmetic Dermatology",
+    "Trichology",
+    "Eczema"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-sanjay-pillai",
+   "slug": "dr-sanjay-pillai",
+   "name": "Dr. Sanjay Pillai",
+   "title": "Consultant Gastroenterology",
+   "gender": "male",
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [
+    "gastroenterology--hepatology",
+    "gastroenterology--therapeutic-endoscopy"
+   ],
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Malayalam"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 18,
+   "qualifications": [
+    "MBBS",
+    "MD (Gastroenterology)"
+   ],
+   "conditions": [
+    "GERD",
+    "Irritable bowel syndrome",
+    "Crohn's disease",
+    "Fatty liver disease"
+   ],
+   "procedures": [
+    "Colonoscopy",
+    "Upper GI endoscopy",
+    "ERCP"
+   ],
+   "interests": [
+    "Hepatology",
+    "Therapeutic Endoscopy",
+    "Irritable bowel syndrome"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-ishita-banerjee",
+   "slug": "dr-ishita-banerjee",
+   "name": "Dr. Ishita Banerjee",
+   "title": "Consultant Oncology",
+   "gender": "female",
+   "specialtyId": "oncology",
+   "subspecialtyIds": [
+    "oncology--medical-oncology",
+    "oncology--haemato-oncology"
+   ],
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Bengali"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 15,
+   "qualifications": [
+    "MBBS",
+    "MD (Oncology)"
+   ],
+   "conditions": [
+    "Breast cancer",
+    "Lung cancer",
+    "Colorectal cancer",
+    "Lymphoma"
+   ],
+   "procedures": [
+    "Chemotherapy",
+    "Radiotherapy",
+    "Immunotherapy"
+   ],
+   "interests": [
+    "Medical Oncology",
+    "Haemato-oncology",
+    "Lung cancer"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-vikram-reddy",
+   "slug": "dr-vikram-reddy",
+   "name": "Dr. Vikram Reddy",
+   "title": "Consultant Urology",
+   "gender": "male",
+   "specialtyId": "urology",
+   "subspecialtyIds": [
+    "urology--endourology"
+   ],
+   "hospitalIds": [
+    "h-hyd-ap"
+   ],
+   "cityId": "hyderabad",
+   "stateId": "in-telangana",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Telugu",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 17,
+   "qualifications": [
+    "MBBS",
+    "MS (Urology)"
+   ],
+   "conditions": [
+    "Kidney stones",
+    "Enlarged prostate",
+    "Urinary incontinence",
+    "Urinary tract infection"
+   ],
+   "procedures": [
+    "Cystoscopy",
+    "Lithotripsy",
+    "Prostate surgery"
+   ],
+   "interests": [
+    "Endourology",
+    "Enlarged prostate"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-ananya-krishnan",
+   "slug": "dr-ananya-krishnan",
+   "name": "Dr. Ananya Krishnan",
+   "title": "Consultant Gynaecology",
+   "gender": "female",
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [
+    "gynaecology--obstetrics",
+    "gynaecology--reproductive-medicine"
+   ],
+   "hospitalIds": [
+    "h-che-ma"
+   ],
+   "cityId": "chennai",
+   "stateId": "in-tamil-nadu",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Tamil"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 13,
+   "qualifications": [
+    "MBBS",
+    "MS (Gynaecology)"
+   ],
+   "conditions": [
+    "Polycystic ovary syndrome",
+    "Endometriosis",
+    "Fibroids",
+    "Infertility"
+   ],
+   "procedures": [
+    "Hysteroscopy",
+    "Laparoscopic surgery",
+    "Antenatal care"
+   ],
+   "interests": [
+    "Obstetrics",
+    "Reproductive Medicine",
+    "Endometriosis"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-neha-kulkarni",
+   "slug": "dr-neha-kulkarni",
+   "name": "Dr. Neha Kulkarni",
+   "title": "Consultant Paediatrics",
+   "gender": "female",
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [
+    "paediatrics--neonatology",
+    "paediatrics--paediatric-neurology"
+   ],
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Marathi",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 9,
+   "qualifications": [
+    "MBBS",
+    "MD (Paediatrics)"
+   ],
+   "conditions": [
+    "Childhood asthma",
+    "Neonatal jaundice",
+    "Developmental delay",
+    "Childhood infections"
+   ],
+   "procedures": [
+    "Childhood immunisation",
+    "Developmental assessment",
+    "Newborn screening"
+   ],
+   "interests": [
+    "Neonatology",
+    "Paediatric Neurology",
+    "Neonatal jaundice"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-dev-sharma",
+   "slug": "dr-dev-sharma",
+   "name": "Dr. Dev Sharma",
+   "title": "Consultant Ophthalmology",
+   "gender": "male",
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [
+    "ophthalmology--cataract-and-refractive-surgery"
+   ],
+   "hospitalIds": [
+    "h-che-vi"
+   ],
+   "cityId": "chennai",
+   "stateId": "in-tamil-nadu",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Tamil"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 17,
+   "qualifications": [
+    "MBBS",
+    "MS (Ophthalmology)"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "interests": [
+    "Cataract and Refractive Surgery",
+    "Glaucoma"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-priya-natarajan",
+   "slug": "dr-priya-natarajan",
+   "name": "Dr. Priya Natarajan",
+   "title": "Consultant Ophthalmology",
+   "gender": "female",
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [
+    "ophthalmology--retina"
+   ],
+   "hospitalIds": [
+    "h-che-vi"
+   ],
+   "cityId": "chennai",
+   "stateId": "in-tamil-nadu",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Tamil"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 8,
+   "qualifications": [
+    "MBBS",
+    "MS (Ophthalmology)"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "interests": [
+    "Retina",
+    "Glaucoma"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-aditya-rao",
+   "slug": "dr-aditya-rao",
+   "name": "Dr. Aditya Rao",
+   "title": "Consultant Psychiatry",
+   "gender": "male",
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [
+    "psychiatry--child-and-adolescent-psychiatry"
+   ],
+   "hospitalIds": [
+    "h-hyd-ap"
+   ],
+   "cityId": "hyderabad",
+   "stateId": "in-telangana",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Telugu",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 12,
+   "qualifications": [
+    "MBBS",
+    "MD (Psychiatry)"
+   ],
+   "conditions": [
+    "Depression",
+    "Anxiety disorders",
+    "Bipolar disorder",
+    "Schizophrenia"
+   ],
+   "procedures": [
+    "Psychiatric assessment",
+    "Pharmacotherapy",
+    "Neuromodulation"
+   ],
+   "interests": [
+    "Child and Adolescent Psychiatry",
+    "Anxiety disorders"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-sunita-verma",
+   "slug": "dr-sunita-verma",
+   "name": "Dr. Sunita Verma",
+   "title": "Consultant Endocrinology",
+   "gender": "female",
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [
+    "endocrinology--diabetology",
+    "endocrinology--thyroid-disease"
+   ],
+   "hospitalIds": [
+    "h-del-cr"
+   ],
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 22,
+   "qualifications": [
+    "MBBS",
+    "MD (Endocrinology)"
+   ],
+   "conditions": [
+    "Type 2 diabetes",
+    "Type 1 diabetes",
+    "Hypothyroidism",
+    "Hyperthyroidism"
+   ],
+   "procedures": [
+    "Continuous glucose monitoring",
+    "Thyroid ultrasound",
+    "Hormone testing"
+   ],
+   "interests": [
+    "Diabetology",
+    "Thyroid Disease",
+    "Type 1 diabetes"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-imran-sheikh",
+   "slug": "dr-imran-sheikh",
+   "name": "Dr. Imran Sheikh",
+   "title": "Consultant Pulmonology",
+   "gender": "male",
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [
+    "pulmonology--sleep-medicine"
+   ],
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Urdu"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 13,
+   "qualifications": [
+    "MBBS",
+    "MD (Pulmonology)"
+   ],
+   "conditions": [
+    "Asthma",
+    "COPD",
+    "Pneumonia",
+    "Sleep apnoea"
+   ],
+   "procedures": [
+    "Bronchoscopy",
+    "Spirometry",
+    "Sleep study"
+   ],
+   "interests": [
+    "Sleep Medicine",
+    "COPD"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-lakshmi-venkatesh",
+   "slug": "dr-lakshmi-venkatesh",
+   "name": "Dr. Lakshmi Venkatesh",
+   "title": "Dental Surgeon",
+   "gender": "female",
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [
+    "dentistry--orthodontics",
+    "dentistry--implantology"
+   ],
+   "hospitalIds": [
+    "h-hyd-sm"
+   ],
+   "cityId": "hyderabad",
+   "stateId": "in-telangana",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Telugu",
+    "Tamil"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 10,
+   "qualifications": [
+    "BDS",
+    "MDS"
+   ],
+   "conditions": [
+    "Dental caries",
+    "Gum disease",
+    "Malocclusion",
+    "Impacted wisdom teeth"
+   ],
+   "procedures": [
+    "Root canal treatment",
+    "Dental implants",
+    "Braces and aligners"
+   ],
+   "interests": [
+    "Orthodontics",
+    "Implantology",
+    "Gum disease"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-harpreet-gill",
+   "slug": "dr-harpreet-gill",
+   "name": "Dr. Harpreet Gill",
+   "title": "General Surgeon",
+   "gender": "male",
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [
+    "general-surgery--laparoscopic-surgery",
+    "general-surgery--colorectal-surgery"
+   ],
+   "hospitalIds": [
+    "h-del-cr",
+    "h-del-fc"
+   ],
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Punjabi"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 24,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)"
+   ],
+   "conditions": [
+    "Hernia",
+    "Gallstones",
+    "Appendicitis",
+    "Obesity requiring surgery"
+   ],
+   "procedures": [
+    "Hernia repair",
+    "Laparoscopic cholecystectomy",
+    "Appendectomy"
+   ],
+   "interests": [
+    "Laparoscopic Surgery",
+    "Colorectal Surgery",
+    "Gallstones"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-tarun-joshi",
+   "slug": "dr-tarun-joshi",
+   "name": "Dr. Tarun Joshi",
+   "title": "General Physician",
+   "gender": "male",
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [
+    "general-medicine--internal-medicine"
+   ],
+   "hospitalIds": [
+    "h-del-fc"
+   ],
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 7,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)"
+   ],
+   "conditions": [
+    "Fever",
+    "Diabetes follow-up",
+    "Hypertension follow-up",
+    "Preventive health check"
+   ],
+   "procedures": [
+    "Health check-up",
+    "Vaccination advice"
+   ],
+   "interests": [
+    "Internal Medicine",
+    "Diabetes follow-up"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-rhea-dsouza",
+   "slug": "dr-rhea-dsouza",
+   "name": "Dr. Rhea Dsouza",
+   "title": "Consultant Rheumatology",
+   "gender": "female",
+   "specialtyId": "rheumatology",
+   "subspecialtyIds": [
+    "rheumatology--inflammatory-arthritis"
+   ],
+   "hospitalIds": [
+    "h-mum-mer"
+   ],
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Konkani"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 11,
+   "qualifications": [
+    "MBBS",
+    "MD (Rheumatology)"
+   ],
+   "conditions": [
+    "Rheumatoid arthritis",
+    "Lupus",
+    "Ankylosing spondylitis",
+    "Gout"
+   ],
+   "procedures": [
+    "Joint injection",
+    "Biologic therapy",
+    "Autoantibody testing"
+   ],
+   "interests": [
+    "Inflammatory Arthritis",
+    "Lupus"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-nikhil-bhatt",
+   "slug": "dr-nikhil-bhatt",
+   "name": "Dr. Nikhil Bhatt",
+   "title": "Consultant Nephrology",
+   "gender": "male",
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [
+    "nephrology--dialysis",
+    "nephrology--transplant-nephrology"
+   ],
+   "hospitalIds": [
+    "h-hyd-ap"
+   ],
+   "cityId": "hyderabad",
+   "stateId": "in-telangana",
+   "countryId": "india",
+   "languages": [
+    "English",
+    "Hindi",
+    "Gujarati"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 15,
+   "qualifications": [
+    "MBBS",
+    "MD (Nephrology)"
+   ],
+   "conditions": [
+    "Chronic kidney disease",
+    "Kidney stones",
+    "Nephrotic syndrome",
+    "Acute kidney injury"
+   ],
+   "procedures": [
+    "Haemodialysis",
+    "Peritoneal dialysis",
+    "Kidney biopsy"
+   ],
+   "interests": [
+    "Dialysis",
+    "Transplant Nephrology",
+    "Kidney stones"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "d-layla-haddad",
+   "slug": "dr-layla-haddad",
+   "name": "Dr. Layla Haddad",
+   "title": "Consultant Cardiology",
+   "gender": "female",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--interventional-cardiology"
+   ],
+   "hospitalIds": [
+    "h-dxb-gh"
+   ],
+   "cityId": "dubai",
+   "stateId": "ae-dubai",
+   "countryId": "united-arab-emirates",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 17,
+   "qualifications": [
+    "MD",
+    "Board training in Cardiology"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "interests": [
+    "Interventional Cardiology",
+    "Hypertension"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-omar-al-farsi",
+   "slug": "dr-omar-al-farsi",
+   "name": "Dr. Omar Al-Farsi",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--spine-surgery",
+    "orthopaedics--sports-medicine"
+   ],
+   "hospitalIds": [
+    "h-dxb-gh"
+   ],
+   "cityId": "dubai",
+   "stateId": "ae-dubai",
+   "countryId": "united-arab-emirates",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 20,
+   "qualifications": [
+    "MD",
+    "Board training in Orthopaedics"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "interests": [
+    "Spine Surgery",
+    "Sports Medicine",
+    "Fractures"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-elena-petrova",
+   "slug": "dr-elena-petrova",
+   "name": "Dr. Elena Petrova",
+   "title": "Consultant Oncology",
+   "gender": "female",
+   "specialtyId": "oncology",
+   "subspecialtyIds": [
+    "oncology--medical-oncology"
+   ],
+   "hospitalIds": [
+    "h-auh-os"
+   ],
+   "cityId": "abu-dhabi",
+   "stateId": "ae-abu-dhabi",
+   "countryId": "united-arab-emirates",
+   "languages": [
+    "English",
+    "Russian"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 18,
+   "qualifications": [
+    "MD",
+    "Board training in Oncology"
+   ],
+   "conditions": [
+    "Breast cancer",
+    "Lung cancer",
+    "Colorectal cancer",
+    "Lymphoma"
+   ],
+   "procedures": [
+    "Chemotherapy",
+    "Radiotherapy",
+    "Immunotherapy"
+   ],
+   "interests": [
+    "Medical Oncology",
+    "Lung cancer"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-hannah-whitfield",
+   "slug": "dr-hannah-whitfield",
+   "name": "Dr. Hannah Whitfield",
+   "title": "Consultant Gynaecology",
+   "gender": "female",
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [
+    "gynaecology--obstetrics",
+    "gynaecology--reproductive-medicine"
+   ],
+   "hospitalIds": [
+    "h-lon-th"
+   ],
+   "cityId": "london",
+   "stateId": "gb-england",
+   "countryId": "united-kingdom",
+   "languages": [
+    "English"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 16,
+   "qualifications": [
+    "MBBS",
+    "Board training in Gynaecology"
+   ],
+   "conditions": [
+    "Polycystic ovary syndrome",
+    "Endometriosis",
+    "Fibroids",
+    "Infertility"
+   ],
+   "procedures": [
+    "Hysteroscopy",
+    "Laparoscopic surgery",
+    "Antenatal care"
+   ],
+   "interests": [
+    "Obstetrics",
+    "Reproductive Medicine",
+    "Endometriosis"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-james-okafor",
+   "slug": "dr-james-okafor",
+   "name": "Dr. James Okafor",
+   "title": "Consultant Neurology",
+   "gender": "male",
+   "specialtyId": "neurology",
+   "subspecialtyIds": [
+    "neurology--stroke-neurology"
+   ],
+   "hospitalIds": [
+    "h-nyc-hm"
+   ],
+   "cityId": "new-york-city",
+   "stateId": "us-new-york",
+   "countryId": "united-states",
+   "languages": [
+    "English"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 23,
+   "qualifications": [
+    "MD",
+    "Board training in Neurology"
+   ],
+   "conditions": [
+    "Stroke",
+    "Epilepsy",
+    "Migraine",
+    "Parkinson's disease"
+   ],
+   "procedures": [
+    "EEG",
+    "Nerve conduction study",
+    "Lumbar puncture"
+   ],
+   "interests": [
+    "Stroke Neurology",
+    "Epilepsy"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-sofia-ramirez",
+   "slug": "dr-sofia-ramirez",
+   "name": "Dr. Sofia Ramirez",
+   "title": "Consultant Paediatrics",
+   "gender": "female",
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [
+    "paediatrics--developmental-paediatrics"
+   ],
+   "hospitalIds": [
+    "h-nyc-hm"
+   ],
+   "cityId": "new-york-city",
+   "stateId": "us-new-york",
+   "countryId": "united-states",
+   "languages": [
+    "English",
+    "Spanish"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 12,
+   "qualifications": [
+    "MD",
+    "Board training in Paediatrics"
+   ],
+   "conditions": [
+    "Childhood asthma",
+    "Neonatal jaundice",
+    "Developmental delay",
+    "Childhood infections"
+   ],
+   "procedures": [
+    "Childhood immunisation",
+    "Developmental assessment",
+    "Newborn screening"
+   ],
+   "interests": [
+    "Developmental Paediatrics",
+    "Neonatal jaundice"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-daniel-brooks",
+   "slug": "dr-daniel-brooks",
+   "name": "Dr. Daniel Brooks",
+   "title": "Consultant Cardiology",
+   "gender": "male",
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [
+    "cardiology--interventional-cardiology",
+    "cardiology--heart-failure"
+   ],
+   "hospitalIds": [
+    "h-hou-ls"
+   ],
+   "cityId": "houston",
+   "stateId": "us-texas",
+   "countryId": "united-states",
+   "languages": [
+    "English"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 25,
+   "qualifications": [
+    "MD",
+    "Board training in Cardiology"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography"
+   ],
+   "interests": [
+    "Interventional Cardiology",
+    "Heart Failure",
+    "Hypertension"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-wei-ling-tan",
+   "slug": "dr-wei-ling-tan",
+   "name": "Dr. Wei Ling Tan",
+   "title": "Consultant Dermatology",
+   "gender": "female",
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [
+    "dermatology--cosmetic-dermatology"
+   ],
+   "hospitalIds": [
+    "h-sin-lc"
+   ],
+   "cityId": "singapore",
+   "stateId": null,
+   "countryId": "singapore",
+   "languages": [
+    "English",
+    "Mandarin",
+    "Malay"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 13,
+   "qualifications": [
+    "MD",
+    "Board training in Dermatology"
+   ],
+   "conditions": [
+    "Acne",
+    "Eczema",
+    "Psoriasis",
+    "Alopecia"
+   ],
+   "procedures": [
+    "Skin biopsy",
+    "Phototherapy",
+    "Laser treatment"
+   ],
+   "interests": [
+    "Cosmetic Dermatology",
+    "Eczema"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-rajesh-subramaniam",
+   "slug": "dr-rajesh-subramaniam",
+   "name": "Dr. Rajesh Subramaniam",
+   "title": "Consultant Gastroenterology",
+   "gender": "male",
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [
+    "gastroenterology--therapeutic-endoscopy"
+   ],
+   "hospitalIds": [
+    "h-sin-lc"
+   ],
+   "cityId": "singapore",
+   "stateId": null,
+   "countryId": "singapore",
+   "languages": [
+    "English",
+    "Tamil",
+    "Malay"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 19,
+   "qualifications": [
+    "MD",
+    "Board training in Gastroenterology"
+   ],
+   "conditions": [
+    "GERD",
+    "Irritable bowel syndrome",
+    "Crohn's disease",
+    "Fatty liver disease"
+   ],
+   "procedures": [
+    "Colonoscopy",
+    "Upper GI endoscopy",
+    "ERCP"
+   ],
+   "interests": [
+    "Therapeutic Endoscopy",
+    "Irritable bowel syndrome"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-somchai-wattana",
+   "slug": "dr-somchai-wattana",
+   "name": "Dr. Somchai Wattana",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--joint-replacement"
+   ],
+   "hospitalIds": [
+    "h-bkk-cp"
+   ],
+   "cityId": "bangkok",
+   "stateId": "th-bangkok",
+   "countryId": "thailand",
+   "languages": [
+    "English",
+    "Thai"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 15,
+   "qualifications": [
+    "MD",
+    "Board training in Orthopaedics"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "interests": [
+    "Joint Replacement",
+    "Fractures"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-klara-neumann",
+   "slug": "dr-klara-neumann",
+   "name": "Dr. Klara Neumann",
+   "title": "Consultant Psychiatry",
+   "gender": "female",
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [
+    "psychiatry--child-and-adolescent-psychiatry"
+   ],
+   "hospitalIds": [
+    "h-ber-su"
+   ],
+   "cityId": "berlin",
+   "stateId": "de-berlin",
+   "countryId": "germany",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 14,
+   "qualifications": [
+    "MD",
+    "Board training in Psychiatry"
+   ],
+   "conditions": [
+    "Depression",
+    "Anxiety disorders",
+    "Bipolar disorder",
+    "Schizophrenia"
+   ],
+   "procedures": [
+    "Psychiatric assessment",
+    "Pharmacotherapy",
+    "Neuromodulation"
+   ],
+   "interests": [
+    "Child and Adolescent Psychiatry",
+    "Anxiety disorders"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-markus-hoffmann",
+   "slug": "dr-markus-hoffmann",
+   "name": "Dr. Markus Hoffmann",
+   "title": "Consultant Orthopaedics",
+   "gender": "male",
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [
+    "orthopaedics--spine-surgery",
+    "orthopaedics--joint-replacement"
+   ],
+   "hospitalIds": [
+    "h-muc-io"
+   ],
+   "cityId": "munich",
+   "stateId": "de-bavaria",
+   "countryId": "germany",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 22,
+   "qualifications": [
+    "MD",
+    "Board training in Orthopaedics"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy"
+   ],
+   "interests": [
+    "Spine Surgery",
+    "Joint Replacement",
+    "Fractures"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-amira-nasser",
+   "slug": "dr-amira-nasser",
+   "name": "Dr. Amira Nasser",
+   "title": "Consultant Endocrinology",
+   "gender": "female",
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [
+    "endocrinology--diabetology"
+   ],
+   "hospitalIds": [
+    "h-auh-os"
+   ],
+   "cityId": "abu-dhabi",
+   "stateId": "ae-abu-dhabi",
+   "countryId": "united-arab-emirates",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": 11,
+   "qualifications": [
+    "MD",
+    "Board training in Endocrinology"
+   ],
+   "conditions": [
+    "Type 2 diabetes",
+    "Type 1 diabetes",
+    "Hypothyroidism",
+    "Hyperthyroidism"
+   ],
+   "procedures": [
+    "Continuous glucose monitoring",
+    "Thyroid ultrasound",
+    "Hormone testing"
+   ],
+   "interests": [
+    "Diabetology",
+    "Type 1 diabetes"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "d-chloe-laurent",
+   "slug": "dr-chloe-laurent",
+   "name": "Dr. Chloe Laurent",
+   "title": "Consultant Ophthalmology",
+   "gender": "female",
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [
+    "ophthalmology--glaucoma"
+   ],
+   "hospitalIds": [
+    "h-lon-th"
+   ],
+   "cityId": "london",
+   "stateId": "gb-england",
+   "countryId": "united-kingdom",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "consultationTypes": [
+    "in-person",
+    "online"
+   ],
+   "experienceYears": 10,
+   "qualifications": [
+    "MBBS",
+    "Board training in Ophthalmology"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "interests": [
+    "Glaucoma",
+    "Glaucoma"
+   ],
+   "verificationStatus": "unverified",
+   "partition": "global",
+   "isDemo": true
+  }
+ ]
+}

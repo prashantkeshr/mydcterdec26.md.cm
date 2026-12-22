@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "in-maharashtra",
+   "slug": "maharashtra",
+   "name": "Maharashtra",
+   "countryId": "india",
+   "type": "State"
+  },
+  {
+   "id": "in-delhi",
+   "slug": "delhi",
+   "name": "Delhi",
+   "countryId": "india",
+   "type": "Union Territory"
+  },
+  {
+   "id": "in-karnataka",
+   "slug": "karnataka",
+   "name": "Karnataka",
+   "countryId": "india",
+   "type": "State"
+  },
+  {
+   "id": "in-tamil-nadu",
+   "slug": "tamil-nadu",
+   "name": "Tamil Nadu",
+   "countryId": "india",
+   "type": "State"
+  },
+  {
+   "id": "in-telangana",
+   "slug": "telangana",
+   "name": "Telangana",
+   "countryId": "india",
+   "type": "State"
+  },
+  {
+   "id": "ae-dubai",
+   "slug": "dubai",
+   "name": "Dubai",
+   "countryId": "united-arab-emirates",
+   "type": "Emirate"
+  },
+  {
+   "id": "ae-abu-dhabi",
+   "slug": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "countryId": "united-arab-emirates",
+   "type": "Emirate"
+  },
+  {
+   "id": "th-bangkok",
+   "slug": "bangkok",
+   "name": "Bangkok",
+   "countryId": "thailand",
+   "type": "Province"
+  },
+  {
+   "id": "gb-england",
+   "slug": "england",
+   "name": "England",
+   "countryId": "united-kingdom",
+   "type": "Nation"
+  },
+  {
+   "id": "de-berlin",
+   "slug": "berlin",
+   "name": "Berlin",
+   "countryId": "germany",
+   "type": "State"
+  },
+  {
+   "id": "de-bavaria",
+   "slug": "bavaria",
+   "name": "Bavaria",
+   "countryId": "germany",
+   "type": "State"
+  },
+  {
+   "id": "us-new-york",
+   "slug": "new-york",
+   "name": "New York",
+   "countryId": "united-states",
+   "type": "State"
+  },
+  {
+   "id": "us-texas",
+   "slug": "texas",
+   "name": "Texas",
+   "countryId": "united-states",
+   "type": "State"
+  }
+ ]
+}

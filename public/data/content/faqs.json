@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "group": "Appointments",
+   "question": "Is an appointment request the same as a confirmed booking?",
+   "answer": "No. A request tells our coordination team what you need. An appointment is confirmed only after the healthcare provider confirms it, and we will tell you when that happens."
+  },
+  {
+   "group": "Appointments",
+   "question": "Do you show available appointment slots?",
+   "answer": "No. We do not have live access to provider calendars, so we never show slots. You tell us your preferred date and time and we check with the provider."
+  },
+  {
+   "group": "About mydoctar",
+   "question": "Is mydoctar a hospital or a medical provider?",
+   "answer": "No. We are a discovery and coordination service. We do not diagnose, treat or prescribe, and we are not a substitute for professional medical advice."
+  },
+  {
+   "group": "About mydoctar",
+   "question": "Are the doctors and hospitals on this site partners?",
+   "answer": "Not unless a profile says so. Listings are compiled from stated sources and a listing does not imply any partnership or endorsement."
+  },
+  {
+   "group": "Profiles",
+   "question": "What do the verification labels mean?",
+   "answer": "Unverified means we have not checked the credentials. Partially verified means some details were checked against a source. Professionally verified means registration and qualifications were checked with the relevant authority. Doctor-claimed means the doctor manages the profile. Labels are only applied after an actual check."
+  },
+  {
+   "group": "Profiles",
+   "question": "Why do some profile fields say \"Not provided\"?",
+   "answer": "We do not invent information. If a detail has not been supplied or checked, we say so rather than leave it blank or guess."
+  },
+  {
+   "group": "Profiles",
+   "question": "Are the profiles on this demonstration site real?",
+   "answer": "No. Records marked \"Demonstration record\" are fictional and exist to show how real profiles will look."
+  },
+  {
+   "group": "Privacy",
+   "question": "Should I send medical records in the enquiry form?",
+   "answer": "No. Keep the message short and do not include sensitive medical details. Our team will tell you how to share records securely if needed."
+  },
+  {
+   "group": "Emergencies",
+   "question": "Can I use this website in a medical emergency?",
+   "answer": "No. In an emergency contact your local emergency number or go to the nearest emergency department."
+  }
+ ]
+}

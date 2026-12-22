@@ -1,0 +1,91 @@
+{
+ "version": 1,
+ "submission": {
+  "mode": "mailto",
+  "endpoint": "",
+  "method": "POST",
+  "note": "Set `endpoint` (or VITE_ENQUIRY_ENDPOINT) to a secure form service URL to send enquiries directly. While empty, the form prepares an email draft instead."
+ },
+ "contact": {
+  "email": "enquiries@mydoctar.example",
+  "whatsappNumber": "",
+  "whatsappMessage": "Hello, I would like help with a doctor appointment request.",
+  "placeholder": true
+ },
+ "consultationTypes": [
+  {
+   "id": "in-person",
+   "label": "In-person"
+  },
+  {
+   "id": "online",
+   "label": "Online"
+  },
+  {
+   "id": "either",
+   "label": "No preference"
+  }
+ ],
+ "timePreferences": [
+  {
+   "id": "morning",
+   "label": "Morning"
+  },
+  {
+   "id": "afternoon",
+   "label": "Afternoon"
+  },
+  {
+   "id": "evening",
+   "label": "Evening"
+  },
+  {
+   "id": "any",
+   "label": "Any time"
+  }
+ ],
+ "countryDialCodes": [
+  [
+   "India",
+   "+91"
+  ],
+  [
+   "United Arab Emirates",
+   "+971"
+  ],
+  [
+   "Singapore",
+   "+65"
+  ],
+  [
+   "Thailand",
+   "+66"
+  ],
+  [
+   "United Kingdom",
+   "+44"
+  ],
+  [
+   "Germany",
+   "+49"
+  ],
+  [
+   "United States",
+   "+1"
+  ],
+  [
+   "Other",
+   "+"
+  ]
+ ],
+ "messageMaxLength": 500,
+ "future": [
+  "real-time availability",
+  "hospital scheduling systems",
+  "confirmation",
+  "rescheduling and cancellation",
+  "patient accounts",
+  "notifications",
+  "payments"
+ ]
+}

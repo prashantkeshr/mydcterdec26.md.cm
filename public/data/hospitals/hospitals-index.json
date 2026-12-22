@@ -1,0 +1,326 @@
+{
+ "version": 1,
+ "partitions": {
+  "india": "hospitals-india.json",
+  "global": "hospitals-global.json"
+ },
+ "items": [
+  {
+   "id": "h-mum-mer",
+   "slug": "demo-meridian-multispecialty-hospital",
+   "name": "Demo Meridian Multispecialty Hospital",
+   "category": "multispecialty",
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "departments": [
+    "cardiology",
+    "neurology",
+    "orthopaedics",
+    "dermatology",
+    "oncology",
+    "paediatrics",
+    "pulmonology",
+    "rheumatology",
+    "general-medicine",
+    "general-surgery",
+    "gastroenterology",
+    "psychiatry"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-del-cr",
+   "slug": "demo-crestview-institute-of-medical-sciences",
+   "name": "Demo Crestview Institute of Medical Sciences",
+   "category": "institution",
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "departments": [
+    "orthopaedics",
+    "gastroenterology",
+    "oncology",
+    "endocrinology",
+    "general-surgery",
+    "neurology",
+    "cardiology",
+    "nephrology",
+    "urology"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-blr-ev",
+   "slug": "demo-evergreen-heart-and-vascular-centre",
+   "name": "Demo Evergreen Heart and Vascular Centre",
+   "category": "specialty",
+   "cityId": "bengaluru",
+   "stateId": "in-karnataka",
+   "countryId": "india",
+   "departments": [
+    "cardiology",
+    "general-medicine"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-blr-dx",
+   "slug": "demo-lumen-diagnostic-centre",
+   "name": "Demo Lumen Diagnostic Centre",
+   "category": "diagnostic",
+   "cityId": "bengaluru",
+   "stateId": "in-karnataka",
+   "countryId": "india",
+   "departments": [
+    "general-medicine"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-che-vi",
+   "slug": "demo-vision-care-eye-hospital",
+   "name": "Demo Vision Care Eye Hospital",
+   "category": "eye",
+   "cityId": "chennai",
+   "stateId": "in-tamil-nadu",
+   "countryId": "india",
+   "departments": [
+    "ophthalmology"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-che-ma",
+   "slug": "demo-marina-women-and-children-s-hospital",
+   "name": "Demo Marina Women and Children's Hospital",
+   "category": "specialty",
+   "cityId": "chennai",
+   "stateId": "in-tamil-nadu",
+   "countryId": "india",
+   "departments": [
+    "gynaecology",
+    "paediatrics"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-hyd-ap",
+   "slug": "demo-aarogya-multispecialty-hospital",
+   "name": "Demo Aarogya Multispecialty Hospital",
+   "category": "multispecialty",
+   "cityId": "hyderabad",
+   "stateId": "in-telangana",
+   "countryId": "india",
+   "departments": [
+    "urology",
+    "nephrology",
+    "psychiatry",
+    "general-medicine",
+    "cardiology",
+    "gastroenterology"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-hyd-sm",
+   "slug": "demo-smileworks-dental-hospital",
+   "name": "Demo SmileWorks Dental Hospital",
+   "category": "dental",
+   "cityId": "hyderabad",
+   "stateId": "in-telangana",
+   "countryId": "india",
+   "departments": [
+    "dentistry"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-mum-rh",
+   "slug": "demo-renew-rehabilitation-centre",
+   "name": "Demo Renew Rehabilitation Centre",
+   "category": "rehabilitation",
+   "cityId": "mumbai",
+   "stateId": "in-maharashtra",
+   "countryId": "india",
+   "departments": [
+    "orthopaedics",
+    "neurology"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-del-fc",
+   "slug": "demo-familyfirst-clinic",
+   "name": "Demo FamilyFirst Clinic",
+   "category": "clinic",
+   "cityId": "new-delhi",
+   "stateId": "in-delhi",
+   "countryId": "india",
+   "departments": [
+    "general-medicine",
+    "general-surgery",
+    "paediatrics"
+   ],
+   "partition": "india",
+   "isDemo": true
+  },
+  {
+   "id": "h-dxb-gh",
+   "slug": "demo-gulf-horizon-hospital",
+   "name": "Demo Gulf Horizon Hospital",
+   "category": "multispecialty",
+   "cityId": "dubai",
+   "stateId": "ae-dubai",
+   "countryId": "united-arab-emirates",
+   "departments": [
+    "cardiology",
+    "orthopaedics",
+    "neurology",
+    "gynaecology",
+    "dermatology",
+    "general-medicine"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-auh-os",
+   "slug": "demo-oasis-specialty-hospital",
+   "name": "Demo Oasis Specialty Hospital",
+   "category": "specialty",
+   "cityId": "abu-dhabi",
+   "stateId": "ae-abu-dhabi",
+   "countryId": "united-arab-emirates",
+   "departments": [
+    "oncology",
+    "gastroenterology",
+    "endocrinology"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-lon-th",
+   "slug": "demo-thameside-clinic",
+   "name": "Demo Thameside Clinic",
+   "category": "clinic",
+   "cityId": "london",
+   "stateId": "gb-england",
+   "countryId": "united-kingdom",
+   "departments": [
+    "gynaecology",
+    "ophthalmology",
+    "general-medicine"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-nyc-hm",
+   "slug": "demo-hudson-medical-institute",
+   "name": "Demo Hudson Medical Institute",
+   "category": "institution",
+   "cityId": "new-york-city",
+   "stateId": "us-new-york",
+   "countryId": "united-states",
+   "departments": [
+    "neurology",
+    "paediatrics",
+    "oncology",
+    "cardiology"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-hou-ls",
+   "slug": "demo-lone-star-heart-hospital",
+   "name": "Demo Lone Star Heart Hospital",
+   "category": "specialty",
+   "cityId": "houston",
+   "stateId": "us-texas",
+   "countryId": "united-states",
+   "departments": [
+    "cardiology"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-sin-lc",
+   "slug": "demo-lion-city-multispecialty-hospital",
+   "name": "Demo Lion City Multispecialty Hospital",
+   "category": "multispecialty",
+   "cityId": "singapore",
+   "stateId": null,
+   "countryId": "singapore",
+   "departments": [
+    "dermatology",
+    "gastroenterology",
+    "cardiology",
+    "oncology",
+    "general-medicine"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-bkk-cp",
+   "slug": "demo-chao-phraya-international-hospital",
+   "name": "Demo Chao Phraya International Hospital",
+   "category": "multispecialty",
+   "cityId": "bangkok",
+   "stateId": "th-bangkok",
+   "countryId": "thailand",
+   "departments": [
+    "orthopaedics",
+    "cardiology",
+    "dermatology",
+    "general-medicine"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-ber-su",
+   "slug": "demo-spree-university-hospital",
+   "name": "Demo Spree University Hospital",
+   "category": "institution",
+   "cityId": "berlin",
+   "stateId": "de-berlin",
+   "countryId": "germany",
+   "departments": [
+    "psychiatry",
+    "neurology",
+    "oncology"
+   ],
+   "partition": "global",
+   "isDemo": true
+  },
+  {
+   "id": "h-muc-io",
+   "slug": "demo-isar-orthopaedic-centre",
+   "name": "Demo Isar Orthopaedic Centre",
+   "category": "specialty",
+   "cityId": "munich",
+   "stateId": "de-bavaria",
+   "countryId": "germany",
+   "departments": [
+    "orthopaedics",
+    "rheumatology"
+   ],
+   "partition": "global",
+   "isDemo": true
+  }
+ ]
+}

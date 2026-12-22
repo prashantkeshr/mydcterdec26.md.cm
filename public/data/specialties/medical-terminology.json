@@ -1,0 +1,1880 @@
+{
+ "version": 1,
+ "note": "Educational lookup used only to route searches to specialties. It is not a diagnostic tool.",
+ "synonymGroups": [
+  [
+   "doctor",
+   "physician",
+   "specialist",
+   "consultant",
+   "dr",
+   "doc"
+  ],
+  [
+   "hospital",
+   "medical centre",
+   "medical center",
+   "clinic",
+   "institute"
+  ],
+  [
+   "surgery",
+   "surgeon",
+   "operation",
+   "surgical"
+  ],
+  [
+   "gynecology",
+   "gynaecology",
+   "gyn"
+  ],
+  [
+   "orthopedic",
+   "orthopaedic",
+   "orthopedics",
+   "orthopaedics"
+  ],
+  [
+   "pediatric",
+   "paediatric",
+   "pediatrics",
+   "paediatrics",
+   "child",
+   "children",
+   "kids"
+  ],
+  [
+   "cardiac",
+   "cardio",
+   "heart"
+  ],
+  [
+   "oncology",
+   "cancer"
+  ],
+  [
+   "online",
+   "video",
+   "teleconsultation",
+   "telemedicine",
+   "tele"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "lay-heart-specialist",
+   "kind": "lay-term",
+   "term": "heart specialist",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "lay-heart-doctor",
+   "kind": "lay-term",
+   "term": "heart doctor",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "lay-cardiac-doctor",
+   "kind": "lay-term",
+   "term": "cardiac doctor",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "alias-cardiologist",
+   "kind": "specialty-alias",
+   "term": "cardiologist",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "alias-cardiac",
+   "kind": "specialty-alias",
+   "term": "cardiac",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "cond-coronary-artery-disease-cardiology",
+   "kind": "condition",
+   "term": "Coronary artery disease",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "cond-hypertension-cardiology",
+   "kind": "condition",
+   "term": "Hypertension",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "cond-heart-failure-cardiology",
+   "kind": "condition",
+   "term": "Heart failure",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "cond-arrhythmia-cardiology",
+   "kind": "condition",
+   "term": "Arrhythmia",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "cond-valvular-heart-disease-cardiology",
+   "kind": "condition",
+   "term": "Valvular heart disease",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "proc-coronary-angiography-cardiology",
+   "kind": "procedure",
+   "term": "Coronary angiography",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "proc-angioplasty-and-stenting-cardiology",
+   "kind": "procedure",
+   "term": "Angioplasty and stenting",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "proc-echocardiography-cardiology",
+   "kind": "procedure",
+   "term": "Echocardiography",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "proc-pacemaker-implantation-cardiology",
+   "kind": "procedure",
+   "term": "Pacemaker implantation",
+   "synonyms": [],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "lay-brain-specialist",
+   "kind": "lay-term",
+   "term": "brain specialist",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "lay-brain-doctor",
+   "kind": "lay-term",
+   "term": "brain doctor",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "lay-nerve-doctor",
+   "kind": "lay-term",
+   "term": "nerve doctor",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "alias-neurologist",
+   "kind": "specialty-alias",
+   "term": "neurologist",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "alias-neuro",
+   "kind": "specialty-alias",
+   "term": "neuro",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "cond-stroke-neurology",
+   "kind": "condition",
+   "term": "Stroke",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "cond-epilepsy-neurology",
+   "kind": "condition",
+   "term": "Epilepsy",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "cond-migraine-neurology",
+   "kind": "condition",
+   "term": "Migraine",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "cond-parkinson-s-disease-neurology",
+   "kind": "condition",
+   "term": "Parkinson's disease",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "cond-multiple-sclerosis-neurology",
+   "kind": "condition",
+   "term": "Multiple sclerosis",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "proc-eeg-neurology",
+   "kind": "procedure",
+   "term": "EEG",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "proc-nerve-conduction-study-neurology",
+   "kind": "procedure",
+   "term": "Nerve conduction study",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "proc-lumbar-puncture-neurology",
+   "kind": "procedure",
+   "term": "Lumbar puncture",
+   "synonyms": [],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "lay-cancer-doctor",
+   "kind": "lay-term",
+   "term": "cancer doctor",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "lay-cancer-specialist",
+   "kind": "lay-term",
+   "term": "cancer specialist",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "lay-tumour-doctor",
+   "kind": "lay-term",
+   "term": "tumour doctor",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "alias-oncologist",
+   "kind": "specialty-alias",
+   "term": "oncologist",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "alias-cancer-care",
+   "kind": "specialty-alias",
+   "term": "cancer care",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "cond-breast-cancer-oncology",
+   "kind": "condition",
+   "term": "Breast cancer",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "cond-lung-cancer-oncology",
+   "kind": "condition",
+   "term": "Lung cancer",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "cond-colorectal-cancer-oncology",
+   "kind": "condition",
+   "term": "Colorectal cancer",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "cond-lymphoma-oncology",
+   "kind": "condition",
+   "term": "Lymphoma",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "cond-prostate-cancer-oncology",
+   "kind": "condition",
+   "term": "Prostate cancer",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "proc-chemotherapy-oncology",
+   "kind": "procedure",
+   "term": "Chemotherapy",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "proc-radiotherapy-oncology",
+   "kind": "procedure",
+   "term": "Radiotherapy",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "proc-immunotherapy-oncology",
+   "kind": "procedure",
+   "term": "Immunotherapy",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "proc-tumour-resection-oncology",
+   "kind": "procedure",
+   "term": "Tumour resection",
+   "synonyms": [],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "lay-bone-doctor",
+   "kind": "lay-term",
+   "term": "bone doctor",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "lay-bone-specialist",
+   "kind": "lay-term",
+   "term": "bone specialist",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "lay-joint-doctor",
+   "kind": "lay-term",
+   "term": "joint doctor",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "lay-bone-surgeon",
+   "kind": "lay-term",
+   "term": "bone surgeon",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "alias-orthopedics",
+   "kind": "specialty-alias",
+   "term": "orthopedics",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "alias-orthopaedic",
+   "kind": "specialty-alias",
+   "term": "orthopaedic",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "alias-orthopedic",
+   "kind": "specialty-alias",
+   "term": "orthopedic",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "alias-orthopaedist",
+   "kind": "specialty-alias",
+   "term": "orthopaedist",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "cond-osteoarthritis-orthopaedics",
+   "kind": "condition",
+   "term": "Osteoarthritis",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "cond-fractures-orthopaedics",
+   "kind": "condition",
+   "term": "Fractures",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "cond-acl-injury-orthopaedics",
+   "kind": "condition",
+   "term": "ACL injury",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "cond-scoliosis-orthopaedics",
+   "kind": "condition",
+   "term": "Scoliosis",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "cond-slipped-disc-orthopaedics",
+   "kind": "condition",
+   "term": "Slipped disc",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "proc-knee-replacement-orthopaedics",
+   "kind": "procedure",
+   "term": "Knee replacement",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "proc-hip-replacement-orthopaedics",
+   "kind": "procedure",
+   "term": "Hip replacement",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "proc-arthroscopy-orthopaedics",
+   "kind": "procedure",
+   "term": "Arthroscopy",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "proc-spinal-fusion-orthopaedics",
+   "kind": "procedure",
+   "term": "Spinal fusion",
+   "synonyms": [],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "lay-skin-doctor",
+   "kind": "lay-term",
+   "term": "skin doctor",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "lay-skin-specialist",
+   "kind": "lay-term",
+   "term": "skin specialist",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "lay-hair-doctor",
+   "kind": "lay-term",
+   "term": "hair doctor",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "alias-dermatologist",
+   "kind": "specialty-alias",
+   "term": "dermatologist",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "alias-skin",
+   "kind": "specialty-alias",
+   "term": "skin",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "cond-acne-dermatology",
+   "kind": "condition",
+   "term": "Acne",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "cond-eczema-dermatology",
+   "kind": "condition",
+   "term": "Eczema",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "cond-psoriasis-dermatology",
+   "kind": "condition",
+   "term": "Psoriasis",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "cond-alopecia-dermatology",
+   "kind": "condition",
+   "term": "Alopecia",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "cond-vitiligo-dermatology",
+   "kind": "condition",
+   "term": "Vitiligo",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "proc-skin-biopsy-dermatology",
+   "kind": "procedure",
+   "term": "Skin biopsy",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "proc-phototherapy-dermatology",
+   "kind": "procedure",
+   "term": "Phototherapy",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "proc-laser-treatment-dermatology",
+   "kind": "procedure",
+   "term": "Laser treatment",
+   "synonyms": [],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "lay-stomach-doctor",
+   "kind": "lay-term",
+   "term": "stomach doctor",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "lay-digestive-specialist",
+   "kind": "lay-term",
+   "term": "digestive specialist",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "lay-liver-doctor",
+   "kind": "lay-term",
+   "term": "liver doctor",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "lay-gut-doctor",
+   "kind": "lay-term",
+   "term": "gut doctor",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "alias-gastroenterologist",
+   "kind": "specialty-alias",
+   "term": "gastroenterologist",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "alias-gastro",
+   "kind": "specialty-alias",
+   "term": "gastro",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "alias-gi",
+   "kind": "specialty-alias",
+   "term": "gi",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "cond-gerd-gastroenterology",
+   "kind": "condition",
+   "term": "GERD",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "cond-irritable-bowel-syndrome-gastroenterology",
+   "kind": "condition",
+   "term": "Irritable bowel syndrome",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "cond-crohn-s-disease-gastroenterology",
+   "kind": "condition",
+   "term": "Crohn's disease",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "cond-fatty-liver-disease-gastroenterology",
+   "kind": "condition",
+   "term": "Fatty liver disease",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "cond-hepatitis-gastroenterology",
+   "kind": "condition",
+   "term": "Hepatitis",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "proc-colonoscopy-gastroenterology",
+   "kind": "procedure",
+   "term": "Colonoscopy",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "proc-upper-gi-endoscopy-gastroenterology",
+   "kind": "procedure",
+   "term": "Upper GI endoscopy",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "proc-ercp-gastroenterology",
+   "kind": "procedure",
+   "term": "ERCP",
+   "synonyms": [],
+   "specialtyId": "gastroenterology"
+  },
+  {
+   "id": "lay-kidney-doctor",
+   "kind": "lay-term",
+   "term": "kidney doctor",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "lay-kidney-specialist",
+   "kind": "lay-term",
+   "term": "kidney specialist",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "alias-nephrologist",
+   "kind": "specialty-alias",
+   "term": "nephrologist",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "alias-renal",
+   "kind": "specialty-alias",
+   "term": "renal",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "cond-chronic-kidney-disease-nephrology",
+   "kind": "condition",
+   "term": "Chronic kidney disease",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "cond-kidney-stones-nephrology",
+   "kind": "condition",
+   "term": "Kidney stones",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "cond-nephrotic-syndrome-nephrology",
+   "kind": "condition",
+   "term": "Nephrotic syndrome",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "cond-acute-kidney-injury-nephrology",
+   "kind": "condition",
+   "term": "Acute kidney injury",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "proc-haemodialysis-nephrology",
+   "kind": "procedure",
+   "term": "Haemodialysis",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "proc-peritoneal-dialysis-nephrology",
+   "kind": "procedure",
+   "term": "Peritoneal dialysis",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "proc-kidney-biopsy-nephrology",
+   "kind": "procedure",
+   "term": "Kidney biopsy",
+   "synonyms": [],
+   "specialtyId": "nephrology"
+  },
+  {
+   "id": "lay-urine-doctor",
+   "kind": "lay-term",
+   "term": "urine doctor",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "lay-prostate-doctor",
+   "kind": "lay-term",
+   "term": "prostate doctor",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "alias-urologist",
+   "kind": "specialty-alias",
+   "term": "urologist",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "alias-urological",
+   "kind": "specialty-alias",
+   "term": "urological",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "cond-kidney-stones-urology",
+   "kind": "condition",
+   "term": "Kidney stones",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "cond-enlarged-prostate-urology",
+   "kind": "condition",
+   "term": "Enlarged prostate",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "cond-urinary-incontinence-urology",
+   "kind": "condition",
+   "term": "Urinary incontinence",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "cond-urinary-tract-infection-urology",
+   "kind": "condition",
+   "term": "Urinary tract infection",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "proc-cystoscopy-urology",
+   "kind": "procedure",
+   "term": "Cystoscopy",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "proc-lithotripsy-urology",
+   "kind": "procedure",
+   "term": "Lithotripsy",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "proc-prostate-surgery-urology",
+   "kind": "procedure",
+   "term": "Prostate surgery",
+   "synonyms": [],
+   "specialtyId": "urology"
+  },
+  {
+   "id": "lay-women-doctor",
+   "kind": "lay-term",
+   "term": "women doctor",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "lay-women-s-doctor",
+   "kind": "lay-term",
+   "term": "women's doctor",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "lay-pregnancy-doctor",
+   "kind": "lay-term",
+   "term": "pregnancy doctor",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "lay-maternity-doctor",
+   "kind": "lay-term",
+   "term": "maternity doctor",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "alias-gynecology",
+   "kind": "specialty-alias",
+   "term": "gynecology",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "alias-gynecologist",
+   "kind": "specialty-alias",
+   "term": "gynecologist",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "alias-gynaecologist",
+   "kind": "specialty-alias",
+   "term": "gynaecologist",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "alias-obstetrics",
+   "kind": "specialty-alias",
+   "term": "obstetrics",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "alias-obgyn",
+   "kind": "specialty-alias",
+   "term": "obgyn",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "alias-ob-gyn",
+   "kind": "specialty-alias",
+   "term": "ob-gyn",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "cond-polycystic-ovary-syndrome-gynaecology",
+   "kind": "condition",
+   "term": "Polycystic ovary syndrome",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "cond-endometriosis-gynaecology",
+   "kind": "condition",
+   "term": "Endometriosis",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "cond-fibroids-gynaecology",
+   "kind": "condition",
+   "term": "Fibroids",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "cond-infertility-gynaecology",
+   "kind": "condition",
+   "term": "Infertility",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "cond-high-risk-pregnancy-gynaecology",
+   "kind": "condition",
+   "term": "High-risk pregnancy",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "proc-hysteroscopy-gynaecology",
+   "kind": "procedure",
+   "term": "Hysteroscopy",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "proc-laparoscopic-surgery-gynaecology",
+   "kind": "procedure",
+   "term": "Laparoscopic surgery",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "proc-antenatal-care-gynaecology",
+   "kind": "procedure",
+   "term": "Antenatal care",
+   "synonyms": [],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "lay-child-doctor",
+   "kind": "lay-term",
+   "term": "child doctor",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "lay-kids-doctor",
+   "kind": "lay-term",
+   "term": "kids doctor",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "lay-baby-doctor",
+   "kind": "lay-term",
+   "term": "baby doctor",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "lay-children-specialist",
+   "kind": "lay-term",
+   "term": "children specialist",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "alias-pediatrics",
+   "kind": "specialty-alias",
+   "term": "pediatrics",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "alias-pediatrician",
+   "kind": "specialty-alias",
+   "term": "pediatrician",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "alias-paediatrician",
+   "kind": "specialty-alias",
+   "term": "paediatrician",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "alias-child-health",
+   "kind": "specialty-alias",
+   "term": "child health",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "cond-childhood-asthma-paediatrics",
+   "kind": "condition",
+   "term": "Childhood asthma",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "cond-neonatal-jaundice-paediatrics",
+   "kind": "condition",
+   "term": "Neonatal jaundice",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "cond-developmental-delay-paediatrics",
+   "kind": "condition",
+   "term": "Developmental delay",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "cond-childhood-infections-paediatrics",
+   "kind": "condition",
+   "term": "Childhood infections",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "proc-childhood-immunisation-paediatrics",
+   "kind": "procedure",
+   "term": "Childhood immunisation",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "proc-developmental-assessment-paediatrics",
+   "kind": "procedure",
+   "term": "Developmental assessment",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "proc-newborn-screening-paediatrics",
+   "kind": "procedure",
+   "term": "Newborn screening",
+   "synonyms": [],
+   "specialtyId": "paediatrics"
+  },
+  {
+   "id": "lay-eye-doctor",
+   "kind": "lay-term",
+   "term": "eye doctor",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "lay-eye-specialist",
+   "kind": "lay-term",
+   "term": "eye specialist",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "lay-vision-doctor",
+   "kind": "lay-term",
+   "term": "vision doctor",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "alias-ophthalmologist",
+   "kind": "specialty-alias",
+   "term": "ophthalmologist",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "alias-eye",
+   "kind": "specialty-alias",
+   "term": "eye",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "cond-cataract-ophthalmology",
+   "kind": "condition",
+   "term": "Cataract",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "cond-glaucoma-ophthalmology",
+   "kind": "condition",
+   "term": "Glaucoma",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "cond-diabetic-retinopathy-ophthalmology",
+   "kind": "condition",
+   "term": "Diabetic retinopathy",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "cond-myopia-ophthalmology",
+   "kind": "condition",
+   "term": "Myopia",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "cond-dry-eye-ophthalmology",
+   "kind": "condition",
+   "term": "Dry eye",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "proc-cataract-surgery-ophthalmology",
+   "kind": "procedure",
+   "term": "Cataract surgery",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "proc-lasik-ophthalmology",
+   "kind": "procedure",
+   "term": "LASIK",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "proc-retinal-laser-therapy-ophthalmology",
+   "kind": "procedure",
+   "term": "Retinal laser therapy",
+   "synonyms": [],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "lay-mental-health-doctor",
+   "kind": "lay-term",
+   "term": "mental health doctor",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "lay-mind-doctor",
+   "kind": "lay-term",
+   "term": "mind doctor",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "alias-psychiatrist",
+   "kind": "specialty-alias",
+   "term": "psychiatrist",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "alias-mental-health",
+   "kind": "specialty-alias",
+   "term": "mental health",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "cond-depression-psychiatry",
+   "kind": "condition",
+   "term": "Depression",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "cond-anxiety-disorders-psychiatry",
+   "kind": "condition",
+   "term": "Anxiety disorders",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "cond-bipolar-disorder-psychiatry",
+   "kind": "condition",
+   "term": "Bipolar disorder",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "cond-schizophrenia-psychiatry",
+   "kind": "condition",
+   "term": "Schizophrenia",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "proc-psychiatric-assessment-psychiatry",
+   "kind": "procedure",
+   "term": "Psychiatric assessment",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "proc-pharmacotherapy-psychiatry",
+   "kind": "procedure",
+   "term": "Pharmacotherapy",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "proc-neuromodulation-psychiatry",
+   "kind": "procedure",
+   "term": "Neuromodulation",
+   "synonyms": [],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "lay-lung-doctor",
+   "kind": "lay-term",
+   "term": "lung doctor",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "lay-chest-doctor",
+   "kind": "lay-term",
+   "term": "chest doctor",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "lay-breathing-doctor",
+   "kind": "lay-term",
+   "term": "breathing doctor",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "alias-pulmonologist",
+   "kind": "specialty-alias",
+   "term": "pulmonologist",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "alias-respiratory",
+   "kind": "specialty-alias",
+   "term": "respiratory",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "alias-chest-physician",
+   "kind": "specialty-alias",
+   "term": "chest physician",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "cond-asthma-pulmonology",
+   "kind": "condition",
+   "term": "Asthma",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "cond-copd-pulmonology",
+   "kind": "condition",
+   "term": "COPD",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "cond-pneumonia-pulmonology",
+   "kind": "condition",
+   "term": "Pneumonia",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "cond-sleep-apnoea-pulmonology",
+   "kind": "condition",
+   "term": "Sleep apnoea",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "cond-interstitial-lung-disease-pulmonology",
+   "kind": "condition",
+   "term": "Interstitial lung disease",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "proc-bronchoscopy-pulmonology",
+   "kind": "procedure",
+   "term": "Bronchoscopy",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "proc-spirometry-pulmonology",
+   "kind": "procedure",
+   "term": "Spirometry",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "proc-sleep-study-pulmonology",
+   "kind": "procedure",
+   "term": "Sleep study",
+   "synonyms": [],
+   "specialtyId": "pulmonology"
+  },
+  {
+   "id": "lay-diabetes-doctor",
+   "kind": "lay-term",
+   "term": "diabetes doctor",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "lay-thyroid-doctor",
+   "kind": "lay-term",
+   "term": "thyroid doctor",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "lay-hormone-doctor",
+   "kind": "lay-term",
+   "term": "hormone doctor",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "lay-sugar-doctor",
+   "kind": "lay-term",
+   "term": "sugar doctor",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "alias-endocrinologist",
+   "kind": "specialty-alias",
+   "term": "endocrinologist",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "alias-diabetologist",
+   "kind": "specialty-alias",
+   "term": "diabetologist",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "alias-hormone",
+   "kind": "specialty-alias",
+   "term": "hormone",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "cond-type-2-diabetes-endocrinology",
+   "kind": "condition",
+   "term": "Type 2 diabetes",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "cond-type-1-diabetes-endocrinology",
+   "kind": "condition",
+   "term": "Type 1 diabetes",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "cond-hypothyroidism-endocrinology",
+   "kind": "condition",
+   "term": "Hypothyroidism",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "cond-hyperthyroidism-endocrinology",
+   "kind": "condition",
+   "term": "Hyperthyroidism",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "cond-obesity-endocrinology",
+   "kind": "condition",
+   "term": "Obesity",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "proc-continuous-glucose-monitoring-endocrinology",
+   "kind": "procedure",
+   "term": "Continuous glucose monitoring",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "proc-thyroid-ultrasound-endocrinology",
+   "kind": "procedure",
+   "term": "Thyroid ultrasound",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "proc-hormone-testing-endocrinology",
+   "kind": "procedure",
+   "term": "Hormone testing",
+   "synonyms": [],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "lay-arthritis-doctor",
+   "kind": "lay-term",
+   "term": "arthritis doctor",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "lay-autoimmune-doctor",
+   "kind": "lay-term",
+   "term": "autoimmune doctor",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "alias-rheumatologist",
+   "kind": "specialty-alias",
+   "term": "rheumatologist",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "alias-rheumatic",
+   "kind": "specialty-alias",
+   "term": "rheumatic",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "cond-rheumatoid-arthritis-rheumatology",
+   "kind": "condition",
+   "term": "Rheumatoid arthritis",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "cond-lupus-rheumatology",
+   "kind": "condition",
+   "term": "Lupus",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "cond-ankylosing-spondylitis-rheumatology",
+   "kind": "condition",
+   "term": "Ankylosing spondylitis",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "cond-gout-rheumatology",
+   "kind": "condition",
+   "term": "Gout",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "proc-joint-injection-rheumatology",
+   "kind": "procedure",
+   "term": "Joint injection",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "proc-biologic-therapy-rheumatology",
+   "kind": "procedure",
+   "term": "Biologic therapy",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "proc-autoantibody-testing-rheumatology",
+   "kind": "procedure",
+   "term": "Autoantibody testing",
+   "synonyms": [],
+   "specialtyId": "rheumatology"
+  },
+  {
+   "id": "lay-tooth-doctor",
+   "kind": "lay-term",
+   "term": "tooth doctor",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "lay-teeth-doctor",
+   "kind": "lay-term",
+   "term": "teeth doctor",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "lay-dental-surgeon",
+   "kind": "lay-term",
+   "term": "dental surgeon",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "alias-dentist",
+   "kind": "specialty-alias",
+   "term": "dentist",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "alias-dental",
+   "kind": "specialty-alias",
+   "term": "dental",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "alias-teeth",
+   "kind": "specialty-alias",
+   "term": "teeth",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "cond-dental-caries-dentistry",
+   "kind": "condition",
+   "term": "Dental caries",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "cond-gum-disease-dentistry",
+   "kind": "condition",
+   "term": "Gum disease",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "cond-malocclusion-dentistry",
+   "kind": "condition",
+   "term": "Malocclusion",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "cond-impacted-wisdom-teeth-dentistry",
+   "kind": "condition",
+   "term": "Impacted wisdom teeth",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "proc-root-canal-treatment-dentistry",
+   "kind": "procedure",
+   "term": "Root canal treatment",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "proc-dental-implants-dentistry",
+   "kind": "procedure",
+   "term": "Dental implants",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "proc-braces-and-aligners-dentistry",
+   "kind": "procedure",
+   "term": "Braces and aligners",
+   "synonyms": [],
+   "specialtyId": "dentistry"
+  },
+  {
+   "id": "lay-family-doctor",
+   "kind": "lay-term",
+   "term": "family doctor",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "lay-physician",
+   "kind": "lay-term",
+   "term": "physician",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "lay-general-doctor",
+   "kind": "lay-term",
+   "term": "general doctor",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "lay-gp",
+   "kind": "lay-term",
+   "term": "gp",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "alias-general-practitioner",
+   "kind": "specialty-alias",
+   "term": "general practitioner",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "alias-internal-medicine",
+   "kind": "specialty-alias",
+   "term": "internal medicine",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "alias-internist",
+   "kind": "specialty-alias",
+   "term": "internist",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "alias-general-physician",
+   "kind": "specialty-alias",
+   "term": "general physician",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "cond-fever-general-medicine",
+   "kind": "condition",
+   "term": "Fever",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "cond-diabetes-follow-up-general-medicine",
+   "kind": "condition",
+   "term": "Diabetes follow-up",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "cond-hypertension-follow-up-general-medicine",
+   "kind": "condition",
+   "term": "Hypertension follow-up",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "cond-preventive-health-check-general-medicine",
+   "kind": "condition",
+   "term": "Preventive health check",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "proc-health-check-up-general-medicine",
+   "kind": "procedure",
+   "term": "Health check-up",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "proc-vaccination-advice-general-medicine",
+   "kind": "procedure",
+   "term": "Vaccination advice",
+   "synonyms": [],
+   "specialtyId": "general-medicine"
+  },
+  {
+   "id": "lay-surgeon",
+   "kind": "lay-term",
+   "term": "surgeon",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "lay-operation-doctor",
+   "kind": "lay-term",
+   "term": "operation doctor",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "alias-general-surgeon",
+   "kind": "specialty-alias",
+   "term": "general surgeon",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "alias-surgery",
+   "kind": "specialty-alias",
+   "term": "surgery",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "cond-hernia-general-surgery",
+   "kind": "condition",
+   "term": "Hernia",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "cond-gallstones-general-surgery",
+   "kind": "condition",
+   "term": "Gallstones",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "cond-appendicitis-general-surgery",
+   "kind": "condition",
+   "term": "Appendicitis",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "cond-obesity-requiring-surgery-general-surgery",
+   "kind": "condition",
+   "term": "Obesity requiring surgery",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "proc-hernia-repair-general-surgery",
+   "kind": "procedure",
+   "term": "Hernia repair",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "proc-laparoscopic-cholecystectomy-general-surgery",
+   "kind": "procedure",
+   "term": "Laparoscopic cholecystectomy",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "proc-appendectomy-general-surgery",
+   "kind": "procedure",
+   "term": "Appendectomy",
+   "synonyms": [],
+   "specialtyId": "general-surgery"
+  },
+  {
+   "id": "lay-cancer",
+   "kind": "lay-term",
+   "term": "cancer",
+   "synonyms": [
+    "tumor",
+    "tumour",
+    "malignancy",
+    "chemo"
+   ],
+   "specialtyId": "oncology"
+  },
+  {
+   "id": "lay-bones",
+   "kind": "lay-term",
+   "term": "bones",
+   "synonyms": [
+    "fracture",
+    "broken bone",
+    "joint pain",
+    "back pain",
+    "knee pain"
+   ],
+   "specialtyId": "orthopaedics"
+  },
+  {
+   "id": "lay-sugar",
+   "kind": "lay-term",
+   "term": "sugar",
+   "synonyms": [
+    "diabetes",
+    "blood sugar",
+    "thyroid"
+   ],
+   "specialtyId": "endocrinology"
+  },
+  {
+   "id": "lay-cataract",
+   "kind": "lay-term",
+   "term": "cataract",
+   "synonyms": [
+    "cataract surgery",
+    "eye operation"
+   ],
+   "specialtyId": "ophthalmology"
+  },
+  {
+   "id": "lay-skin",
+   "kind": "lay-term",
+   "term": "skin",
+   "synonyms": [
+    "rash",
+    "pimples",
+    "hair fall",
+    "hair loss"
+   ],
+   "specialtyId": "dermatology"
+  },
+  {
+   "id": "lay-heart-attack",
+   "kind": "lay-term",
+   "term": "heart attack",
+   "synonyms": [
+    "chest pain",
+    "bypass",
+    "cholesterol"
+   ],
+   "specialtyId": "cardiology"
+  },
+  {
+   "id": "lay-headache",
+   "kind": "lay-term",
+   "term": "headache",
+   "synonyms": [
+    "seizure",
+    "fits",
+    "paralysis"
+   ],
+   "specialtyId": "neurology"
+  },
+  {
+   "id": "lay-pregnancy",
+   "kind": "lay-term",
+   "term": "pregnancy",
+   "synonyms": [
+    "antenatal",
+    "delivery",
+    "fertility",
+    "ivf"
+   ],
+   "specialtyId": "gynaecology"
+  },
+  {
+   "id": "lay-depression",
+   "kind": "lay-term",
+   "term": "depression",
+   "synonyms": [
+    "stress",
+    "anxiety",
+    "sleep problem"
+   ],
+   "specialtyId": "psychiatry"
+  },
+  {
+   "id": "lay-asthma",
+   "kind": "lay-term",
+   "term": "asthma",
+   "synonyms": [
+    "cough",
+    "breathlessness",
+    "wheezing"
+   ],
+   "specialtyId": "pulmonology"
+  }
+ ]
+}

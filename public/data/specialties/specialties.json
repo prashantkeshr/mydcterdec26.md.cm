@@ -1,0 +1,536 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "cardiology",
+   "slug": "cardiology",
+   "name": "Cardiology",
+   "icon": "HeartPulse",
+   "description": "Diagnosis and care of heart and blood-vessel conditions, from rhythm problems to coronary disease.",
+   "aliases": [
+    "cardiologist",
+    "cardiac"
+   ],
+   "layTerms": [
+    "heart specialist",
+    "heart doctor",
+    "cardiac doctor"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Hypertension",
+    "Heart failure",
+    "Arrhythmia",
+    "Valvular heart disease"
+   ],
+   "procedures": [
+    "Coronary angiography",
+    "Angioplasty and stenting",
+    "Echocardiography",
+    "Pacemaker implantation"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "neurology",
+   "slug": "neurology",
+   "name": "Neurology",
+   "icon": "Brain",
+   "description": "Care for conditions of the brain, spinal cord and nerves, including stroke, epilepsy and movement disorders.",
+   "aliases": [
+    "neurologist",
+    "neuro"
+   ],
+   "layTerms": [
+    "brain specialist",
+    "brain doctor",
+    "nerve doctor"
+   ],
+   "conditions": [
+    "Stroke",
+    "Epilepsy",
+    "Migraine",
+    "Parkinson's disease",
+    "Multiple sclerosis"
+   ],
+   "procedures": [
+    "EEG",
+    "Nerve conduction study",
+    "Lumbar puncture"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "oncology",
+   "slug": "oncology",
+   "name": "Oncology",
+   "icon": "Dna",
+   "description": "Evaluation and treatment of cancer through medical, radiation and surgical approaches, often in multidisciplinary teams.",
+   "aliases": [
+    "oncologist",
+    "cancer care"
+   ],
+   "layTerms": [
+    "cancer doctor",
+    "cancer specialist",
+    "tumour doctor"
+   ],
+   "conditions": [
+    "Breast cancer",
+    "Lung cancer",
+    "Colorectal cancer",
+    "Lymphoma",
+    "Prostate cancer"
+   ],
+   "procedures": [
+    "Chemotherapy",
+    "Radiotherapy",
+    "Immunotherapy",
+    "Tumour resection"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "orthopaedics",
+   "slug": "orthopaedics",
+   "name": "Orthopaedics",
+   "icon": "Bone",
+   "description": "Care for bones, joints, ligaments and the spine, including injury, degeneration and joint replacement.",
+   "aliases": [
+    "orthopedics",
+    "orthopaedic",
+    "orthopedic",
+    "orthopaedist"
+   ],
+   "layTerms": [
+    "bone doctor",
+    "bone specialist",
+    "joint doctor",
+    "bone surgeon"
+   ],
+   "conditions": [
+    "Osteoarthritis",
+    "Fractures",
+    "ACL injury",
+    "Scoliosis",
+    "Slipped disc"
+   ],
+   "procedures": [
+    "Knee replacement",
+    "Hip replacement",
+    "Arthroscopy",
+    "Spinal fusion"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "dermatology",
+   "slug": "dermatology",
+   "name": "Dermatology",
+   "icon": "ScanFace",
+   "description": "Medical and procedural care for skin, hair and nail conditions.",
+   "aliases": [
+    "dermatologist",
+    "skin"
+   ],
+   "layTerms": [
+    "skin doctor",
+    "skin specialist",
+    "hair doctor"
+   ],
+   "conditions": [
+    "Acne",
+    "Eczema",
+    "Psoriasis",
+    "Alopecia",
+    "Vitiligo"
+   ],
+   "procedures": [
+    "Skin biopsy",
+    "Phototherapy",
+    "Laser treatment"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "gastroenterology",
+   "slug": "gastroenterology",
+   "name": "Gastroenterology",
+   "icon": "Pill",
+   "description": "Care for the digestive system, including the stomach, intestines, liver and pancreas.",
+   "aliases": [
+    "gastroenterologist",
+    "gastro",
+    "gi"
+   ],
+   "layTerms": [
+    "stomach doctor",
+    "digestive specialist",
+    "liver doctor",
+    "gut doctor"
+   ],
+   "conditions": [
+    "GERD",
+    "Irritable bowel syndrome",
+    "Crohn's disease",
+    "Fatty liver disease",
+    "Hepatitis"
+   ],
+   "procedures": [
+    "Colonoscopy",
+    "Upper GI endoscopy",
+    "ERCP"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "nephrology",
+   "slug": "nephrology",
+   "name": "Nephrology",
+   "icon": "Bean",
+   "description": "Care for kidney disease, blood pressure related to the kidneys, dialysis and transplant medicine.",
+   "aliases": [
+    "nephrologist",
+    "renal"
+   ],
+   "layTerms": [
+    "kidney doctor",
+    "kidney specialist"
+   ],
+   "conditions": [
+    "Chronic kidney disease",
+    "Kidney stones",
+    "Nephrotic syndrome",
+    "Acute kidney injury"
+   ],
+   "procedures": [
+    "Haemodialysis",
+    "Peritoneal dialysis",
+    "Kidney biopsy"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "urology",
+   "slug": "urology",
+   "name": "Urology",
+   "icon": "Droplets",
+   "description": "Surgical and medical care for the urinary tract and the male reproductive system.",
+   "aliases": [
+    "urologist",
+    "urological"
+   ],
+   "layTerms": [
+    "urine doctor",
+    "prostate doctor"
+   ],
+   "conditions": [
+    "Kidney stones",
+    "Enlarged prostate",
+    "Urinary incontinence",
+    "Urinary tract infection"
+   ],
+   "procedures": [
+    "Cystoscopy",
+    "Lithotripsy",
+    "Prostate surgery"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "gynaecology",
+   "slug": "gynaecology",
+   "name": "Gynaecology",
+   "icon": "Flower2",
+   "description": "Care for women's reproductive health, pregnancy and childbirth.",
+   "aliases": [
+    "gynecology",
+    "gynecologist",
+    "gynaecologist",
+    "obstetrics",
+    "obgyn",
+    "ob-gyn"
+   ],
+   "layTerms": [
+    "women doctor",
+    "women's doctor",
+    "pregnancy doctor",
+    "maternity doctor"
+   ],
+   "conditions": [
+    "Polycystic ovary syndrome",
+    "Endometriosis",
+    "Fibroids",
+    "Infertility",
+    "High-risk pregnancy"
+   ],
+   "procedures": [
+    "Hysteroscopy",
+    "Laparoscopic surgery",
+    "Antenatal care"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "paediatrics",
+   "slug": "paediatrics",
+   "name": "Paediatrics",
+   "icon": "Baby",
+   "description": "Medical care for infants, children and adolescents.",
+   "aliases": [
+    "pediatrics",
+    "pediatrician",
+    "paediatrician",
+    "child health"
+   ],
+   "layTerms": [
+    "child doctor",
+    "kids doctor",
+    "baby doctor",
+    "children specialist"
+   ],
+   "conditions": [
+    "Childhood asthma",
+    "Neonatal jaundice",
+    "Developmental delay",
+    "Childhood infections"
+   ],
+   "procedures": [
+    "Childhood immunisation",
+    "Developmental assessment",
+    "Newborn screening"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "ophthalmology",
+   "slug": "ophthalmology",
+   "name": "Ophthalmology",
+   "icon": "Eye",
+   "description": "Medical and surgical care for the eyes and vision.",
+   "aliases": [
+    "ophthalmologist",
+    "eye"
+   ],
+   "layTerms": [
+    "eye doctor",
+    "eye specialist",
+    "vision doctor"
+   ],
+   "conditions": [
+    "Cataract",
+    "Glaucoma",
+    "Diabetic retinopathy",
+    "Myopia",
+    "Dry eye"
+   ],
+   "procedures": [
+    "Cataract surgery",
+    "LASIK",
+    "Retinal laser therapy"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "psychiatry",
+   "slug": "psychiatry",
+   "name": "Psychiatry",
+   "icon": "Activity",
+   "description": "Assessment and treatment of mental health conditions.",
+   "aliases": [
+    "psychiatrist",
+    "mental health"
+   ],
+   "layTerms": [
+    "mental health doctor",
+    "mind doctor"
+   ],
+   "conditions": [
+    "Depression",
+    "Anxiety disorders",
+    "Bipolar disorder",
+    "Schizophrenia"
+   ],
+   "procedures": [
+    "Psychiatric assessment",
+    "Pharmacotherapy",
+    "Neuromodulation"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "pulmonology",
+   "slug": "pulmonology",
+   "name": "Pulmonology",
+   "icon": "Wind",
+   "description": "Care for lung and breathing conditions, including sleep-related breathing disorders.",
+   "aliases": [
+    "pulmonologist",
+    "respiratory",
+    "chest physician"
+   ],
+   "layTerms": [
+    "lung doctor",
+    "chest doctor",
+    "breathing doctor"
+   ],
+   "conditions": [
+    "Asthma",
+    "COPD",
+    "Pneumonia",
+    "Sleep apnoea",
+    "Interstitial lung disease"
+   ],
+   "procedures": [
+    "Bronchoscopy",
+    "Spirometry",
+    "Sleep study"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "endocrinology",
+   "slug": "endocrinology",
+   "name": "Endocrinology",
+   "icon": "Gauge",
+   "description": "Care for hormone-related conditions including diabetes, thyroid and metabolic disorders.",
+   "aliases": [
+    "endocrinologist",
+    "diabetologist",
+    "hormone"
+   ],
+   "layTerms": [
+    "diabetes doctor",
+    "thyroid doctor",
+    "hormone doctor",
+    "sugar doctor"
+   ],
+   "conditions": [
+    "Type 2 diabetes",
+    "Type 1 diabetes",
+    "Hypothyroidism",
+    "Hyperthyroidism",
+    "Obesity"
+   ],
+   "procedures": [
+    "Continuous glucose monitoring",
+    "Thyroid ultrasound",
+    "Hormone testing"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "rheumatology",
+   "slug": "rheumatology",
+   "name": "Rheumatology",
+   "icon": "Hand",
+   "description": "Care for autoimmune and inflammatory conditions affecting joints, muscles and connective tissue.",
+   "aliases": [
+    "rheumatologist",
+    "rheumatic"
+   ],
+   "layTerms": [
+    "arthritis doctor",
+    "autoimmune doctor"
+   ],
+   "conditions": [
+    "Rheumatoid arthritis",
+    "Lupus",
+    "Ankylosing spondylitis",
+    "Gout"
+   ],
+   "procedures": [
+    "Joint injection",
+    "Biologic therapy",
+    "Autoantibody testing"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "dentistry",
+   "slug": "dentistry",
+   "name": "Dentistry",
+   "icon": "Smile",
+   "description": "Preventive, restorative and surgical care for teeth, gums and the mouth.",
+   "aliases": [
+    "dentist",
+    "dental",
+    "teeth"
+   ],
+   "layTerms": [
+    "tooth doctor",
+    "teeth doctor",
+    "dental surgeon"
+   ],
+   "conditions": [
+    "Dental caries",
+    "Gum disease",
+    "Malocclusion",
+    "Impacted wisdom teeth"
+   ],
+   "procedures": [
+    "Root canal treatment",
+    "Dental implants",
+    "Braces and aligners"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "general-medicine",
+   "slug": "general-medicine",
+   "name": "General Medicine",
+   "icon": "Stethoscope",
+   "description": "First-line assessment and ongoing care for adult illness, chronic disease management and preventive health.",
+   "aliases": [
+    "general practitioner",
+    "internal medicine",
+    "internist",
+    "general physician"
+   ],
+   "layTerms": [
+    "family doctor",
+    "physician",
+    "general doctor",
+    "gp"
+   ],
+   "conditions": [
+    "Fever",
+    "Diabetes follow-up",
+    "Hypertension follow-up",
+    "Preventive health check"
+   ],
+   "procedures": [
+    "Health check-up",
+    "Vaccination advice"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "general-surgery",
+   "slug": "general-surgery",
+   "name": "General Surgery",
+   "icon": "Scissors",
+   "description": "Surgical care for abdominal, soft-tissue and many common conditions requiring an operation.",
+   "aliases": [
+    "general surgeon",
+    "surgery"
+   ],
+   "layTerms": [
+    "surgeon",
+    "operation doctor"
+   ],
+   "conditions": [
+    "Hernia",
+    "Gallstones",
+    "Appendicitis",
+    "Obesity requiring surgery"
+   ],
+   "procedures": [
+    "Hernia repair",
+    "Laparoscopic cholecystectomy",
+    "Appendectomy"
+   ],
+   "parentId": null
+  }
+ ]
+}
