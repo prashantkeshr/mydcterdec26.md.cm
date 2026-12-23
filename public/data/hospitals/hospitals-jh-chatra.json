@@ -1,0 +1,365 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7011463961",
+   "slug": "simariya-referral-hospital-chatra",
+   "name": "Simariya Referral Hospital",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Simariya Referral Hospital is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Opp. Dak Bangalow, Simariya, NH 100",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825103"
+   },
+   "geo": {
+    "lat": 24.0619649,
+    "lng": 84.9386635,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011463961",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012993344",
+   "slug": "sanjeevany-life-care-chatra",
+   "name": "Sanjeevany Life Care",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Sanjeevany Life Care is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Diwankhan Muhakka Ward No. 8",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825401"
+   },
+   "geo": {
+    "lat": 24.2041179,
+    "lng": 84.8693921,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012993344",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616482",
+   "slug": "government-hospital-pratabpura-chatra",
+   "name": "Government Hospital,Pratabpura",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Government Hospital,Pratabpura is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Police Station, Pratabpura, Pratabpura Marg",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825404"
+   },
+   "geo": {
+    "lat": 24.295271,
+    "lng": 84.637345,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616482",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616534",
+   "slug": "government-hospital-dariatu-chatra",
+   "name": "Government Hospital,Dariatu",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Government Hospital,Dariatu is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Surya Mandir, Dariatu, Kullu Road",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825401"
+   },
+   "geo": {
+    "lat": 24.1915546,
+    "lng": 84.9543382,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616534",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616537",
+   "slug": "phc-kundu-chatra",
+   "name": "PHC, Kundu",
+   "category": "clinic",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "PHC, Kundu is a clinic in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Police Station, Kundu, Lawalong Road",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825404"
+   },
+   "geo": {
+    "lat": 24.2092636,
+    "lng": 84.655002,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616537",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234239",
+   "slug": "chatra-eye-and-general-hospital-chatra",
+   "name": "Chatra Eye and General Hospital",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Chatra Eye and General Hospital is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Libda More, Nagwan, Deoria",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825401"
+   },
+   "geo": {
+    "lat": 24.2065367,
+    "lng": 84.8724002,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234239",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234264",
+   "slug": "r-k-mahto-hospital-and-health-care-trust-chatra",
+   "name": "R K Mahto Hospital & Health Care Trust",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "R K Mahto Hospital & Health Care Trust is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chatra",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825401"
+   },
+   "geo": {
+    "lat": 24.2033203,
+    "lng": 84.8974441,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234264",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234269",
+   "slug": "sadar-hospital-chatra",
+   "name": "Sadar Hospital",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Sadar Hospital is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Post Office, Chatra",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825401"
+   },
+   "geo": {
+    "lat": 24.2144365,
+    "lng": 84.8556631,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234269",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234284",
+   "slug": "hunterganj-hospital-chatra",
+   "name": "Hunterganj Hospital",
+   "category": "hospital",
+   "partition": "jh-chatra",
+   "isDemo": false,
+   "overview": "Hunterganj Hospital is a hospital in Chatra, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hunterganj",
+    "cityId": "jh-chatra",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825403"
+   },
+   "geo": {
+    "lat": 24.43547,
+    "lng": 84.812693,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234284",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

@@ -91,6 +91,13 @@
    "name": "Texas",
    "countryId": "united-states",
    "type": "State"
+  },
+  {
+   "id": "in-jharkhand",
+   "slug": "jharkhand",
+   "name": "Jharkhand",
+   "countryId": "india",
+   "type": "State"
   }
  ]
 }

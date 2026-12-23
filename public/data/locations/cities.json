@@ -126,6 +126,222 @@
    "stateId": "us-texas",
    "lat": 29.7604,
    "lng": -95.3698
+  },
+  {
+   "id": "jh-ranchi",
+   "slug": "ranchi",
+   "name": "Ranchi",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.3441,
+   "lng": 85.3096
+  },
+  {
+   "id": "jh-jamshedpur",
+   "slug": "jamshedpur",
+   "name": "Jamshedpur",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 22.8046,
+   "lng": 86.2029
+  },
+  {
+   "id": "jh-dhanbad",
+   "slug": "dhanbad",
+   "name": "Dhanbad",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.7957,
+   "lng": 86.4304
+  },
+  {
+   "id": "jh-bokaro-steel-city",
+   "slug": "bokaro-steel-city",
+   "name": "Bokaro Steel City",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.6693,
+   "lng": 86.1511
+  },
+  {
+   "id": "jh-deoghar",
+   "slug": "deoghar",
+   "name": "Deoghar",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.4764,
+   "lng": 86.6946
+  },
+  {
+   "id": "jh-hazaribagh",
+   "slug": "hazaribagh",
+   "name": "Hazaribagh",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.9925,
+   "lng": 85.3637
+  },
+  {
+   "id": "jh-giridih",
+   "slug": "giridih",
+   "name": "Giridih",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.1913,
+   "lng": 86.3
+  },
+  {
+   "id": "jh-ramgarh",
+   "slug": "ramgarh",
+   "name": "Ramgarh",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.63,
+   "lng": 85.56
+  },
+  {
+   "id": "jh-medininagar",
+   "slug": "medininagar",
+   "name": "Medininagar",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.0373,
+   "lng": 84.0658
+  },
+  {
+   "id": "jh-dumka",
+   "slug": "dumka",
+   "name": "Dumka",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.2676,
+   "lng": 87.2497
+  },
+  {
+   "id": "jh-chaibasa",
+   "slug": "chaibasa",
+   "name": "Chaibasa",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 22.556,
+   "lng": 85.81
+  },
+  {
+   "id": "jh-gumla",
+   "slug": "gumla",
+   "name": "Gumla",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.044,
+   "lng": 84.538
+  },
+  {
+   "id": "jh-lohardaga",
+   "slug": "lohardaga",
+   "name": "Lohardaga",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.433,
+   "lng": 84.683
+  },
+  {
+   "id": "jh-pakur",
+   "slug": "pakur",
+   "name": "Pakur",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.633,
+   "lng": 87.85
+  },
+  {
+   "id": "jh-sahebganj",
+   "slug": "sahebganj",
+   "name": "Sahebganj",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 25.25,
+   "lng": 87.633
+  },
+  {
+   "id": "jh-godda",
+   "slug": "godda",
+   "name": "Godda",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.825,
+   "lng": 87.213
+  },
+  {
+   "id": "jh-koderma",
+   "slug": "koderma",
+   "name": "Koderma",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.467,
+   "lng": 85.593
+  },
+  {
+   "id": "jh-chatra",
+   "slug": "chatra",
+   "name": "Chatra",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.206,
+   "lng": 84.87
+  },
+  {
+   "id": "jh-garhwa",
+   "slug": "garhwa",
+   "name": "Garhwa",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 24.16,
+   "lng": 83.8
+  },
+  {
+   "id": "jh-latehar",
+   "slug": "latehar",
+   "name": "Latehar",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.744,
+   "lng": 84.5
+  },
+  {
+   "id": "jh-simdega",
+   "slug": "simdega",
+   "name": "Simdega",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 22.618,
+   "lng": 84.502
+  },
+  {
+   "id": "jh-khunti",
+   "slug": "khunti",
+   "name": "Khunti",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.072,
+   "lng": 85.278
+  },
+  {
+   "id": "jh-jamtara",
+   "slug": "jamtara",
+   "name": "Jamtara",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 23.963,
+   "lng": 86.802
+  },
+  {
+   "id": "jh-seraikela",
+   "slug": "seraikela",
+   "name": "Seraikela",
+   "countryId": "india",
+   "stateId": "in-jharkhand",
+   "lat": 22.58,
+   "lng": 85.92
   }
  ]
 }

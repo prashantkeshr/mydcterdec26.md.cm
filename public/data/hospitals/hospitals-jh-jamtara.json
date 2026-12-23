@@ -1,0 +1,965 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7011028322",
+   "slug": "panchet-hill-hospital-jamtara",
+   "name": "Panchet Hill Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Panchet Hill Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Panchet",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828206"
+   },
+   "geo": {
+    "lat": 23.6894152,
+    "lng": 86.7619917,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011028322",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011104510",
+   "slug": "col-dr-gupta-memorial-clinic-and-nursing-home-jamtara",
+   "name": "Col .(Dr.) Gupta Memorial Clinic and Nursing Home",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Col .(Dr.) Gupta Memorial Clinic and Nursing Home is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "G.T.Road, Taldanga, Chirkunda",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828202"
+   },
+   "geo": {
+    "lat": 23.7432219,
+    "lng": 86.7936022,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011104510",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011216292",
+   "slug": "popular-nursing-home-dhanbad-jamtara",
+   "name": "Popular Nursing Home, Dhanbad",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Popular Nursing Home, Dhanbad is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kalimanda,Siblibari Kumadubi",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828205"
+   },
+   "geo": {
+    "lat": 23.7513262,
+    "lng": 86.7782204,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011216292",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011736851",
+   "slug": "lions-club-raghunath-kharkia-memorial-eye-hospital-jamtara",
+   "name": "Lions Club Raghunath Kharkia Memorial Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Lions Club Raghunath Kharkia Memorial Eye Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chirkunda",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828202"
+   },
+   "geo": {
+    "lat": 23.7323474,
+    "lng": 86.7977951,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011736851",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011793070",
+   "slug": "prasad-nursing-home-dhanbad-jamtara",
+   "name": "Prasad Nursing Home, Dhanbad",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Prasad Nursing Home, Dhanbad is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Station Road, Kumardhubi Taldanga",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828203"
+   },
+   "geo": {
+    "lat": 23.7631356,
+    "lng": 86.7880091,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011793070",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616462",
+   "slug": "phc-bindapathar-jamtara",
+   "name": "PHC, Bindapathar",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "PHC, Bindapathar is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "High School Bindapather, Bindapathar",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815355"
+   },
+   "geo": {
+    "lat": 23.9978476,
+    "lng": 86.922138,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616462",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616501",
+   "slug": "phc-karmatar-jamtara",
+   "name": "PHC, Karmatar",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "PHC, Karmatar is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Behind Panchayat Bhawan, Karmatar",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815835"
+   },
+   "geo": {
+    "lat": 24.0828878,
+    "lng": 86.6964948,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616501",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616504",
+   "slug": "sadar-hospital-jamtara",
+   "name": "Sadar Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Sadar Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.9818735,
+    "lng": 86.8238554,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616504",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616507",
+   "slug": "chc-nala-jamtara",
+   "name": "CHC, Nala",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "CHC, Nala is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Nala Block, Nala",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815355"
+   },
+   "geo": {
+    "lat": 23.9178526,
+    "lng": 87.0458214,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616507",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616513",
+   "slug": "phc-tarkojori-jamtara",
+   "name": "PHC, Tarkojori",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "PHC, Tarkojori is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Ramjani More, Bagrudih",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815352"
+   },
+   "geo": {
+    "lat": 24.12374,
+    "lng": 86.628294,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616513",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7127611514",
+   "slug": "phc-shyamsundarpur-jamtara",
+   "name": "PHC, Shyamsundarpur",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "PHC, Shyamsundarpur is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shyamsundarpur, Manihari",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815351"
+   },
+   "geo": {
+    "lat": 24.0026525,
+    "lng": 87.0257251,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7127611514",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228903",
+   "slug": "poddar-clinic-jamtara",
+   "name": "Poddar Clinic",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Poddar Clinic is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dumka - Jamtara Road, Patharchapra",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815351"
+   },
+   "geo": {
+    "lat": 23.9603435,
+    "lng": 86.8125379,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228903",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228912",
+   "slug": "paras-hospital-jamtara",
+   "name": "Paras Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Paras Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Rajpalli Jamtara",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815351"
+   },
+   "geo": {
+    "lat": 23.9650359,
+    "lng": 86.7907678,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228912",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228917",
+   "slug": "the-family-care-clinic-jamtara",
+   "name": "The Family Care Clinic",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "The Family Care Clinic is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jamtara",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815354"
+   },
+   "geo": {
+    "lat": 23.8584953,
+    "lng": 86.8797104,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228917",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228922",
+   "slug": "sanskar-hospital-jamtara",
+   "name": "Sanskar Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Sanskar Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Mihijam",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815354"
+   },
+   "geo": {
+    "lat": 23.8643017,
+    "lng": 86.8748162,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228922",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228940",
+   "slug": "shivam-dental-clinic-jamtara",
+   "name": "Shivam Dental Clinic",
+   "category": "dental",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Shivam Dental Clinic is a dental clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Saroj Cinema Hall Road",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815351"
+   },
+   "geo": {
+    "lat": 23.9651289,
+    "lng": 86.8001993,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228940",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228941",
+   "slug": "community-health-centre-jamtara",
+   "name": "Community Health Centre",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Community Health Centre is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Thekbahiar",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815352"
+   },
+   "geo": {
+    "lat": 24.0414868,
+    "lng": 86.6197507,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228941",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228943",
+   "slug": "dubey-clinic-jamtara",
+   "name": "Dubey Clinic",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Dubey Clinic is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bagdaha Hattola",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815357"
+   },
+   "geo": {
+    "lat": 24.057929,
+    "lng": 86.9331975,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228943",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228957",
+   "slug": "dutta-homeo-clinic-jamtara",
+   "name": "Dutta Homeo Clinic",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Dutta Homeo Clinic is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Mihijam",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815354"
+   },
+   "geo": {
+    "lat": 23.8553556,
+    "lng": 86.8770317,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228957",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228958",
+   "slug": "gurudev-aastha-seva-sadan-hospital-jamtara",
+   "name": "Gurudev Aastha Seva Sadan Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Gurudev Aastha Seva Sadan Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jamtara - Dhanbad Road, Sahana, Rajpalli Jamtara",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815351"
+   },
+   "geo": {
+    "lat": 23.9677611,
+    "lng": 86.7884436,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228958",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228963",
+   "slug": "mishra-nursing-home-jamtara",
+   "name": "Mishra Nursing Home",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Mishra Nursing Home is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Palbagan, Mihijam",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815354"
+   },
+   "geo": {
+    "lat": 23.859811,
+    "lng": 86.8802972,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228963",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228970",
+   "slug": "satyadeo-dental-care-jamtara",
+   "name": "Satyadeo Dental Care",
+   "category": "dental",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "Satyadeo Dental Care is a dental clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Palbagan, Mihijam",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815354"
+   },
+   "geo": {
+    "lat": 23.8604011,
+    "lng": 86.8786541,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228970",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228978",
+   "slug": "p-banerjee-clinic-jamtara",
+   "name": "P. Banerjee Clinic",
+   "category": "clinic",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "P. Banerjee Clinic is a clinic in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Mihijam",
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815354"
+   },
+   "geo": {
+    "lat": 23.8570294,
+    "lng": 86.875023,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228978",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n9105652183",
+   "slug": "dvc-hospital-jamtara",
+   "name": "DVC Hospital",
+   "category": "hospital",
+   "partition": "jh-jamtara",
+   "isDemo": false,
+   "overview": "DVC Hospital is a hospital in Jamtara, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-jamtara",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.7732901,
+    "lng": 86.7938579,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/9105652183",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

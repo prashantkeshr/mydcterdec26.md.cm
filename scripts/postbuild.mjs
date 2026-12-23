@@ -40,7 +40,7 @@ for (const c of countries) {
 }
 const cityName = (id) => cities.find((c) => c.id === id)?.name
 for (const d of doctors) add(`/doctors/${d.slug}/`, `${d.name} – ${specialties.find((s) => s.id === d.specialtyId).name} in ${cityName(d.cityId)}`, `${d.name}, ${d.title} in ${cityName(d.cityId)}. View profile details and request an appointment.`, d.isDemo)
-for (const h of hospitals) add(`/hospitals/${h.slug}/`, `${h.name}, ${cityName(h.cityId)}`, `${h.name}: departments, facilities and listed doctors in ${cityName(h.cityId)}.`, h.isDemo)
+for (const h of hospitals) add(`/hospitals/${h.slug}/`, `${h.name}, ${cityName(h.cityId)}`, `${h.name}: departments, facilities and listed doctors in ${cityName(h.cityId)}.`, h.isDemo || !h.hasContact)
 
 const tpl = readFileSync(join(dist, 'index.html'), 'utf8')
 function render(r) {

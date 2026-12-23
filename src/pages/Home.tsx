@@ -77,7 +77,7 @@ export default function Home() {
 
       <section className="section" aria-labelledby="hosp-h"><div className="container-x">
         <SectionHead title="Hospitals and clinics" intro="Multispecialty hospitals, specialty centres, clinics and more." action={<Link className="btn btn-outline" to="/hospitals/">All hospitals <ArrowRight size={16} aria-hidden="true" /></Link>} />
-        <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{tax.hospitals.filter((h) => ['multispecialty', 'specialty', 'institution'].includes(h.category)).slice(0, 6).map((h) => <li key={h.id}><HospitalCard hospital={h} doctorCount={docCountByHospital(h.id)} /></li>)}</ul>
+        <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{[...tax.hospitals.filter((h) => !h.isDemo && h.hasContact).slice(0, 3), ...tax.hospitals.filter((h) => h.isDemo && ['multispecialty', 'specialty', 'institution'].includes(h.category)).slice(0, 3)].map((h) => <li key={h.id}><HospitalCard hospital={h} doctorCount={docCountByHospital(h.id)} /></li>)}</ul>
       </div></section>
 
       <section className="section bg-surface-2" aria-labelledby="geo-h"><div className="container-x">

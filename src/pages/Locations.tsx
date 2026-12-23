@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { Info } from 'lucide-react'
 import { Breadcrumbs, Loading, NotFound, PageHeader } from '@/components/ui'
-import { DoctorCard, HospitalCard } from '@/components/cards'
+import { DoctorCard, HospitalGrid } from '@/components/cards'
 import CityMap from '@/components/CityMap'
 import ContactSection from '@/components/ContactSection'
 import { useTax } from '@/context/useTax'
@@ -68,8 +68,8 @@ export function LocationDetailPage() {
           <section aria-labelledby="kids"><h2 id="kids" className="text-2xl mb-4 rule-heading">{label}</h2>
             <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">{children.map((c) => (
               <li key={c.id}><Link to={c.to} className="card card-link p-4 block"><span className="font-semibold">{c.name}</span><span className="block text-sm text-muted">{c.sub}</span></Link></li>))}</ul></section>)}
-        <section aria-labelledby="lh"><h2 id="lh" className="text-2xl mb-4 rule-heading">Hospitals</h2>
-          {hospitals.length ? <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{hospitals.map((h) => <li key={h.id}><HospitalCard hospital={h} /></li>)}</ul> : <p className="text-muted">No hospitals are listed here yet.</p>}</section>
+        <section aria-labelledby="lh"><h2 id="lh" className="text-2xl mb-4 rule-heading">Hospitals and clinics ({hospitals.length})</h2>
+          {hospitals.length ? <HospitalGrid hospitals={hospitals} /> : <p className="text-muted">No hospitals are listed here yet.</p>}</section>
         <section aria-labelledby="ld"><div className="flex justify-between items-baseline mb-4"><h2 id="ld" className="text-2xl rule-heading">Doctors</h2>
           {doctors.length > 0 && <Link className="text-brand hover:underline text-sm" to={`/doctors/?country=${country.id}${state ? `&state=${state.id}` : ''}${city ? `&city=${city.id}` : ''}`}>Search and filter these doctors</Link>}</div>
           {doctors.length ? <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{doctors.slice(0, 9).map((d) => <li key={d.id}><DoctorCard doctor={d} compact /></li>)}</ul> : <p className="text-muted">No doctors are listed here yet.</p>}</section>

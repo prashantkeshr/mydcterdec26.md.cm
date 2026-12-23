@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Building2, Check, Clock, Globe2, GitCompareArrows, MapPin, Video } from 'lucide-react'
 import type { DoctorIndex, HospitalIndex, Specialty } from '@/types/schemas'
@@ -76,5 +77,20 @@ export function SpecialtyCard({ specialty: s, count }: { specialty: Specialty; c
         {count != null && <span className="block text-xs text-muted mt-2">{count} doctor{count === 1 ? '' : 's'} listed</span>}
       </span>
     </Link>
+  )
+}
+
+/** Hospital cards with incremental loading so very large lists stay fast. */
+export function HospitalGrid({ hospitals, doctorCounts, step = 12 }: { hospitals: HospitalIndex[]; doctorCounts?: Record<string, number>; step?: number }) {
+  const [n, setN] = useState(step)
+  useEffect(() => setN(step), [hospitals, step])
+  return (
+    <>
+      <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{hospitals.slice(0, n).map((h) => <li key={h.id}><HospitalCard hospital={h} doctorCount={doctorCounts?.[h.id]} /></li>)}</ul>
+      {n < hospitals.length && (
+        <div className="mt-8 text-center"><p className="text-sm text-muted mb-3" aria-live="polite">Showing {Math.min(n, hospitals.length)} of {hospitals.length}</p>
+          <button className="btn btn-outline" onClick={() => setN(n + step * 2)}>Show more</button></div>
+      )}
+    </>
   )
 }

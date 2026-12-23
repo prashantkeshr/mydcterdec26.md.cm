@@ -57,7 +57,8 @@ export default function AppointmentForm() {
   }, [docs.data])
 
   const doctorOptions = useMemo(() => (docs.data ?? []).filter((d) => (!v.specialty || d.specialtyId === v.specialty) && (!v.cityId || d.cityId === v.cityId)), [docs.data, v.specialty, v.cityId])
-  const hospitalOptions = tax.hospitals.filter((h) => (!v.locCountry || h.countryId === v.locCountry) && (!v.cityId || h.cityId === v.cityId) && (!v.stateId || h.stateId === v.stateId) && (!v.specialty || h.departments.includes(v.specialty)))
+  const hospitalPool = tax.hospitals.filter((h) => (!v.locCountry || h.countryId === v.locCountry) && (!v.cityId || h.cityId === v.cityId) && (!v.stateId || h.stateId === v.stateId) && (!v.specialty || !h.departments.length || h.departments.includes(v.specialty)))
+  const hospitalOptions = hospitalPool.length > 150 ? [] : hospitalPool
 
   if (cfg.loading || docs.loading) return <Loading />
   if (cfg.error || !cfg.data) return <ErrorState message={cfg.error ?? 'Configuration unavailable'} />
@@ -160,7 +161,7 @@ export default function AppointmentForm() {
             onChange={(l) => { set('locCountry', l.countryId); set('stateId', l.stateId); set('cityId', l.cityId); if (v.hospital && tax.hospitalById.get(v.hospital)?.countryId !== l.countryId) set('hospital', '') }} />
           <div><label className="label" htmlFor="ap-hospital">Preferred hospital <span className="font-normal text-muted">(optional)</span></label>
             <select {...f('hospital')} className="field" value={v.hospital} onChange={(e) => set('hospital', e.target.value)}>
-              <option value="">No preference</option>{hospitalOptions.map((h) => <option key={h.id} value={h.id}>{h.name.replace(/^Demo /, '')}</option>)}</select></div>
+              <option value="">{hospitalPool.length > 150 ? 'Choose a city first to see hospitals' : 'No preference'}</option>{(v.hospital && !hospitalOptions.some((h) => h.id === v.hospital) && tax.hospitalById.get(v.hospital) ? [tax.hospitalById.get(v.hospital)!, ...hospitalOptions] : hospitalOptions).map((h) => <option key={h.id} value={h.id}>{h.name.replace(/^Demo /, '')}</option>)}</select></div>
         </fieldset>
 
         <fieldset className={step === 2 ? 'grid gap-5' : 'hidden'} disabled={step !== 2}>

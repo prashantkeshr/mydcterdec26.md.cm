@@ -23,15 +23,15 @@ export const countrySchema = z.object({
 export const stateSchema = z.object({ id: z.string(), slug: z.string(), name: z.string(), countryId: z.string(), type: z.string() })
 export const citySchema = z.object({ id: z.string(), slug: z.string(), name: z.string(), countryId: z.string(), stateId: z.string().nullable(), lat: z.number(), lng: z.number() })
 
-export const hospitalCategory = z.enum(['multispecialty', 'specialty', 'clinic', 'diagnostic', 'dental', 'eye', 'rehabilitation', 'institution'])
+export const hospitalCategory = z.enum(['hospital', 'multispecialty', 'specialty', 'clinic', 'diagnostic', 'dental', 'eye', 'rehabilitation', 'institution'])
 export const hospitalIndexSchema = z.object({
   id: z.string(), slug: z.string(), name: z.string(), category: hospitalCategory, cityId: z.string(), stateId: z.string().nullable(), countryId: z.string(),
-  departments: z.array(z.string()), partition: z.string(), isDemo: z.boolean(),
+  departments: z.array(z.string()), partition: z.string(), isDemo: z.boolean(), hasContact: z.boolean().default(false),
 })
 export const hospitalSchema = z.object({
   id: z.string(), slug: z.string(), name: z.string(), category: hospitalCategory, partition: z.string(), isDemo: z.boolean(), overview: z.string(),
   logo: z.string().nullable(), photos: z.array(z.string()),
-  address: z.object({ line: z.string(), cityId: z.string(), stateId: z.string().nullable(), countryId: z.string(), postalCode: z.string().nullable() }),
+  address: z.object({ line: z.string().nullable(), cityId: z.string(), stateId: z.string().nullable(), countryId: z.string(), postalCode: z.string().nullable() }),
   geo: z.object({ lat: z.number(), lng: z.number(), precision: z.enum(['city', 'exact']) }),
   contact: z.object({ phone: z.string().nullable(), email: z.string().nullable(), website: z.string().nullable() }),
   departments: z.array(z.string()), facilities: z.array(z.string()),

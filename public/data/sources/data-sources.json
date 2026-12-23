@@ -12,6 +12,16 @@
    "notes": "All demonstration doctors and hospitals are fictional."
   },
   {
+   "id": "src-osm",
+   "name": "OpenStreetMap (Overpass API)",
+   "type": "community-map",
+   "status": "active",
+   "licence": "ODbL 1.0, credit \"© OpenStreetMap contributors\"",
+   "permittedUse": "Hospital and clinic locations and basic tags, with attribution",
+   "robotsReviewed": "Public API used with a descriptive User-Agent",
+   "notes": "Community-mapped. Names, types and contact details are unverified. Used for Jharkhand hospitals."
+  },
+  {
    "id": "src-medical-registries",
    "name": "Official medical registries",
    "type": "registry",

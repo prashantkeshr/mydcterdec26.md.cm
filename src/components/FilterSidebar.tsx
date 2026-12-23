@@ -11,7 +11,9 @@ export default function FilterSidebar({ filters: f, onChange, facets, activeCoun
   const set = (p: Partial<Filters>) => onChange({ ...f, ...p })
   const spec = f.specialtyIds[0] ?? ''
   const subs = tax.subspecialties.filter((s) => s.specialtyId === spec)
-  const hospitals = tax.hospitals.filter((h) => (!f.cityId || h.cityId === f.cityId) && (!f.countryId || h.countryId === f.countryId))
+  const scoped = tax.hospitals.filter((h) => (!f.cityId || h.cityId === f.cityId) && (!f.stateId || h.stateId === f.stateId) && (!f.countryId || h.countryId === f.countryId))
+  const tooMany = scoped.length > 150
+  const hospitals = tooMany ? [] : scoped
   return (
     <form className="grid gap-5" aria-label="Filter doctors" onSubmit={(e) => e.preventDefault()}>
       <div className="flex items-center justify-between">
@@ -36,7 +38,7 @@ export default function FilterSidebar({ filters: f, onChange, facets, activeCoun
       <div>
         <label className="label" htmlFor="f-hosp">Hospital affiliation</label>
         <select id="f-hosp" className="field" value={f.hospitalId} onChange={(e) => set({ hospitalId: e.target.value })}>
-          <option value="">Any hospital</option>{hospitals.map((h) => <option key={h.id} value={h.id}>{h.name.replace(/^Demo /, '')}</option>)}
+          <option value="">{tooMany ? 'Choose a city to pick a hospital' : 'Any hospital'}</option>{hospitals.map((h) => <option key={h.id} value={h.id}>{h.name.replace(/^Demo /, '')}</option>)}
         </select>
       </div>
       <div>

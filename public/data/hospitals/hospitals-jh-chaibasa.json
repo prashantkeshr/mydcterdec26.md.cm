@@ -1,0 +1,645 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7011854656",
+   "slug": "gayatary-seva-sadan-chaibasa",
+   "name": "Gayatary Seva Sadan",
+   "category": "clinic",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Gayatary Seva Sadan is a clinic in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "New Colony Road Toongri",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833201"
+   },
+   "geo": {
+    "lat": 22.5386744,
+    "lng": 85.8106725,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011854656",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012180116",
+   "slug": "surya-clinic-west-singhbhum-chaibasa",
+   "name": "Surya Clinic, West Singhbhum",
+   "category": "clinic",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Surya Clinic, West Singhbhum is a clinic in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ph/Po Chakadharpur Near No. 1 Thana Ward No. 9",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833217"
+   },
+   "geo": {
+    "lat": 22.6815306,
+    "lng": 85.6087303,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012180116",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012993339",
+   "slug": "dr-pradhans-health-center-chaibasa",
+   "name": "Dr Pradhans Health Center",
+   "category": "clinic",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Dr Pradhans Health Center is a clinic in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Thana Road, Chakradharpur",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833102"
+   },
+   "geo": {
+    "lat": 22.5803878,
+    "lng": 85.4640895,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012993339",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765889",
+   "slug": "chc-kuchai-chaibasa",
+   "name": "CHC, Kuchai",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "CHC, Kuchai is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kuchai",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833216"
+   },
+   "geo": {
+    "lat": 22.8266291,
+    "lng": 85.7509565,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765889",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765910",
+   "slug": "chc-khuntpani-chaibasa",
+   "name": "CHC, Khuntpani",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "CHC, Khuntpani is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833201"
+   },
+   "geo": {
+    "lat": 22.644664,
+    "lng": 85.807096,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765910",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7127611509",
+   "slug": "government-hospital-chakradharpur-chaibasa",
+   "name": "Government Hospital, Chakradharpur",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Government Hospital, Chakradharpur is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chakradharpur",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833102"
+   },
+   "geo": {
+    "lat": 22.683167,
+    "lng": 85.611951,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7127611509",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690130",
+   "slug": "kalyan-hospital-chaibasa",
+   "name": "Kalyan Hospital",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Kalyan Hospital is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kharsawan Kuchai, Dalbhanga Road",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833216"
+   },
+   "geo": {
+    "lat": 22.8412974,
+    "lng": 85.7383256,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690130",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690132",
+   "slug": "mundhra-hospital-chaibasa",
+   "name": "Mundhra Hospital",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Mundhra Hospital is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chaibasa,",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833201"
+   },
+   "geo": {
+    "lat": 22.550156,
+    "lng": 85.801066,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690132",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690165",
+   "slug": "sunrise-hospital-chaibasa",
+   "name": "Sunrise Hospital",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Sunrise Hospital is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Amlatola, Chaibasa",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833201"
+   },
+   "geo": {
+    "lat": 22.5511679,
+    "lng": 85.8097131,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690165",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690205",
+   "slug": "railway-hospital-chakradharpur-chaibasa",
+   "name": "Railway Hospital, Chakradharpur",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Railway Hospital, Chakradharpur is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chakradharpur",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833102"
+   },
+   "geo": {
+    "lat": 22.675384,
+    "lng": 85.62599,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690205",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w233581978",
+   "slug": "saliburu-health-centre-chaibasa",
+   "name": "Saliburu Health Centre.",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Saliburu Health Centre. is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 22.241847,
+    "lng": 85.8059048,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/233581978",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w381460970",
+   "slug": "dispensary-meghahatuburu-chaibasa",
+   "name": "Dispensary, Meghahatuburu",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Dispensary, Meghahatuburu is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833223"
+   },
+   "geo": {
+    "lat": 22.1130971,
+    "lng": 85.2904285,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/381460970",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w384818244",
+   "slug": "general-hospital-chiria-chaibasa",
+   "name": "General Hospital Chiria",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "General Hospital Chiria is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 22.305718,
+    "lng": 85.2683066,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/384818244",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w475422597",
+   "slug": "sadar-hospital-chaibasa-chaibasa",
+   "name": "Sadar Hospital,Chaibasa",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Sadar Hospital,Chaibasa is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chaibasa",
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833201"
+   },
+   "geo": {
+    "lat": 22.5510142,
+    "lng": 85.8057942,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/475422597",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w480349097",
+   "slug": "govt-hospital-chaibasa",
+   "name": "Govt Hospital",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Govt Hospital is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "833104"
+   },
+   "geo": {
+    "lat": 22.3749445,
+    "lng": 85.1922096,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/480349097",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w983237694",
+   "slug": "kiriburu-meghahatuburu-general-hospital-chaibasa",
+   "name": "Kiriburu Meghahatuburu General Hospital",
+   "category": "hospital",
+   "partition": "jh-chaibasa",
+   "isDemo": false,
+   "overview": "Kiriburu Meghahatuburu General Hospital is a hospital in Chaibasa, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-chaibasa",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 22.1074277,
+    "lng": 85.2940428,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/983237694",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

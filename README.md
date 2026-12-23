@@ -41,6 +41,19 @@ Requires Node 20+.
 - Appointment request workflow (4 steps, validation, honeypot, consent, acknowledgement and error states). A request is clearly *not* a confirmed booking, and no availability slots are ever shown.
 - Compare up to three doctors, expertise explorer, recently viewed (localStorage), profile-claim interface, teleconsultation and second-opinion pages, health knowledge centre.
 
+## Real data: Jharkhand hospitals and the doctor import path
+
+- **Hospitals (real, community-sourced).** 1,116 hospitals, clinics and dental clinics in Jharkhand come from OpenStreetMap (ODbL, credit shown on each page). They are unverified, carry no departments or accreditation, and only the ones with a phone or website are indexable. Refresh with:
+  ```powershell
+  node scripts/collect/osm-hospitals.mjs IN-JH
+  node scripts/collect/build-staging.mjs IN-JH
+  npx tsx scripts/import-hospitals.ts
+  ```
+  The staged file (`data-staging/`) also holds 900+ health centres that are intentionally not imported.
+- **Doctors.** There is no legitimate open source of doctor profiles or photos. Collect them with consent (see `docs/DATA-COLLECTION.md`), fill `docs/templates/doctors-template.csv`, then run `npx tsx scripts/import-doctors.ts your.csv jharkhand`. The importer enforces consent, requires a credit and licence for photos, hides registration numbers unless allowed, marks everyone unverified, and queues possible duplicates for review instead of merging them.
+- Cities for Jharkhand are the 24 district headquarters. A hospital is assigned to the nearest one, so its city is approximate.
+- Do not re-run `scripts/generate-demo-data.mjs` once real data is in: it regenerates the demo files and would overwrite the location files. Re-run the import scripts afterwards if you ever do.
+
 ## Configuration
 
 | Setting | How |

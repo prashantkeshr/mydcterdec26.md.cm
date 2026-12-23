@@ -29,6 +29,7 @@ export default function HospitalProfile({ h, doctors }: { h: Hospital; doctors: 
         <div className="grid gap-6 min-w-0">
           <section className="card p-6" aria-labelledby="ov"><h2 id="ov" className="text-2xl mb-3">Overview</h2><p className="max-w-[68ch]">{h.overview}</p></section>
           <section className="card p-6" aria-labelledby="dep"><h2 id="dep" className="text-2xl mb-4">Departments</h2>
+            {!h.departments.length && <NotProvided text="Departments have not been verified for this listing." />}
             <ul className="grid sm:grid-cols-2 gap-3">{h.departments.map((id) => { const s = tax.specialtyById.get(id); return s && (
               <li key={id}><Link to={`/specialties/${s.slug}/`} className="flex items-center gap-3 border border-line rounded-md p-3 hover:border-brand"><span className="text-brand"><SpecialtyIcon name={s.icon} size={20} /></span>{s.name}</Link></li>) })}</ul></section>
           <section className="card p-6" aria-labelledby="fac"><h2 id="fac" className="text-2xl mb-4">Facilities</h2>
@@ -40,19 +41,20 @@ export default function HospitalProfile({ h, doctors }: { h: Hospital; doctors: 
         <aside className="grid gap-6 content-start">
           <section className="card p-5" aria-labelledby="ct"><h2 id="ct" className="text-xl mb-3">Contact and location</h2>
             <dl className="text-sm space-y-3">
-              <div><dt className="text-muted flex gap-1.5 items-center"><MapPin size={14} aria-hidden="true" />Address</dt><dd>{h.address.line}<br />{join(city?.name, state?.name, country?.name)}</dd></div>
+              <div><dt className="text-muted flex gap-1.5 items-center"><MapPin size={14} aria-hidden="true" />Address</dt><dd>{h.address.line ?? <NotProvided text="Street address not provided" />}<br />{join(city?.name, state?.name, country?.name)}{h.address.postalCode ? `, ${h.address.postalCode}` : ""}</dd></div>
               <div><dt className="text-muted flex gap-1.5 items-center"><Phone size={14} aria-hidden="true" />Phone</dt><dd>{h.contact.phone ?? <NotProvided />}</dd></div>
               <div><dt className="text-muted flex gap-1.5 items-center"><Mail size={14} aria-hidden="true" />Email</dt><dd>{h.contact.email ?? <NotProvided />}</dd></div>
               <div><dt className="text-muted flex gap-1.5 items-center"><Globe size={14} aria-hidden="true" />Official website</dt><dd>{h.contact.website ? <a className="text-brand underline" href={h.contact.website} rel="noopener noreferrer nofollow" target="_blank">{h.contact.website}</a> : <NotProvided />}</dd></div>
             </dl>
             <p className="hint mt-3">Map-ready: coordinates are stored at {h.geo.precision} precision for a future map view.</p></section>
           <section className="card p-5"><h2 className="text-xl mb-2">Appointment assistance</h2><p className="text-sm text-muted mb-4">We coordinate with the hospital for you. Requests are confirmed only after the hospital confirms.</p><Link to={`/appointment/?hospital=${h.slug}`} className="btn btn-primary w-full">Start request</Link></section>
+          <section className="card p-5" aria-labelledby="hsrc"><h2 id="hsrc" className="text-xl mb-2">Sources</h2><ul className="text-sm space-y-2">{h.sources.map((x) => <li key={x.sourceId + x.url}>{x.url ? <a className="text-brand underline" href={x.url} target="_blank" rel="noopener noreferrer">{x.note ?? x.sourceId}</a> : x.note}<span className="block text-muted">Retrieved {fmtDate(x.retrievedAt)}</span></li>)}</ul><Link to="/data-sources/" className="text-sm text-brand hover:underline mt-3 inline-block">How we source data</Link></section>
           <p className="hint">Listing on mydoctar does not imply a partnership with this hospital.</p>
         </aside>
       </div>
       <section className="container-x pb-14" aria-labelledby="hd">
         <h2 id="hd" className="text-2xl mb-6 rule-heading">Doctors listed at this hospital</h2>
-        {doctors.length ? <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{doctors.map((d) => <li key={d.id}><DoctorCard doctor={d} compact /></li>)}</ul> : <p className="text-muted">No doctors are listed for this hospital yet.</p>}
+        {doctors.length ? <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{doctors.map((d) => <li key={d.id}><DoctorCard doctor={d} compact /></li>)}</ul> : <div className="card p-6"><p className="text-muted">No doctors are listed for this hospital yet. You can still ask our team to find a suitable doctor here.</p><div className="mt-4 flex flex-wrap gap-3"><Link to={`/appointment/?hospital=${h.slug}`} className="btn btn-primary">Request appointment</Link><Link to="/claim-profile/" className="btn btn-outline">Are you a doctor here? List your profile</Link></div></div>}
       </section>
     </>
   )

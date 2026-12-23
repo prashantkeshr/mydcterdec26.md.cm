@@ -1,0 +1,4445 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n5266847681",
+   "slug": "echs-polyclinic-dhanbad",
+   "name": "ECHS Polyclinic",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "ECHS Polyclinic is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.8002444,
+    "lng": 86.4313187,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/5266847681",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011205827",
+   "slug": "om-sai-hospital-and-research-centre-dhanbad",
+   "name": "Om Sai Hospital and Research Centre",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Om Sai Hospital and Research Centre is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Upper Bazar Govindpur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8335769,
+    "lng": 86.5176518,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011205827",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011205839",
+   "slug": "health-care-centre-dhanbad-dhanbad",
+   "name": "Health Care Centre, Dhanbad",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Health Care Centre, Dhanbad is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Saraidhela , Main Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8119403,
+    "lng": 86.4583911,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011205839",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011205868",
+   "slug": "geetasri-clinic-dhanbad",
+   "name": "Geetasri Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Geetasri Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Luby Road, Circular Road, Ground",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826003"
+   },
+   "geo": {
+    "lat": 23.8030263,
+    "lng": 86.4356687,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011205868",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011205882",
+   "slug": "patliputra-multi-speciality-hospital-dhanbad",
+   "name": "Patliputra Multi Speciality Hospital",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Patliputra Multi Speciality Hospital is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jora Phatak Road, Opposite Chota Gurudwara",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7836844,
+    "lng": 86.4214504,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011205882",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011463978",
+   "slug": "namdhari-hospital-and-research-center-dhanbad",
+   "name": "Namdhari Hospital and Research Center",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Namdhari Hospital and Research Center is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Everest Building, Naya Bazar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7914352,
+    "lng": 86.4209354,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011463978",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011534548",
+   "slug": "patliputra-medical-college-and-hospital-dhanbad",
+   "name": "Patliputra Medical College and Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Patliputra Medical College and Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Patliputra Medical College, BCCL Township",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825301"
+   },
+   "geo": {
+    "lat": 23.8084165,
+    "lng": 86.4623219,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011534548",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011713154",
+   "slug": "dhanbad-nursing-home-pvt-ltd-dhanbad",
+   "name": "Dhanbad Nursing Home Pvt Ltd",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dhanbad Nursing Home Pvt Ltd is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Katras Road, Super Market",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7892534,
+    "lng": 86.4160779,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011713154",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011755934",
+   "slug": "r-c-hazra-memeorial-hospital-dhanbad",
+   "name": "R.C. Hazra Memeorial Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "R.C. Hazra Memeorial Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Telephone Exchange Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7849816,
+    "lng": 86.4207074,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011755934",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011788902",
+   "slug": "asarfi-hospital-pvt-ltd-dhanbad",
+   "name": "Asarfi Hospital Pvt Ltd",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Asarfi Hospital Pvt Ltd is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Baramuri, Bishnupur Polytechnic",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828130"
+   },
+   "geo": {
+    "lat": 23.8211249,
+    "lng": 86.4142352,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011788902",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011789083",
+   "slug": "raj-priya-clinic-dhanbad",
+   "name": "Raj Priya Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Raj Priya Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Manoram Nagar Luby Circular Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828205"
+   },
+   "geo": {
+    "lat": 23.8019059,
+    "lng": 86.4338563,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011789083",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011865219",
+   "slug": "suyash-clinic-dhanbad",
+   "name": "Suyash Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Suyash Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Katras Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.788233,
+    "lng": 86.4123081,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011865219",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011865246",
+   "slug": "shree-krishna-matri-sadan-dhanbad",
+   "name": "Shree Krishna Matri Sadan",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Shree Krishna Matri Sadan is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Rani Bazar,Katrasgarh,Dhanwad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.7991555,
+    "lng": 86.2990075,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011865246",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012050284",
+   "slug": "nav-jeevan-clinic-dhanbad",
+   "name": "Nav Jeevan Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Nav Jeevan Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bekar Bandh, , Near Lake",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828205"
+   },
+   "geo": {
+    "lat": 23.800212,
+    "lng": 86.4272486,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012050284",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012054499",
+   "slug": "choudhary-nursing-home-dhanbad",
+   "name": "Choudhary Nursing Home",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Choudhary Nursing Home is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Katrasgarh",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.8760421,
+    "lng": 86.3291448,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012054499",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012119942",
+   "slug": "raj-clinic-research-center-dhanbad",
+   "name": "Raj Clinic Research Center",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Raj Clinic Research Center is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sachdeva Bhawan Jora Fatak Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828128"
+   },
+   "geo": {
+    "lat": 23.7837139,
+    "lng": 86.4213096,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012119942",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012907933",
+   "slug": "asian-dwarkadas-jalan-super-speciality-hospital-dhanbad",
+   "name": "Asian Dwarkadas Jalan Super Speciality Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Asian Dwarkadas Jalan Super Speciality Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near City Centre, Hirak Road,Bartand",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8058251,
+    "lng": 86.4311063,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": "http://asiandhanbad.com/"
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012907933",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012931812",
+   "slug": "yaslok-hospital-dhanbad",
+   "name": "Yaslok Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Yaslok Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Govindpur Dhanbd",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8275973,
+    "lng": 86.5226135,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012931812",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012931817",
+   "slug": "shakti-nursing-home-dhanbad",
+   "name": "Shakti Nursing Home",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Shakti Nursing Home is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jorafatak Roaf",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828128"
+   },
+   "geo": {
+    "lat": 23.7837336,
+    "lng": 86.4219633,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012931817",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012993329",
+   "slug": "ashirvad-nursing-home-dhanbad",
+   "name": "Ashirvad Nursing Home",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Ashirvad Nursing Home is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "H.E.School Road,Hirapur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7952234,
+    "lng": 86.4376241,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012993329",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7013009225",
+   "slug": "upahar-clinic-dhanbad",
+   "name": "Upahar Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Upahar Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kasturba Nagar, L.C. Road, Hirapur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8008274,
+    "lng": 86.4348494,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7013009225",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7013140191",
+   "slug": "matri-sadan-dhanbad",
+   "name": "Matri Sadan",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Matri Sadan is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dharamshala Road , Jharia",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828111"
+   },
+   "geo": {
+    "lat": 23.7385013,
+    "lng": 86.4170382,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7013140191",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7015094945",
+   "slug": "pragati-medical-and-research-centre-dhanbad",
+   "name": "Pragati Medical and Research Centre",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Pragati Medical and Research Centre is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Main Road, Saraidhela",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8123903,
+    "lng": 86.4578039,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7015094945",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7015232721",
+   "slug": "sarwamangal-nursing-home-dhanbad",
+   "name": "Sarwamangal Nursing Home",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sarwamangal Nursing Home is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hirak Point,Memcomore Po-Nag Nagar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.8332015,
+    "lng": 86.4303929,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7015232721",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7015262932",
+   "slug": "sanjeevani-nursing-home-dhanbad-dhanbad",
+   "name": "Sanjeevani Nursing Home, Dhanbad",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sanjeevani Nursing Home, Dhanbad is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Central Bank",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7809956,
+    "lng": 86.4152907,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7015262932",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616458",
+   "slug": "government-hospital-ambana-dhanbad",
+   "name": "Government Hospital,Ambana",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Government Hospital,Ambana is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Chhota Ambana Raiway Station, Ambana, Barambana",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828201"
+   },
+   "geo": {
+    "lat": 23.7608294,
+    "lng": 86.5701522,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616458",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616483",
+   "slug": "sadar-hospital-dhanbad-dhanbad",
+   "name": "Sadar Hospital,Dhanbad",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sadar Hospital,Dhanbad is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Dhanbad Prison, Dhanbad , Kasturba Nagar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7994298,
+    "lng": 86.4347531,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616483",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616489",
+   "slug": "patliputra-medical-college-hospital-dhanbad",
+   "name": "Patliputra Medical College Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Patliputra Medical College Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near BCCL Petrol Pump, Saraidhella, Kusum vihar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.8103239,
+    "lng": 86.4639425,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616489",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616518",
+   "slug": "government-hospital-rowam-dhanbad",
+   "name": "Government Hospital,Rowam",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Government Hospital,Rowam is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Allahabad Bank, Dhanbad, Rowam",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.8641277,
+    "lng": 86.2910696,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": "3262482415",
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616518",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7127611470",
+   "slug": "raj-nursing-home-private-dhanbad",
+   "name": "Raj Nursing Home - Private",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Raj Nursing Home - Private is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad, Shakti Mandir Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828106"
+   },
+   "geo": {
+    "lat": 23.779939,
+    "lng": 86.417319,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7127611470",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478534",
+   "slug": "azad-dental-care-dhanbad",
+   "name": "Azad Dental Care",
+   "category": "dental",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Azad Dental Care is a dental clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chati, Gobindpur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8340353,
+    "lng": 86.5167086,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478534",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478535",
+   "slug": "sanjivani-nursing-home-dhanbad",
+   "name": "Sanjivani Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sanjivani Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shyamdih, Katras Bazar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.82068,
+    "lng": 86.279742,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478535",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478536",
+   "slug": "akash-dental-care-dhanbad",
+   "name": "Akash Dental Care",
+   "category": "dental",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Akash Dental Care is a dental clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohar Kulli, Saraidhella",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8125239,
+    "lng": 86.4562205,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478536",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478537",
+   "slug": "nikhil-clinic-dhanbad",
+   "name": "Nikhil Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Nikhil Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Babua Kalan",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828105"
+   },
+   "geo": {
+    "lat": 23.8202251,
+    "lng": 86.3617001,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478537",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478538",
+   "slug": "jims-hospital-dhanbad",
+   "name": "JIMS Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "JIMS Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohar Kulli, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8128359,
+    "lng": 86.4500833,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478538",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478539",
+   "slug": "geetasri-retina-institute-hospital-dhanbad",
+   "name": "GeetaSri Retina Institute Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "GeetaSri Retina Institute Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Luby Circular Road, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "834001"
+   },
+   "geo": {
+    "lat": 23.805231,
+    "lng": 86.433667,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478539",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478541",
+   "slug": "government-leprosy-hospital-dhanbad",
+   "name": "Government Leprosy Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Government Leprosy Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Binod Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7885855,
+    "lng": 86.4422182,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478541",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478542",
+   "slug": "dr-u-n-sahana-hospital-dhanbad",
+   "name": "Dr. U N Sahana Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. U N Sahana Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.783809,
+    "lng": 86.4199245,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478542",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478543",
+   "slug": "dr-u-l-vishwakarma-clinic-dhanbad",
+   "name": "Dr. U L Vishwakarma Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. U L Vishwakarma Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chati Gobindpur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8338427,
+    "lng": 86.5169324,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478543",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478544",
+   "slug": "healthworld-clinic-dhanbad",
+   "name": "Healthworld Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Healthworld Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shastri Nagar, Dhaunsar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828106"
+   },
+   "geo": {
+    "lat": 23.7825878,
+    "lng": 86.4152316,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478544",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478545",
+   "slug": "sharda-clinic-dhanbad",
+   "name": "Sharda Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sharda Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sardar Patel Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.806638,
+    "lng": 86.433318,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478545",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478547",
+   "slug": "asg-eye-hospital-dhanbad",
+   "name": "ASG Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "ASG Eye Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ashok Nagar, Shastri Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828106"
+   },
+   "geo": {
+    "lat": 23.7829105,
+    "lng": 86.4147445,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478547",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478548",
+   "slug": "healmax-hospital-dhanbad",
+   "name": "Healmax Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Healmax Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gobindpur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8319485,
+    "lng": 86.5233535,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478548",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478549",
+   "slug": "shri-ram-sharma-nursing-home-dhanbad",
+   "name": "Shri Ram Sharma Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Shri Ram Sharma Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shamdih",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828125"
+   },
+   "geo": {
+    "lat": 23.820474,
+    "lng": 86.2778943,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478549",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478550",
+   "slug": "pritam-clinic-dhanbad",
+   "name": "Pritam Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Pritam Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gobindpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8387486,
+    "lng": 86.5193838,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478550",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478552",
+   "slug": "genessis-hospital-dhanbad",
+   "name": "Genessis Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Genessis Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gyan Mukherjee Road, Hirapur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7971796,
+    "lng": 86.4412119,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478552",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478554",
+   "slug": "aarogya-nursing-home-dhanbad",
+   "name": "Aarogya Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Aarogya Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "G. T. Road, Rajganj Market, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.8742389,
+    "lng": 86.3324501,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478554",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478555",
+   "slug": "savitri-surgicare-and-maternity-centre-dhanbad",
+   "name": "Savitri Surgicare & Maternity Centre",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Savitri Surgicare & Maternity Centre is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8220493,
+    "lng": 86.4697724,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478555",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478556",
+   "slug": "popular-nursing-home-dhanbad",
+   "name": "Popular Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Popular Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Joraphatak Road, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828106"
+   },
+   "geo": {
+    "lat": 23.7815617,
+    "lng": 86.4194974,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478556",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478558",
+   "slug": "sunrise-hospital-dhanbad",
+   "name": "Sunrise Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sunrise Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Barwadda, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.852552,
+    "lng": 86.4227343,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478558",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478559",
+   "slug": "maruti-nursing-home-dhanbad",
+   "name": "Maruti Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Maruti Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gyan Mukherjee Road, Hirapur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7973278,
+    "lng": 86.441131,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478559",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478560",
+   "slug": "kailash-hospital-dhanbad",
+   "name": "Kailash Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Kailash Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sardar Patel Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.806358,
+    "lng": 86.433263,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478560",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478561",
+   "slug": "gope-clinic-dhanbad",
+   "name": "Gope Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Gope Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pandey Muhalla, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.794195,
+    "lng": 86.4430667,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478561",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478562",
+   "slug": "shwet-shree-clinic-dhanbad",
+   "name": "Shwet Shree Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Shwet Shree Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohar Kulli, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8163357,
+    "lng": 86.4503234,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478562",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478563",
+   "slug": "krishna-poly-clinic-dhanbad",
+   "name": "Krishna Poly Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Krishna Poly Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Govindpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8315755,
+    "lng": 86.523058,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478563",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478564",
+   "slug": "sanjeevni-nursing-home-dhanbad",
+   "name": "Sanjeevni Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sanjeevni Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kanagarha",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.8743565,
+    "lng": 86.3325219,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478564",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478567",
+   "slug": "mokim-clinic-dhanbad",
+   "name": "Mokim Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Mokim Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Amarpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8354818,
+    "lng": 86.5139641,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478567",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478568",
+   "slug": "anand-cure-and-care-clinic-dhanbad",
+   "name": "Anand Cure & Care Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Anand Cure & Care Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826005"
+   },
+   "geo": {
+    "lat": 23.8130931,
+    "lng": 86.4599859,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478568",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478569",
+   "slug": "dr-h-rahman-clinic-dhanbad",
+   "name": "Dr. H. Rahman Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. H. Rahman Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Amarpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8358029,
+    "lng": 86.5128266,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478569",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478570",
+   "slug": "dr-a-k-thakur-s-ent-clinic-dhanbad",
+   "name": "Dr. A K Thakur's ENT Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. A K Thakur's ENT Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shanti Colony, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8162311,
+    "lng": 86.4620368,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478570",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478572",
+   "slug": "dr-nk-verma-hospital-dhanbad",
+   "name": "Dr. NK Verma Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. NK Verma Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hans Vihar Colony, Dhaiya, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8116497,
+    "lng": 86.4329678,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478572",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478574",
+   "slug": "maa-shyama-clinic-dhanbad",
+   "name": "Maa Shyama Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Maa Shyama Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Saraidhel Road, Shanti Colony, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8187769,
+    "lng": 86.467704,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478574",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478575",
+   "slug": "rohit-clinic-dhanbad",
+   "name": "Rohit Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Rohit Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohar Kulli, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8163602,
+    "lng": 86.4505675,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478575",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478576",
+   "slug": "sai-seva-sadan-clinic-dhanbad",
+   "name": "Sai Seva Sadan Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sai Seva Sadan Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad Sindri Road, Nunudih, Gopal Mansion, Pathardih",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828119"
+   },
+   "geo": {
+    "lat": 23.68732,
+    "lng": 86.422559,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478576",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478577",
+   "slug": "koyla-nagar-hospital-dhanbad",
+   "name": "Koyla Nagar Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Koyla Nagar Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826005"
+   },
+   "geo": {
+    "lat": 23.8063619,
+    "lng": 86.4656444,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478577",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478578",
+   "slug": "vardaan-hospital-dhanbad",
+   "name": "Vardaan Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Vardaan Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Saraidhela Road, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.820504,
+    "lng": 86.472968,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478578",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478579",
+   "slug": "balajee-children-hospital-dhanbad",
+   "name": "Balajee Children Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Balajee Children Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sahayogi Nagar, Saraidhella",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8212766,
+    "lng": 86.4702596,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478579",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478580",
+   "slug": "sri-jagannath-health-care-dhanbad",
+   "name": "Sri Jagannath Health Care",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sri Jagannath Health Care is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shanti Colony, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8154586,
+    "lng": 86.4632767,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478580",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478581",
+   "slug": "bhowra-hospital-dhanbad",
+   "name": "Bhowra Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Bhowra Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bhowra, Pathardih",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828302"
+   },
+   "geo": {
+    "lat": 23.6850627,
+    "lng": 86.3992253,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478581",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478582",
+   "slug": "kasturba-seva-sadan-hospital-dhanbad",
+   "name": "Kasturba Seva Sadan Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Kasturba Seva Sadan Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hirak Point, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.8331633,
+    "lng": 86.4297951,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478582",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478585",
+   "slug": "srishti-clinic-dhanbad",
+   "name": "Srishti Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Srishti Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shakti Vihar Colony, Saraidhella, Kola Kusma Road, Chanakya Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.815215,
+    "lng": 86.467508,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478585",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478586",
+   "slug": "sudamdih-hospital-dhanbad",
+   "name": "Sudamdih Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sudamdih Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sudamdih, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828126"
+   },
+   "geo": {
+    "lat": 23.669562,
+    "lng": 86.424908,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478586",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478587",
+   "slug": "tara-nursing-home-dhanbad",
+   "name": "Tara Nursing Home",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Tara Nursing Home is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shanti Colony, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8148571,
+    "lng": 86.4623979,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478587",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478588",
+   "slug": "mayalok-hospital-dhanbad",
+   "name": "Mayalok Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Mayalok Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gobindpur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.833828,
+    "lng": 86.509403,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478588",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478589",
+   "slug": "birsa-munda-hospital-and-research-centre-dhanbad",
+   "name": "Birsa Munda Hospital and Research Centre",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Birsa Munda Hospital and Research Centre is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Khudia",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8485632,
+    "lng": 86.5223204,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478589",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478590",
+   "slug": "dr-kumar-dental-clinic-dhanbad",
+   "name": "Dr. Kumar Dental Clinic",
+   "category": "dental",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. Kumar Dental Clinic is a dental clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shyam Plaza, Shivalay Colony, Bhiphore Hirak Road, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8238459,
+    "lng": 86.47588,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478590",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478592",
+   "slug": "new-shree-clinic-dhanbad",
+   "name": "New Shree Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "New Shree Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Luby Circle Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8055536,
+    "lng": 86.4332954,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478592",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478593",
+   "slug": "dr-rajeev-ranjan-dental-care-clinic-dhanbad",
+   "name": "Dr. Rajeev Ranjan Dental Care Clinic",
+   "category": "dental",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. Rajeev Ranjan Dental Care Clinic is a dental clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Saraidhela Road, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826005"
+   },
+   "geo": {
+    "lat": 23.813154,
+    "lng": 86.461299,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478593",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478594",
+   "slug": "sanjivni-clinic-dhanbad",
+   "name": "Sanjivni Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sanjivni Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Rajganj",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828105"
+   },
+   "geo": {
+    "lat": 23.8714063,
+    "lng": 86.345286,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478594",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478595",
+   "slug": "sri-sai-baba-hospital-dhanbad",
+   "name": "Sri Sai Baba Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sri Sai Baba Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Grand Trunk Road, Rajganj",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828104"
+   },
+   "geo": {
+    "lat": 23.8686277,
+    "lng": 86.3574421,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478595",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478596",
+   "slug": "shivam-hospital-dhanbad",
+   "name": "Shivam Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Shivam Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Satyam Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.8309622,
+    "lng": 86.4427526,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478596",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478598",
+   "slug": "dr-b-k-tewari-clinic-dhanbad",
+   "name": "Dr. B.K.Tewari Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. B.K.Tewari Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Govindpur, Baliapur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8319781,
+    "lng": 86.5207587,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478598",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478599",
+   "slug": "shree-ram-hospital-dhanbad",
+   "name": "Shree Ram Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Shree Ram Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Satyam Nagar, Susnilewa",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.8335,
+    "lng": 86.432248,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478599",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478601",
+   "slug": "khushi-skin-clinic-dhanbad",
+   "name": "Khushi Skin Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Khushi Skin Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8090826,
+    "lng": 86.4326903,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478601",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478602",
+   "slug": "vishwakarma-polyclinic-dhanbad",
+   "name": "Vishwakarma Polyclinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Vishwakarma Polyclinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gobindpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8342986,
+    "lng": 86.5179603,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478602",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478603",
+   "slug": "roopshri-clinic-dhanbad",
+   "name": "Roopshri Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Roopshri Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Saraidhela Road, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8154945,
+    "lng": 86.4626265,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478603",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478604",
+   "slug": "sslnt-hospital-dhanbad",
+   "name": "SSLNT Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "SSLNT Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.7851556,
+    "lng": 86.4211304,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478604",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478605",
+   "slug": "eye-clinic-dhanbad",
+   "name": "Eye Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Eye Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kalimandir Road, Kusum Vihar, Murli Nagar",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826005"
+   },
+   "geo": {
+    "lat": 23.8050644,
+    "lng": 86.4726128,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478605",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478606",
+   "slug": "sanjay-chaudhry-hospital-dhanbad",
+   "name": "Sanjay Chaudhry Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sanjay Chaudhry Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bartand, Jharudih, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8055694,
+    "lng": 86.4298582,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478606",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478609",
+   "slug": "aditya-dental-clinic-dhanbad",
+   "name": "Aditya Dental Clinic",
+   "category": "dental",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Aditya Dental Clinic is a dental clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Tundi Road, Gobindpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.834036,
+    "lng": 86.51952,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478609",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478610",
+   "slug": "jeenagora-bccl-hospital-dhanbad",
+   "name": "Jeenagora BCCL Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Jeenagora BCCL Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Tisra",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828115"
+   },
+   "geo": {
+    "lat": 23.7027369,
+    "lng": 86.4401859,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478610",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478611",
+   "slug": "nichitpur-clinic-dhanbad",
+   "name": "Nichitpur Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Nichitpur Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Nichitpur",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828113"
+   },
+   "geo": {
+    "lat": 23.8212185,
+    "lng": 86.2904581,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478611",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478612",
+   "slug": "sneha-clinic-dhanbad",
+   "name": "Sneha Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Sneha Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chanakya Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8198115,
+    "lng": 86.4692724,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478612",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478614",
+   "slug": "prasad-clinic-dhanbad",
+   "name": "Prasad Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Prasad Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Karmik Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8143573,
+    "lng": 86.4561081,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478614",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478616",
+   "slug": "nirmala-general-and-leprosy-hospital-dhanbad",
+   "name": "Nirmala General and Leprosy Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Nirmala General and Leprosy Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jialgara, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8422642,
+    "lng": 86.4946134,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478616",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478617",
+   "slug": "vishwakarma-polyclinic-and-x-ray-house-dhanbad",
+   "name": "Vishwakarma Polyclinic and X Ray House",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Vishwakarma Polyclinic and X Ray House is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gobindpur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828109"
+   },
+   "geo": {
+    "lat": 23.8342122,
+    "lng": 86.5164221,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478617",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478618",
+   "slug": "akriti-orthopaedic-and-research-centre-dhanbad",
+   "name": "Akriti Orthopaedic & Research Centre",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Akriti Orthopaedic & Research Centre is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bartand, Jharudih, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8055256,
+    "lng": 86.4298939,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478618",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478619",
+   "slug": "dhanvantri-clinic-dhanbad",
+   "name": "Dhanvantri Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dhanvantri Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sardar Patel Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8078197,
+    "lng": 86.4339209,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478619",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478620",
+   "slug": "ambagan-hospital-dhanbad",
+   "name": "Ambagan Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Ambagan Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Tetulmari Road, Bhuli, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828105"
+   },
+   "geo": {
+    "lat": 23.8065162,
+    "lng": 86.379883,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478620",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478621",
+   "slug": "asarfi-hospital-limited-dhanbad",
+   "name": "Asarfi Hospital Limited",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Asarfi Hospital Limited is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Satyam Nagar, Susnilewa",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826004"
+   },
+   "geo": {
+    "lat": 23.8332978,
+    "lng": 86.4309164,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478621",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478622",
+   "slug": "cohema-care-clinic-dhanbad",
+   "name": "Cohema Care Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Cohema Care Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Nilanchal Colony, Saraidhella",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828127"
+   },
+   "geo": {
+    "lat": 23.8188956,
+    "lng": 86.4690153,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478622",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478623",
+   "slug": "ray-chaudhuri-clinic-dhanbad",
+   "name": "Ray Chaudhuri Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Ray Chaudhuri Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kusum Vihar, Koyla Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826005"
+   },
+   "geo": {
+    "lat": 23.804808,
+    "lng": 86.472092,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478623",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478625",
+   "slug": "momentum-speciality-clinic-dhanbad",
+   "name": "Momentum Speciality Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Momentum Speciality Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhaiya, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8125867,
+    "lng": 86.4324083,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478625",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478626",
+   "slug": "om-sai-hospital-domanpur-more-dhanbad",
+   "name": "Om Sai Hospital, Domanpur More",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Om Sai Hospital, Domanpur More is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Karitanr",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828104"
+   },
+   "geo": {
+    "lat": 23.8682368,
+    "lng": 86.3561579,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478626",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478627",
+   "slug": "dr-g-n-singh-clinic-dhanbad",
+   "name": "Dr. G.N. Singh Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. G.N. Singh Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sardar Patel Nagar, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.807917,
+    "lng": 86.4339275,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478627",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676478628",
+   "slug": "ritu-health-clinic-dhanbad",
+   "name": "Ritu Health Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Ritu Health Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hirapur, Dhanbad",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8018543,
+    "lng": 86.4443011,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676478628",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n9774092661",
+   "slug": "dr-punam-ojha-clinic-dhanbad",
+   "name": "Dr. Punam Ojha Clinic",
+   "category": "clinic",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Dr. Punam Ojha Clinic is a clinic in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.8132432,
+    "lng": 86.4597219,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/9774092661",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n11398453035",
+   "slug": "d-s-dental-clinic-dhanbad",
+   "name": "D'S Dental Clinic",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "D'S Dental Clinic is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bhawani Suryatoran Appartments, JC Mallick Road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "826001"
+   },
+   "geo": {
+    "lat": 23.8017504,
+    "lng": 86.4445219,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/11398453035",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w517026185",
+   "slug": "ism-health-center-dhanbad",
+   "name": "ISM Health Center",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "ISM Health Center is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.8118816,
+    "lng": 86.4389134,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/517026185",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w544997275",
+   "slug": "divisonal-hospital-dhanbad",
+   "name": "Divisonal Hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Divisonal Hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.7923338,
+    "lng": 86.4359265,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/544997275",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w894220628",
+   "slug": "life-line-hospital-dhanbad",
+   "name": "Life line hospital",
+   "category": "hospital",
+   "partition": "jh-dhanbad",
+   "isDemo": false,
+   "overview": "Life line hospital is a hospital in Dhanbad, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sabji Patti road",
+    "cityId": "jh-dhanbad",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "828111"
+   },
+   "geo": {
+    "lat": 23.7426447,
+    "lng": 86.4174417,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/894220628",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

@@ -10,7 +10,7 @@ export const SITE = {
   recentMax: 6,
   /** Shown wherever a medical provider could be implied. */
   disclaimer: 'mydoctar is a discovery and appointment-coordination service. We are not a medical provider and do not give medical advice, diagnosis or treatment. In an emergency, contact your local emergency services.',
-  demoNotice: 'This site currently runs on fictional demonstration records. No doctor or hospital shown here is real.',
+  demoNotice: 'Early version: all doctor profiles are fictional demonstrations. Jharkhand hospital listings come from OpenStreetMap and are unverified.',
 } as const
 
 export const NAV = [
@@ -27,7 +27,7 @@ export const NAV = [
 ] as const
 
 export const HOSPITAL_CATEGORY_LABEL: Record<string, string> = {
-  multispecialty: 'Multispecialty hospital', specialty: 'Specialty hospital', clinic: 'Clinic', diagnostic: 'Diagnostic centre',
+  hospital: 'Hospital', multispecialty: 'Multispecialty hospital', specialty: 'Specialty hospital', clinic: 'Clinic', diagnostic: 'Diagnostic centre',
   dental: 'Dental hospital', eye: 'Eye hospital', rehabilitation: 'Rehabilitation centre', institution: 'Medical institution',
 }
 

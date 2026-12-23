@@ -34,3 +34,16 @@
 5. Convert accepted rows to `Doctor` records with `verification.status = "unverified"`.
 6. A human verifies against the regulator or other authority and calls `applyVerification`.
 7. Export partitions and the index, run `npm run validate:data`, deploy.
+
+## Implemented collectors and importers
+
+| Script | Purpose |
+| --- | --- |
+| `scripts/collect/osm-hospitals.mjs <ISO3166-2>` | Downloads facilities for a state from OpenStreetMap (ODbL). Works for any Indian state, e.g. `IN-BR`. |
+| `scripts/collect/build-staging.mjs` | Cleans, de-duplicates and classifies the raw download into `data-staging/`. Not published. |
+| `scripts/import-hospitals.ts` | Idempotent import of staged hospitals into `public/data` with partitions per city. |
+| `scripts/import-doctors.ts` | CSV import for consented doctor submissions with the safety rules above. |
+
+### Verifying doctors for a new state
+
+Look each doctor up on the National Medical Commission Indian Medical Register and the state council register, then record the result with `applyVerification` (named human reviewer, method, date). Do not bulk-scrape those registers or third-party listing sites.

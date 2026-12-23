@@ -17,10 +17,12 @@ check('locations/continents.json', S.wrap(S.continentSchema))
 const countries = check('locations/countries.json', S.wrap(S.countrySchema))
 const states = check('locations/states.json', S.wrap(S.stateSchema))
 const cities = check('locations/cities.json', S.wrap(S.citySchema))
+const hIdxRaw = load('hospitals/hospitals-index.json'), dIdxRaw = load('doctors/doctors-index.json')
 const hIdx = check('hospitals/hospitals-index.json', S.wrap(S.hospitalIndexSchema))
 const dIdx = check('doctors/doctors-index.json', S.wrap(S.doctorIndexSchema))
-const hFull = [...check('hospitals/hospitals-india.json', S.wrap(S.hospitalSchema))?.items ?? [], ...check('hospitals/hospitals-global.json', S.wrap(S.hospitalSchema))?.items ?? []]
-const dFull = [...check('doctors/doctors-india.json', S.wrap(S.doctorSchema))?.items ?? [], ...check('doctors/doctors-global.json', S.wrap(S.doctorSchema))?.items ?? []]
+const partFiles = (dir: string, idx: any) => Object.values(idx?.partitions ?? {}) as string[]
+const hFull = partFiles('hospitals', hIdxRaw).flatMap((f) => check('hospitals/' + f, S.wrap(S.hospitalSchema))?.items ?? [])
+const dFull = partFiles('doctors', dIdxRaw).flatMap((f) => check('doctors/' + f, S.wrap(S.doctorSchema))?.items ?? [])
 check('content/articles.json', S.wrap(S.articleSchema))
 check('content/faqs.json', S.wrap(S.faqSchema))
 check('sources/data-sources.json', S.wrap(S.sourceSchema))

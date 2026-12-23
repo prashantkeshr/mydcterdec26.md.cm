@@ -1,0 +1,3245 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7012216039",
+   "slug": "baidyanath-shankar-eye-hospital-deoghar",
+   "name": "Baidyanath Shankar Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Baidyanath Shankar Eye Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Thana Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4842584,
+    "lng": 86.6930267,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012216039",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7015084329",
+   "slug": "maa-lalita-hospital-and-research-center-pvt-ltd-deoghar",
+   "name": "Maa Lalita Hospital and Research Center Pvt Ltd",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Maa Lalita Hospital and Research Center Pvt Ltd is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bawan Bigha Castairs Town",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4813365,
+    "lng": 86.6978815,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7015084329",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616436",
+   "slug": "phc-baghmara-deoghar",
+   "name": "PHC, Baghmara",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "PHC, Baghmara is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Kali Mandir, Kothia, Pachhiari Kothia",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814113"
+   },
+   "geo": {
+    "lat": 24.544284,
+    "lng": 86.6858474,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616436",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616459",
+   "slug": "chc-mohanpur-deoghar",
+   "name": "CHC, Mohanpur",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "CHC, Mohanpur is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Allahabad Bank, Mohanpur, Deoghar-Pirpainti Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814157"
+   },
+   "geo": {
+    "lat": 24.5123671,
+    "lng": 86.8162809,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616459",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616463",
+   "slug": "chc-sarath-deoghar",
+   "name": "CHC, Sarath",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "CHC, Sarath is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Bajrangbali Mandir, Sarath, Sarath Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814149"
+   },
+   "geo": {
+    "lat": 24.236444,
+    "lng": 86.839139,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616463",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616470",
+   "slug": "phc-burhai-deoghar",
+   "name": "PHC, Burhai",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "PHC, Burhai is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near CSP SBI, Burhai, Main Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.3560672,
+    "lng": 86.5415526,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616470",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616508",
+   "slug": "sadar-hospital-deoghar-deoghar",
+   "name": "Sadar Hospital,Deoghar",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sadar Hospital,Deoghar is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Head Post Office, Deoghar, Williams Town",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4909157,
+    "lng": 86.6940043,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616508",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616532",
+   "slug": "sadar-hospital-madhupur-deoghar",
+   "name": "Sadar Hospital,Madhupur",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sadar Hospital,Madhupur is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Ramleela Maidan, Madhupur, Kusmaha-Madhupur Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.257905,
+    "lng": 86.650618,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616532",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616541",
+   "slug": "jyoti-clinic-deoghar",
+   "name": "Jyoti Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Jyoti Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gumla, Jashpur Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 24.4993381,
+    "lng": 86.7049394,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616541",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616554",
+   "slug": "chc-sarwan-deoghar",
+   "name": "CHC, Sarwan",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "CHC, Sarwan is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Sarwan sub Station, Sarwan, Kusmaha Raod",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814120"
+   },
+   "geo": {
+    "lat": 24.3876895,
+    "lng": 86.7836488,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616554",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228907",
+   "slug": "sonu-monu-clinic-deoghar",
+   "name": "Sonu Monu Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sonu Monu Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "SB Roy Road, Simra",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814114"
+   },
+   "geo": {
+    "lat": 24.391223,
+    "lng": 86.67526,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228907",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228920",
+   "slug": "life-line-nursing-home-deoghar",
+   "name": "Life Line Nursing Home",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Life Line Nursing Home is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Madhupur",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.2642253,
+    "lng": 86.6483418,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228920",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228953",
+   "slug": "jagdamba-dental-clinic-deoghar",
+   "name": "Jagdamba Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Jagdamba Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Madhupur",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.2648981,
+    "lng": 86.6464295,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228953",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228955",
+   "slug": "sinha-first-aid-nursing-home-deoghar",
+   "name": "Sinha First Aid Nursing Home",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sinha First Aid Nursing Home is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Amtalla Bherwa, Madhupur",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.2688696,
+    "lng": 86.6474602,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228955",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228962",
+   "slug": "heena-hospital-deoghar",
+   "name": "Heena Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Heena Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Belpara, Madhupur",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.272989,
+    "lng": 86.6441016,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228962",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228976",
+   "slug": "referral-hospital-deoghar",
+   "name": "Referral Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Referral Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Madhupur",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.259044,
+    "lng": 86.651338,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228976",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673228980",
+   "slug": "dr-hira-lal-home-and-clinic-deoghar",
+   "name": "Dr. Hira lal Home and Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Hira lal Home and Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chichahra",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814114"
+   },
+   "geo": {
+    "lat": 24.388717,
+    "lng": 86.673364,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673228980",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347839",
+   "slug": "sai-ram-hospital-deoghar",
+   "name": "Sai Ram Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sai Ram Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kunj Vihar, Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4847858,
+    "lng": 86.6896239,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347839",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347840",
+   "slug": "krishna-dental-clinic-deoghar",
+   "name": "Krishna Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Krishna Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Opp S.P.House Court Road, Belabagan",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4908771,
+    "lng": 86.6830856,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347840",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347842",
+   "slug": "h-f-b-clinic-deoghar",
+   "name": "H.F.B Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "H.F.B Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pari Road, Williams Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4996122,
+    "lng": 86.6871043,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347842",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347845",
+   "slug": "city-clinic-deoghar",
+   "name": "City Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "City Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Williams Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.490308,
+    "lng": 86.688553,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347845",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347846",
+   "slug": "narayan-dental-clinic-deoghar",
+   "name": "Narayan Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Narayan Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Netaji Road, Near Big Bazar, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4907886,
+    "lng": 86.6907366,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347846",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347847",
+   "slug": "ganpati-dental-care-clinic-deoghar",
+   "name": "Ganpati Dental Care Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Ganpati Dental Care Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Subash Chowk, Castairs Town",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4854256,
+    "lng": 86.690912,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347847",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347848",
+   "slug": "jai-naryan-dental-clinic-deoghar",
+   "name": "Jai Naryan Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Jai Naryan Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Anand Nagar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814113"
+   },
+   "geo": {
+    "lat": 24.5078944,
+    "lng": 86.7027371,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347848",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347851",
+   "slug": "aparna-clinic-deoghar",
+   "name": "Aparna Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Aparna Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bajla Chowk, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4849893,
+    "lng": 86.6941232,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347851",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347856",
+   "slug": "shivlok-surgical-hospital-deoghar",
+   "name": "Shivlok Surgical Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Shivlok Surgical Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castair's Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.485952,
+    "lng": 86.6968369,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347856",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347857",
+   "slug": "bharti-dental-clinic-deoghar",
+   "name": "Bharti Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Bharti Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "R.R Bazi Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4933166,
+    "lng": 86.6919005,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347857",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347858",
+   "slug": "shivay-hospital-deoghar",
+   "name": "Shivay Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Shivay Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Tower Chowk, Shyamganj Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.492504,
+    "lng": 86.694955,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347858",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347860",
+   "slug": "akarsh-clinic-deoghar",
+   "name": "Akarsh Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Akarsh Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4902517,
+    "lng": 86.6960474,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347860",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347865",
+   "slug": "mandilwar-clinic-deoghar",
+   "name": "Mandilwar Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Mandilwar Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ramchandrapur, Jasidih",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814142"
+   },
+   "geo": {
+    "lat": 24.5085856,
+    "lng": 86.6546569,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347865",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347867",
+   "slug": "divya-dental-clinic-deoghar",
+   "name": "Divya Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Divya Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4873913,
+    "lng": 86.6944878,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347867",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347868",
+   "slug": "sudha-hospital-and-trauma-centre-deoghar",
+   "name": "Sudha Hospital & Trauma Centre",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sudha Hospital & Trauma Centre is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jagriti Nagar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.4781381,
+    "lng": 86.7088686,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347868",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347871",
+   "slug": "deoghar-children-and-eye-hospital-deoghar",
+   "name": "Deoghar Children and Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Deoghar Children and Eye Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Subhash Chowk, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.484379,
+    "lng": 86.689628,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347871",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347873",
+   "slug": "medinobha-newborn-and-child-care-centre-deoghar",
+   "name": "Medinobha Newborn & Child Care Centre",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Medinobha Newborn & Child Care Centre is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4848146,
+    "lng": 86.6936318,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347873",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347874",
+   "slug": "dr-subashchandra-chowdhri-hospital-deoghar",
+   "name": "Dr. Subashchandra Chowdhri Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Subashchandra Chowdhri Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Malgodam Road, Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4885112,
+    "lng": 86.6923321,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347874",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347875",
+   "slug": "heal-max-hospital-and-rehabilitation-centre-deoghar",
+   "name": "Heal Max Hospital & Rehabilitation Centre",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Heal Max Hospital & Rehabilitation Centre is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ranga More, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.507399,
+    "lng": 86.7038496,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347875",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347876",
+   "slug": "dr-roja-minj-clinic-deoghar",
+   "name": "Dr. Roja Minj Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Roja Minj Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Caster Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4889491,
+    "lng": 86.695359,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347876",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347877",
+   "slug": "r-g-dental-clinic-deoghar",
+   "name": "R.G Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "R.G Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Bajla Chowk, Castairs Town, Bompas Town",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.484093,
+    "lng": 86.69164,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347877",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347878",
+   "slug": "dr-sikandar-singh-hospital-deoghar",
+   "name": "Dr. Sikandar Singh Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Sikandar Singh Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kunj Vihar, Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.485824,
+    "lng": 86.690344,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347878",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347881",
+   "slug": "kumar-s-oral-dental-care-clinic-deoghar",
+   "name": "Kumar's Oral Dental Care Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Kumar's Oral Dental Care Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Asharam Keshan Road, Opp. Jyoti Kendra, Castairs Town",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.487489,
+    "lng": 86.691049,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347881",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347882",
+   "slug": "vinayak-hospital-deoghar",
+   "name": "Vinayak Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Vinayak Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4843798,
+    "lng": 86.6912345,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347882",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347883",
+   "slug": "sudhir-hospital-deoghar",
+   "name": "Sudhir Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Sudhir Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Subhash Chowk, Castairs Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4843088,
+    "lng": 86.6882317,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347883",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347885",
+   "slug": "geeta-dental-clinic-deoghar",
+   "name": "Geeta Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Geeta Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.487243,
+    "lng": 86.696131,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347885",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347890",
+   "slug": "purna-jiwan-clinic-deoghar",
+   "name": "Purna Jiwan Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Purna Jiwan Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sunderlal Mishra Path",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815353"
+   },
+   "geo": {
+    "lat": 24.485373,
+    "lng": 86.6889973,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347890",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347891",
+   "slug": "parwati-devi-children-hospital-deoghar",
+   "name": "Parwati Devi Children Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Parwati Devi Children Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Court Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4910909,
+    "lng": 86.6852638,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347891",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347893",
+   "slug": "mindra-children-s-clinic-deoghar",
+   "name": "Mindra Children's Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Mindra Children's Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Nirmalanjali, Ramchandrapur, Jasidih",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814142"
+   },
+   "geo": {
+    "lat": 24.512662,
+    "lng": 86.650947,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347893",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347897",
+   "slug": "dr-neha-priya-hospital-deoghar",
+   "name": "Dr. Neha Priya Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Neha Priya Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.485453,
+    "lng": 86.693293,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347897",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347898",
+   "slug": "esi-hospital-deoghar",
+   "name": "ESI Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "ESI Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jasidih",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814142"
+   },
+   "geo": {
+    "lat": 24.5107647,
+    "lng": 86.6472057,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347898",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347899",
+   "slug": "care-and-cure-centre-hospital-deoghar",
+   "name": "Care and Cure Centre Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Care and Cure Centre Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4978153,
+    "lng": 86.6994997,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347899",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347901",
+   "slug": "medha-health-care-deoghar",
+   "name": "Medha Health Care",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Medha Health Care is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sarath Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814143"
+   },
+   "geo": {
+    "lat": 24.4677644,
+    "lng": 86.7159306,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347901",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347904",
+   "slug": "laxmi-narayan-hospital-deoghar",
+   "name": "Laxmi Narayan Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Laxmi Narayan Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Satsang Nagar, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4843913,
+    "lng": 86.6870701,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347904",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347906",
+   "slug": "dr-anand-kumar-jain-children-s-hospital-deoghar",
+   "name": "Dr. Anand Kumar Jain Children's Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Anand Kumar Jain Children's Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Bajla Chowk, Castairs Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.484691,
+    "lng": 86.693126,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347906",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347908",
+   "slug": "divya-jyoti-clinic-deoghar",
+   "name": "Divya Jyoti Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Divya Jyoti Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4862034,
+    "lng": 86.6924586,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347908",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347909",
+   "slug": "dr-n-c-gandhi-clinic-deoghar",
+   "name": "Dr. N C Gandhi Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. N C Gandhi Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4904041,
+    "lng": 86.6957312,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347909",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347910",
+   "slug": "st-francis-hospital-deoghar",
+   "name": "St. Francis Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "St. Francis Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jasidih Station Road, Jasidih",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.517253,
+    "lng": 86.6530981,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347910",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347913",
+   "slug": "maa-durga-memorial-hospital-deoghar",
+   "name": "Maa Durga Memorial Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Maa Durga Memorial Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814114"
+   },
+   "geo": {
+    "lat": 24.4764002,
+    "lng": 86.6874369,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347913",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347916",
+   "slug": "tridev-hospital-deoghar",
+   "name": "Tridev Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Tridev Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.486751,
+    "lng": 86.692589,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347916",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347917",
+   "slug": "maya-clinic-deoghar",
+   "name": "Maya Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Maya Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Mahadev Jal, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4947553,
+    "lng": 86.7078001,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347917",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347918",
+   "slug": "doota-deepti-satsang-charitable-hospital-deoghar",
+   "name": "Doota - Deepti Satsang Charitable Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Doota - Deepti Satsang Charitable Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shankar Mandal Road, Satsang Nagar, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814116"
+   },
+   "geo": {
+    "lat": 24.481542,
+    "lng": 86.675938,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347918",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347920",
+   "slug": "maa-gayatri-health-centre-deoghar",
+   "name": "Maa Gayatri Health Centre",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Maa Gayatri Health Centre is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "R.R Buxi Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4922915,
+    "lng": 86.6912114,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347920",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347921",
+   "slug": "dr-anju-bala-memorial-hospital-deoghar",
+   "name": "Dr. Anju Bala Memorial Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Anju Bala Memorial Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.486304,
+    "lng": 86.693367,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347921",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347925",
+   "slug": "navjiwan-hospital-deoghar",
+   "name": "Navjiwan Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Navjiwan Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shrikant Road, Belabagan, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4947828,
+    "lng": 86.6785187,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347925",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347926",
+   "slug": "al-kausar-holy-herbal-hospital-and-research-centre-deoghar",
+   "name": "Al-Kausar Holy Herbal Hospital & Research Centre",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Al-Kausar Holy Herbal Hospital & Research Centre is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shivganga Muhalla, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4933184,
+    "lng": 86.695855,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347926",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347928",
+   "slug": "braunwald-hospitals-deoghar",
+   "name": "Braunwald Hospitals",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Braunwald Hospitals is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Karnibad, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4798819,
+    "lng": 86.6977083,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347928",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347929",
+   "slug": "dr-k-pallavi-hospital-deoghar",
+   "name": "Dr. K Pallavi Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. K Pallavi Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.484327,
+    "lng": 86.691434,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347929",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347930",
+   "slug": "vinayak-hospital-deoghar-n7673347930",
+   "name": "Vinayak Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Vinayak Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hatiya Chowk, Rohini",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814152"
+   },
+   "geo": {
+    "lat": 24.4779478,
+    "lng": 86.6446944,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347930",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347931",
+   "slug": "shivanta-hospital-deoghar",
+   "name": "Shivanta Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Shivanta Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jasidih",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814142"
+   },
+   "geo": {
+    "lat": 24.5125836,
+    "lng": 86.6540937,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347931",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347932",
+   "slug": "ajay-sudha-clinic-deoghar",
+   "name": "Ajay Sudha Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Ajay Sudha Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Netaji Subash Road, Kunj Vihar, Castairs Town, Chowk",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4848792,
+    "lng": 86.6902204,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347932",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347933",
+   "slug": "nagraj-clinic-deoghar",
+   "name": "Nagraj Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Nagraj Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Purandaha, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4923083,
+    "lng": 86.685614,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347933",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347935",
+   "slug": "dr-chandrakanth-hospital-deoghar",
+   "name": "Dr. Chandrakanth Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Chandrakanth Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Station Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.485686,
+    "lng": 86.6905352,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347935",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347936",
+   "slug": "dr-ravi-sundar-prabhat-clinic-deoghar",
+   "name": "Dr. Ravi Sundar Prabhat Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Dr. Ravi Sundar Prabhat Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Baidhnathpur, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814143"
+   },
+   "geo": {
+    "lat": 24.4916412,
+    "lng": 86.7233986,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347936",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347937",
+   "slug": "shree-ashtavinayak-hospital-deoghar",
+   "name": "Shree Ashtavinayak Hospital",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Shree Ashtavinayak Hospital is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Castairs Town, Bompas Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4881506,
+    "lng": 86.6909184,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347937",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347940",
+   "slug": "ganga-clinic-deoghar",
+   "name": "Ganga Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Ganga Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4990519,
+    "lng": 86.7156696,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347940",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347942",
+   "slug": "veena-dental-clinic-deoghar",
+   "name": "Veena Dental Clinic",
+   "category": "dental",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Veena Dental Clinic is a dental clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Richa Complex, Umapati Banerjee Road",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814112"
+   },
+   "geo": {
+    "lat": 24.4858108,
+    "lng": 86.6985524,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347942",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347943",
+   "slug": "yashi-clinic-deoghar",
+   "name": "Yashi Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Yashi Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Rikshia Road, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814122"
+   },
+   "geo": {
+    "lat": 24.5057587,
+    "lng": 86.7096042,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347943",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347944",
+   "slug": "maa-sewa-clinic-deoghar",
+   "name": "Maa Sewa Clinic",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Maa Sewa Clinic is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bilasi Town, Deoghar",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814113"
+   },
+   "geo": {
+    "lat": 24.4940086,
+    "lng": 86.705987,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347944",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n8154503168",
+   "slug": "primary-health-centre-kunda-deoghar",
+   "name": "Primary Health Centre,Kunda",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Primary Health Centre,Kunda is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kunda",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814150"
+   },
+   "geo": {
+    "lat": 24.3473263,
+    "lng": 86.758132,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/8154503168",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n8166267602",
+   "slug": "primary-health-centre-raykanali-deoghar",
+   "name": "Primary Health Centre, Raykanali",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Primary Health Centre, Raykanali is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Raykanali",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814141"
+   },
+   "geo": {
+    "lat": 24.4698752,
+    "lng": 87.0131001,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/8166267602",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n8166321941",
+   "slug": "primary-health-centre-mahura-deoghar",
+   "name": "Primary Health Centre, Mahura",
+   "category": "clinic",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "Primary Health Centre, Mahura is a clinic in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Mahura",
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814151"
+   },
+   "geo": {
+    "lat": 24.5194773,
+    "lng": 87.0198847,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/8166321941",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n12596304989",
+   "slug": "medical-store-deoghar",
+   "name": "medical store",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "medical store is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 24.4982091,
+    "lng": 86.6853046,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/12596304989",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n12596309518",
+   "slug": "skin-clinic-deoghar",
+   "name": "skin clinic",
+   "category": "hospital",
+   "partition": "jh-deoghar",
+   "isDemo": false,
+   "overview": "skin clinic is a hospital in Deoghar, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-deoghar",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 24.4969584,
+    "lng": 86.6853643,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/12596309518",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

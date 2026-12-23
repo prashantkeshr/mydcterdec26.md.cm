@@ -1,0 +1,2045 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7011205849",
+   "slug": "sri-vishwanath-nursing-home-giridih",
+   "name": "Sri Vishwanath Nursing Home",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sri Vishwanath Nursing Home is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Barmasia,P.O.-Makatpur",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825167"
+   },
+   "geo": {
+    "lat": 24.2227558,
+    "lng": 86.013941,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011205849",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011436380",
+   "slug": "sahyog-hospital-giridih-giridih",
+   "name": "Sahyog Hospital, Giridih",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sahyog Hospital, Giridih is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Boro",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.2001522,
+    "lng": 86.2776035,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011436380",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7011736861",
+   "slug": "rotary-eye-hospital-giridih",
+   "name": "Rotary Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Rotary Eye Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Main Road",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1890244,
+    "lng": 86.3008301,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7011736861",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012150002",
+   "slug": "azad-nursing-home-giridih",
+   "name": "Azad Nursing Home",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Azad Nursing Home is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bhandaridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1903572,
+    "lng": 86.2945323,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012150002",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012734447",
+   "slug": "g-d-bagaria-sewa-sadan-giridih",
+   "name": "G D Bagaria Sewa Sadan",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "G D Bagaria Sewa Sadan is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Boro, P.O.- Pachamba",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1963625,
+    "lng": 86.2814444,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012734447",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7015176168",
+   "slug": "shivam-clinic-giridih",
+   "name": "Shivam Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Shivam Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Makatpur , Barganda Road, Giridih, Jharkhand",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1904013,
+    "lng": 86.3086702,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7015176168",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616439",
+   "slug": "government-hospital-seodi-giridih",
+   "name": "Government hospital,Seodi",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Government hospital,Seodi is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Seodi",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815312"
+   },
+   "geo": {
+    "lat": 24.202591,
+    "lng": 86.3196056,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616439",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616448",
+   "slug": "sadar-hospital-jamua-giridih",
+   "name": "Sadar Hospital, Jamua",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sadar Hospital, Jamua is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jamua",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815318"
+   },
+   "geo": {
+    "lat": 24.3693763,
+    "lng": 86.1492164,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616448",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616450",
+   "slug": "government-hospital-madhuban-giridih",
+   "name": "Government hospital, Madhuban",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Government hospital, Madhuban is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Madhuban",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "814103"
+   },
+   "geo": {
+    "lat": 24.0066944,
+    "lng": 86.1483198,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616450",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616452",
+   "slug": "sadar-hospital-mahthadih-giridih",
+   "name": "Sadar Hospital,Mahthadih",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sadar Hospital,Mahthadih is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hooty Bazar, Mahthadih,Chaitadih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1817189,
+    "lng": 86.2813073,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616452",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616478",
+   "slug": "dumri-referral-hospital-giridih",
+   "name": "Dumri Referral Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Dumri Referral Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Chowk Dumri, Dumri",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825106"
+   },
+   "geo": {
+    "lat": 23.9927201,
+    "lng": 86.0124946,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": "6558233739",
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616478",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616549",
+   "slug": "community-health-centre-gandey-giridih",
+   "name": "Community Health Centre, Gandey",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Community Health Centre, Gandey is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gandey, Rukotanr",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815312"
+   },
+   "geo": {
+    "lat": 24.1790576,
+    "lng": 86.4629452,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616549",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616555",
+   "slug": "sadar-hospital-giridih-giridih",
+   "name": "Sadar hospital, Giridih",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sadar hospital, Giridih is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "New Barganda, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.187887,
+    "lng": 86.306471,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616555",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347841",
+   "slug": "navdeep-nursing-home-giridih",
+   "name": "Navdeep Nursing Home",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Navdeep Nursing Home is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pachamba, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.199553,
+    "lng": 86.276524,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347841",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347843",
+   "slug": "l-c-memorial-clinic-giridih",
+   "name": "L.C Memorial Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "L.C Memorial Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Isri Bazar, Shivaji Nagar, India",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825167"
+   },
+   "geo": {
+    "lat": 23.9860546,
+    "lng": 86.0265264,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347843",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347844",
+   "slug": "star-hospital-giridih",
+   "name": "Star Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Star Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bhandaridih, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815311"
+   },
+   "geo": {
+    "lat": 24.1960042,
+    "lng": 86.2811138,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347844",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347849",
+   "slug": "crest-care-hospital-giridih",
+   "name": "Crest Care Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Crest Care Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shivshingdhi, Jamua",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815318"
+   },
+   "geo": {
+    "lat": 24.362592,
+    "lng": 86.1496994,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347849",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347850",
+   "slug": "kausal-clinic-giridih",
+   "name": "Kausal Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Kausal Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Koritola, Pachamba, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.2051031,
+    "lng": 86.2568335,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347850",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347852",
+   "slug": "sri-baidyanath-clinic-giridih",
+   "name": "Sri Baidyanath Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sri Baidyanath Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bharkhatta, Saranda",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825218"
+   },
+   "geo": {
+    "lat": 24.218419,
+    "lng": 85.9871135,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347852",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347853",
+   "slug": "bhola-dental-clinic-giridih",
+   "name": "Bhola Dental Clinic",
+   "category": "dental",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Bhola Dental Clinic is a dental clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Makatpur Chowk, Dharamshala",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1880216,
+    "lng": 86.309205,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347853",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347855",
+   "slug": "suriya-clinic-giridih",
+   "name": "Suriya Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Suriya Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bandhkharo",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825322"
+   },
+   "geo": {
+    "lat": 24.110305,
+    "lng": 85.949079,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347855",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347859",
+   "slug": "navjeevan-nursing-home-giridih",
+   "name": "Navjeevan Nursing Home",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Navjeevan Nursing Home is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "New Barganda, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1895966,
+    "lng": 86.3063315,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347859",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347861",
+   "slug": "binay-dental-care-giridih",
+   "name": "Binay Dental Care",
+   "category": "dental",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Binay Dental Care is a dental clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Buxidih, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.18657,
+    "lng": 86.305385,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347861",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347862",
+   "slug": "chiraayu-dental-clinic-giridih",
+   "name": "Chiraayu Dental Clinic",
+   "category": "dental",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Chiraayu Dental Clinic is a dental clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Barganda Road, Argaghat, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1907742,
+    "lng": 86.3090718,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347862",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347866",
+   "slug": "dayal-nursing-home-giridih",
+   "name": "Dayal Nursing Home",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Dayal Nursing Home is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Professor Colony, Isri",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825167"
+   },
+   "geo": {
+    "lat": 23.9887387,
+    "lng": 86.0229771,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347866",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347879",
+   "slug": "uddhav-dental-clinic-giridih",
+   "name": "Uddhav Dental Clinic",
+   "category": "dental",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Uddhav Dental Clinic is a dental clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Makatpur, New Barganda, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.187427,
+    "lng": 86.3075964,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347879",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347880",
+   "slug": "dr-indira-singh-shivam-clinic-giridih",
+   "name": "Dr. Indira Singh Shivam Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Dr. Indira Singh Shivam Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Barganda Road, New Barganda, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.190418,
+    "lng": 86.308757,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347880",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347884",
+   "slug": "sanjivani-day-care-clinic-giridih",
+   "name": "Sanjivani Day - Care Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sanjivani Day - Care Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pachamba, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.202337,
+    "lng": 86.2790589,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347884",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347886",
+   "slug": "kaushal-clinic-and-ultrasound-giridih",
+   "name": "Kaushal Clinic & Ultrasound",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Kaushal Clinic & Ultrasound is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Koritola, Telodih, Jaridih Pachamba",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.2052232,
+    "lng": 86.256602,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347886",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347887",
+   "slug": "tabrej-clinic-giridih",
+   "name": "Tabrej Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Tabrej Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Balia",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.2475697,
+    "lng": 86.0839167,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347887",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347888",
+   "slug": "dr-gyan-prakash-clinic-giridih",
+   "name": "Dr. Gyan Prakash Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Dr. Gyan Prakash Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Alkapuri, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.2011877,
+    "lng": 86.269838,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347888",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347889",
+   "slug": "raj-clinic-giridih",
+   "name": "Raj Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Raj Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bandhkharo",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825322"
+   },
+   "geo": {
+    "lat": 24.1094717,
+    "lng": 85.9500684,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347889",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347892",
+   "slug": "dr-arvind-s-eye-hospital-giridih",
+   "name": "Dr. Arvind's Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Dr. Arvind's Eye Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Station Road, Barwadih, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1835692,
+    "lng": 86.3097094,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347892",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347894",
+   "slug": "aftab-hospital-giridih",
+   "name": "Aftab Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Aftab Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pachamba, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.2009685,
+    "lng": 86.2736858,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347894",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347895",
+   "slug": "jeevan-jyoti-clinic-giridih",
+   "name": "Jeevan Jyoti Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Jeevan Jyoti Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shastri Nagar, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1899101,
+    "lng": 86.3013479,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347895",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347896",
+   "slug": "vishwanath-nursing-home-giridih",
+   "name": "Vishwanath Nursing Home",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Vishwanath Nursing Home is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jai Prakash Nagar, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.188657,
+    "lng": 86.311712,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347896",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347900",
+   "slug": "goenka-hospital-giridih",
+   "name": "Goenka Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Goenka Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Goinka Hospital Road, Buxidih, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1822112,
+    "lng": 86.3079529,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347900",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347905",
+   "slug": "shivam-polyclinic-giridih",
+   "name": "Shivam Polyclinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Shivam Polyclinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Harila",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815318"
+   },
+   "geo": {
+    "lat": 24.3644133,
+    "lng": 86.1495108,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347905",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347907",
+   "slug": "meena-general-hospital-giridih",
+   "name": "Meena General Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Meena General Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Grand Trunk Road, Ghujadih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825106"
+   },
+   "geo": {
+    "lat": 24.0057321,
+    "lng": 85.9890474,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347907",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347912",
+   "slug": "health-care-clinic-giridih",
+   "name": "Health Care Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Health Care Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jaridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825324"
+   },
+   "geo": {
+    "lat": 24.3006836,
+    "lng": 85.9859508,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347912",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347915",
+   "slug": "swastik-dental-care-giridih",
+   "name": "Swastik Dental Care",
+   "category": "dental",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Swastik Dental Care is a dental clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "BBC Road, Jai Prakash Nagar, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1865107,
+    "lng": 86.3111719,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347915",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347919",
+   "slug": "oral-and-dental-clinic-giridih",
+   "name": "Oral and Dental Clinic",
+   "category": "dental",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Oral and Dental Clinic is a dental clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Katharine Road, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.190068,
+    "lng": 86.306948,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347919",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347922",
+   "slug": "railway-hospital-giridih",
+   "name": "Railway Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Railway Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Suriya",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825320"
+   },
+   "geo": {
+    "lat": 24.177684,
+    "lng": 85.889977,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347922",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347923",
+   "slug": "sehat-jhanch-ghar-general-hospital-giridih",
+   "name": "Sehat Jhanch Ghar General Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Sehat Jhanch Ghar General Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Baramasia",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825324"
+   },
+   "geo": {
+    "lat": 24.2979438,
+    "lng": 85.9361418,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347923",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347924",
+   "slug": "shivam-clinic-giridih-n7673347924",
+   "name": "Shivam Clinic",
+   "category": "clinic",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Shivam Clinic is a clinic in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "New Barganda, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1929158,
+    "lng": 86.3059488,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347924",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347927",
+   "slug": "jeevan-dhara-nursing-home-giridih",
+   "name": "Jeevan Dhara Nursing Home",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Jeevan Dhara Nursing Home is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pachamba, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.1992402,
+    "lng": 86.2805709,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347927",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347934",
+   "slug": "dr-shila-verma-hospital-giridih",
+   "name": "Dr. Shila Verma Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Dr. Shila Verma Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pachamba, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.1998665,
+    "lng": 86.2775869,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347934",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347938",
+   "slug": "city-care-hospital-giridih",
+   "name": "City Care Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "City Care Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Shivpuri Colony, Mohanpur",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815316"
+   },
+   "geo": {
+    "lat": 24.194923,
+    "lng": 86.285144,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347938",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347945",
+   "slug": "gobardhan-lal-nursing-home-giridih",
+   "name": "Gobardhan Lal Nursing Home",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Gobardhan Lal Nursing Home is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "New Barganda, Giridih",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815301"
+   },
+   "geo": {
+    "lat": 24.1914454,
+    "lng": 86.3080497,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347945",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n8186743504",
+   "slug": "chc-gandey-giridih",
+   "name": "CHC, Gandey",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "CHC, Gandey is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gandey",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815312"
+   },
+   "geo": {
+    "lat": 24.1866859,
+    "lng": 86.436916,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/8186743504",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-w988116548",
+   "slug": "deori-government-hospital-giridih",
+   "name": "Deori Government Hospital",
+   "category": "hospital",
+   "partition": "jh-giridih",
+   "isDemo": false,
+   "overview": "Deori Government Hospital is a hospital in Giridih, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Beside Deori Thana, Deori, Main Road Deori",
+    "cityId": "jh-giridih",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815314"
+   },
+   "geo": {
+    "lat": 24.5124002,
+    "lng": 86.1945999,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": "6556234789",
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/way/988116548",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

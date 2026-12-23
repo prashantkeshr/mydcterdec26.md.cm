@@ -1,0 +1,805 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7012734452",
+   "slug": "gautam-nursing-home-lohardaga",
+   "name": "Gautam Nursing Home",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Gautam Nursing Home is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Court Road Palmarganj,Lohardagga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4412728,
+    "lng": 84.7031549,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012734452",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7013019754",
+   "slug": "st-urshula-hospital-lohardaga",
+   "name": "St. Urshula Hospital",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "St. Urshula Hospital is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Stadium Road, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.425557,
+    "lng": 84.6850003,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7013019754",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616521",
+   "slug": "bhagwati-hospital-ghaghra-lohardaga",
+   "name": "Bhagwati Hospital, Ghaghra",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Bhagwati Hospital, Ghaghra is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ghaghra, Jharkhand",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835208"
+   },
+   "geo": {
+    "lat": 23.2668169,
+    "lng": 84.5504527,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616521",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765899",
+   "slug": "chc-lohardaga-lohardaga",
+   "name": "CHC, Lohardaga",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "CHC, Lohardaga is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohardaga Block",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.427228,
+    "lng": 84.6990053,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": "6526223894",
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765899",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7127611485",
+   "slug": "phc-macluskiganj-lohardaga",
+   "name": "PHC, Macluskiganj",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "PHC, Macluskiganj is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": null,
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.6534837,
+    "lng": 84.95303,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7127611485",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7127611510",
+   "slug": "sadar-hospital-lohardaga-lohardaga",
+   "name": "Sadar Hospital Lohardaga",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Sadar Hospital Lohardaga is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Rajendra Bhawan, Palmerganj Chowk, Subhash Chowk",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.441843,
+    "lng": 84.6850864,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7127611510",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234208",
+   "slug": "jharkhand-dental-clinic-lohardaga",
+   "name": "Jharkhand Dental Clinic",
+   "category": "dental",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Jharkhand Dental Clinic is a dental clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.441691,
+    "lng": 84.689315,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234208",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234221",
+   "slug": "surya-clinic-lohardaga",
+   "name": "Surya Clinic",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Surya Clinic is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Court Road, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.441662,
+    "lng": 84.6877876,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234221",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234223",
+   "slug": "jeevan-deep-hospital-lohardaga",
+   "name": "Jeevan Deep Hospital",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Jeevan Deep Hospital is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Palmerganj, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4421131,
+    "lng": 84.6872491,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234223",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234224",
+   "slug": "dr-j-mishra-hospital-lohardaga",
+   "name": "Dr. J Mishra Hospital",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Dr. J Mishra Hospital is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4237812,
+    "lng": 84.6756196,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234224",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234231",
+   "slug": "dutika-savitri-hospital-lohardaga",
+   "name": "Dutika Savitri Hospital",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Dutika Savitri Hospital is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kudu-Gumla Road, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "834001"
+   },
+   "geo": {
+    "lat": 23.42188,
+    "lng": 84.6782347,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234231",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234245",
+   "slug": "hannah-clinic-lohardaga",
+   "name": "Hannah Clinic",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Hannah Clinic is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Harmu",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4467311,
+    "lng": 84.7099977,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234245",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234246",
+   "slug": "dr-shailesh-clinic-lohardaga",
+   "name": "Dr. Shailesh Clinic",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Dr. Shailesh Clinic is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chartar Bagicha, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4236022,
+    "lng": 84.6759919,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234246",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234259",
+   "slug": "care-dental-clinic-lohardaga",
+   "name": "Care Dental Clinic",
+   "category": "dental",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Care Dental Clinic is a dental clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Mahabir Chowk",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4297195,
+    "lng": 84.6787511,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234259",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234276",
+   "slug": "laxmi-nursing-home-lohardaga",
+   "name": "Laxmi Nursing Home",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Laxmi Nursing Home is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kudu-Gumla Road, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4555277,
+    "lng": 84.6953933,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234276",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234278",
+   "slug": "raz-hospital-lohardaga",
+   "name": "Raz Hospital",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Raz Hospital is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4353624,
+    "lng": 84.6880787,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234278",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234279",
+   "slug": "sai-clinic-lohardaga",
+   "name": "Sai Clinic",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Sai Clinic is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kudu-Gumla Road, Senha",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.3856825,
+    "lng": 84.6516868,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234279",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234287",
+   "slug": "prasad-nursing-home-lohardaga",
+   "name": "Prasad Nursing Home",
+   "category": "hospital",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Prasad Nursing Home is a hospital in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kudu-Gumla Road, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4276841,
+    "lng": 84.6815929,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234287",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234290",
+   "slug": "dr-n-k-sinha-ent-clinic-lohardaga",
+   "name": "Dr. N.K. Sinha ENT Clinic",
+   "category": "clinic",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Dr. N.K. Sinha ENT Clinic is a clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Court Road, Lohardaga",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4425056,
+    "lng": 84.6892287,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234290",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234298",
+   "slug": "dr-ruchir-agrawal-care-dental-clinic-lohardaga",
+   "name": "Dr. Ruchir Agrawal Care Dental Clinic",
+   "category": "dental",
+   "partition": "jh-lohardaga",
+   "isDemo": false,
+   "overview": "Dr. Ruchir Agrawal Care Dental Clinic is a dental clinic in Lohardaga, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Rana Chowk, Shastri Chawk Road",
+    "cityId": "jh-lohardaga",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 23.4342604,
+    "lng": 84.6808539,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234298",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

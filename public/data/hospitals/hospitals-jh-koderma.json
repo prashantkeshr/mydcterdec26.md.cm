@@ -1,0 +1,2285 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7012216014",
+   "slug": "bhagwat-clinic-and-research-centre-koderma",
+   "name": "Bhagwat Clinic and Research Centre",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Bhagwat Clinic and Research Centre is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Opposite Parivar Petrol Pump, Ranchi Patna Road, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4249083,
+    "lng": 85.5107988,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012216014",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012696359",
+   "slug": "rajdhanwar-referral-hospital-koderma",
+   "name": "Rajdhanwar Referral Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Rajdhanwar Referral Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Hundratand Road No 3 , Rajdhanwar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.4033752,
+    "lng": 85.9790334,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012696359",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012714727",
+   "slug": "new-kameswari-clinic-koderma",
+   "name": "New Kameswari Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "New Kameswari Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bypass More Ranchi Patna Road Jhumaritelaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4307987,
+    "lng": 85.5162692,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012714727",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012738102",
+   "slug": "city-nursing-home-koderma",
+   "name": "City Nursing Home",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "City Nursing Home is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Maharanapratap Chok Jhumritilaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4396533,
+    "lng": 85.5415785,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012738102",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7012952940",
+   "slug": "holy-family-hospital-koderma",
+   "name": "Holy Family Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Holy Family Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kodaram",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825410"
+   },
+   "geo": {
+    "lat": 24.4538691,
+    "lng": 85.5728987,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012952940",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616546",
+   "slug": "barhi-anumandal-hospital-koderma",
+   "name": "Barhi Anumandal Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Barhi Anumandal Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad Road, Barhi",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825405"
+   },
+   "geo": {
+    "lat": 24.3039837,
+    "lng": 85.4239913,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616546",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616558",
+   "slug": "government-hospital-birni-koderma",
+   "name": "Government hospital, Birni",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Government hospital, Birni is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Birni Block, Birni",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825324"
+   },
+   "geo": {
+    "lat": 24.2721785,
+    "lng": 85.8804695,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": "06554-244382",
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616558",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765883",
+   "slug": "sadar-hospital-koderma-koderma",
+   "name": "Sadar Hospital, Koderma",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Sadar Hospital, Koderma is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Opp. Koderna Court, Sadar Hospital Campus",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825410"
+   },
+   "geo": {
+    "lat": 24.474966,
+    "lng": 85.596553,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765883",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765901",
+   "slug": "jainagar-hospital-koderma",
+   "name": "Jainagar hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Jainagar hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Block Campus, Vill: Jainagar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825109"
+   },
+   "geo": {
+    "lat": 24.3637738,
+    "lng": 85.6493824,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765901",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765933",
+   "slug": "government-hospital-jogidih-koderma",
+   "name": "Government Hospital,Jogidih",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Government Hospital,Jogidih is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jogidih, Vill: Telaiya Dam, Urwan Kanko ,Jainagar Rd",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825413"
+   },
+   "geo": {
+    "lat": 24.3554487,
+    "lng": 85.4761207,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765933",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7127611479",
+   "slug": "nuhm-government-hospital-koderma",
+   "name": "NUHM Government Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "NUHM Government Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lakhibagi, Koderma",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825410"
+   },
+   "geo": {
+    "lat": 24.4112385,
+    "lng": 85.5121659,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7127611479",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347854",
+   "slug": "dr-vijay-kumar-clinic-koderma",
+   "name": "Dr. Vijay Kumar Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dr. Vijay Kumar Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Rajdhanwar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.411821,
+    "lng": 85.9831033,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347854",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347864",
+   "slug": "mangalam-nursing-home-koderma",
+   "name": "Mangalam Nursing Home",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Mangalam Nursing Home is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Mansadih Chowk, Rajdhanwar, Mansadih",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.3481798,
+    "lng": 85.9468719,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347864",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347870",
+   "slug": "sanjeevani-nursing-home-koderma",
+   "name": "Sanjeevani Nursing Home",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Sanjeevani Nursing Home is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Rajdhanwar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.4146599,
+    "lng": 85.9818778,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347870",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347903",
+   "slug": "like-clinic-koderma",
+   "name": "Like Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Like Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Upraili Dhanwar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.4155301,
+    "lng": 85.9824486,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347903",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347911",
+   "slug": "dr-dhiraj-dental-clinic-koderma",
+   "name": "Dr. Dhiraj Dental Clinic",
+   "category": "dental",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dr. Dhiraj Dental Clinic is a dental clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Upraili Dhanwar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.4145966,
+    "lng": 85.9820464,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347911",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347914",
+   "slug": "dr-s-rana-dental-clinic-koderma",
+   "name": "Dr. S. Rana Dental Clinic",
+   "category": "dental",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dr. S. Rana Dental Clinic is a dental clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Harkhi Road, Gandhi Chowk, Rajdhanwar",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825412"
+   },
+   "geo": {
+    "lat": 24.404026,
+    "lng": 85.971227,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347914",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347939",
+   "slug": "rajesh-clinic-koderma",
+   "name": "Rajesh Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Rajesh Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chatti",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "815302"
+   },
+   "geo": {
+    "lat": 24.3368624,
+    "lng": 85.8775112,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347939",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673347941",
+   "slug": "dr-a-n-ram-general-hospital-koderma",
+   "name": "Dr. A.N.Ram General Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dr. A.N.Ram General Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kowar - Koderma Road, Nawadih",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825418"
+   },
+   "geo": {
+    "lat": 24.4626652,
+    "lng": 85.9155142,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673347941",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631871",
+   "slug": "imam-clinic-koderma",
+   "name": "Imam Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Imam Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.432516,
+    "lng": 85.521132,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631871",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631874",
+   "slug": "cobra-hospital-koderma",
+   "name": "Cobra Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Cobra Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Grand Trunk Road, Cobra, Barhi",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 24.3131908,
+    "lng": 85.4254941,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631874",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631876",
+   "slug": "your-dentist-koderma",
+   "name": "Your Dentist",
+   "category": "dental",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Your Dentist is a dental clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4382092,
+    "lng": 85.5335563,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631876",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631878",
+   "slug": "p-g-hospital-koderma",
+   "name": "P G Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "P G Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Karma",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4465125,
+    "lng": 85.5530593,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631878",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631879",
+   "slug": "raj-clinic-koderma",
+   "name": "Raj Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Raj Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Markacho - Baryardih Road, Nawadih",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825318"
+   },
+   "geo": {
+    "lat": 24.398013,
+    "lng": 85.81268,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631879",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631881",
+   "slug": "aryan-hospital-koderma",
+   "name": "Aryan Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Aryan Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chitragupt Nagar, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4271988,
+    "lng": 85.5122515,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631881",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631882",
+   "slug": "krishna-care-hospital-koderma",
+   "name": "Krishna Care Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Krishna Care Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Koderma",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825410"
+   },
+   "geo": {
+    "lat": 24.463906,
+    "lng": 85.5893913,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631882",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631885",
+   "slug": "gayatri-hospital-koderma",
+   "name": "Gayatri Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Gayatri Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Naresh Nagar, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4377056,
+    "lng": 85.5202856,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631885",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631890",
+   "slug": "hope-hospital-koderma",
+   "name": "Hope Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Hope Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4275732,
+    "lng": 85.5116212,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631890",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631892",
+   "slug": "dr-kartik-saw-clinic-koderma",
+   "name": "Dr. Kartik Saw Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dr. Kartik Saw Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Nawadih",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825318"
+   },
+   "geo": {
+    "lat": 24.4027334,
+    "lng": 85.8105746,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631892",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631897",
+   "slug": "manilal-memorial-hospital-koderma",
+   "name": "Manilal Memorial Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Manilal Memorial Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4303437,
+    "lng": 85.5152157,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631897",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631901",
+   "slug": "care-hospital-koderma",
+   "name": "Care Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Care Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4411704,
+    "lng": 85.5356621,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631901",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631908",
+   "slug": "geeta-clinic-koderma",
+   "name": "Geeta Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Geeta Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4415759,
+    "lng": 85.5238516,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631908",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631911",
+   "slug": "asha-dental-clinic-koderma",
+   "name": "Asha Dental Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Asha Dental Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Domchanch",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825407"
+   },
+   "geo": {
+    "lat": 24.4746956,
+    "lng": 85.6920209,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631911",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631914",
+   "slug": "hamdard-charitable-dental-clinic-koderma",
+   "name": "Hamdard Charitable Dental Clinic",
+   "category": "dental",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Hamdard Charitable Dental Clinic is a dental clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.443521,
+    "lng": 85.547234,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631914",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631918",
+   "slug": "tb-hospital-koderma",
+   "name": "TB Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "TB Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ranchi - Patna Road, Karma",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4404424,
+    "lng": 85.5539308,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631918",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631919",
+   "slug": "subhash-chandrawansi-hospital-koderma",
+   "name": "Subhash Chandrawansi Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Subhash Chandrawansi Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sonar Mohlla, Bichariya, Markacho",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825318"
+   },
+   "geo": {
+    "lat": 24.3297311,
+    "lng": 85.832745,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631919",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631920",
+   "slug": "kameshwari-nursing-home-koderma",
+   "name": "Kameshwari Nursing Home",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Kameshwari Nursing Home is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chitragupt Nagar, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4285712,
+    "lng": 85.5131842,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631920",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631922",
+   "slug": "raj-shishu-clinic-koderma",
+   "name": "Raj Shishu Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Raj Shishu Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.430636,
+    "lng": 85.532257,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631922",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631923",
+   "slug": "dr-k-p-choudhary-clinic-koderma",
+   "name": "Dr. K.P Choudhary Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dr. K.P Choudhary Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Koderma - Domchanch Road, Domchanch",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825418"
+   },
+   "geo": {
+    "lat": 24.4709827,
+    "lng": 85.6953482,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631923",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631931",
+   "slug": "mamta-hospital-koderma",
+   "name": "Mamta Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Mamta Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.432416,
+    "lng": 85.520782,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631931",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631933",
+   "slug": "jay-prakash-hospital-koderma",
+   "name": "Jay Prakash Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Jay Prakash Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chitragupt Nagar, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.427929,
+    "lng": 85.516209,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631933",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631934",
+   "slug": "shiv-parvati-clinic-koderma",
+   "name": "Shiv Parvati Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Shiv Parvati Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4324195,
+    "lng": 85.520969,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631934",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631935",
+   "slug": "phulwaria-hospital-koderma",
+   "name": "Phulwaria Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Phulwaria Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Phulwaria",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825407"
+   },
+   "geo": {
+    "lat": 24.465596,
+    "lng": 85.731225,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631935",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631937",
+   "slug": "kumar-clinic-koderma",
+   "name": "Kumar Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Kumar Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Kumar Clinic, Purnadih, Phulwaria",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825418"
+   },
+   "geo": {
+    "lat": 24.465587,
+    "lng": 85.736697,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631937",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631938",
+   "slug": "telaiya-clinic-koderma",
+   "name": "Telaiya Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Telaiya Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4349608,
+    "lng": 85.5187992,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631938",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631939",
+   "slug": "agmch-hospital-koderma",
+   "name": "AGMCH Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "AGMCH Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dhanbad Road, Barhi",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825405"
+   },
+   "geo": {
+    "lat": 24.3034246,
+    "lng": 85.423184,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631939",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631942",
+   "slug": "smilz-multispeciality-dental-clinic-koderma",
+   "name": "Smilz Multispeciality Dental Clinic",
+   "category": "dental",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Smilz Multispeciality Dental Clinic is a dental clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Pani Tank Road, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4320196,
+    "lng": 85.5315952,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631942",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631947",
+   "slug": "sai-clinic-koderma",
+   "name": "Sai Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Sai Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4343883,
+    "lng": 85.5201048,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631947",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631949",
+   "slug": "apechha-clinic-koderma",
+   "name": "Apechha Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Apechha Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Dudhimati",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825410"
+   },
+   "geo": {
+    "lat": 24.4640937,
+    "lng": 85.5894643,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631949",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631957",
+   "slug": "siddhi-vinayak-hospital-and-trauma-centre-koderma",
+   "name": "Siddhi Vinayak Hospital & Trauma Centre",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Siddhi Vinayak Hospital & Trauma Centre is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Near Subhash Chowk, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4280906,
+    "lng": 85.5127859,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631957",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631960",
+   "slug": "parwati-clinic-koderma",
+   "name": "Parwati Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Parwati Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "National Highway 31, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4265189,
+    "lng": 85.5109989,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631960",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631961",
+   "slug": "government-hospital-koderma",
+   "name": "Government Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Government Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "GT Road, Barhi",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825405"
+   },
+   "geo": {
+    "lat": 24.3030725,
+    "lng": 85.4240969,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631961",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631962",
+   "slug": "subh-labh-clinic-koderma",
+   "name": "Subh Labh Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Subh Labh Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Block Road, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.4383522,
+    "lng": 85.5332318,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631962",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7673631966",
+   "slug": "shiv-guru-clinic-koderma",
+   "name": "Shiv Guru Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Shiv Guru Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Ranchi - Patna Road, Jhumri Telaiya",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825409"
+   },
+   "geo": {
+    "lat": 24.442949,
+    "lng": 85.527607,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7673631966",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234214",
+   "slug": "loknayak-jaiprakash-eye-hospital-koderma",
+   "name": "Loknayak Jaiprakash Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Loknayak Jaiprakash Eye Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Bahera, Hazaribagh",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825406"
+   },
+   "geo": {
+    "lat": 24.362172,
+    "lng": 85.297344,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234214",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234262",
+   "slug": "payal-poly-clinic-koderma",
+   "name": "Payal Poly Clinic",
+   "category": "clinic",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Payal Poly Clinic is a clinic in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chouparan",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825406"
+   },
+   "geo": {
+    "lat": 24.3839358,
+    "lng": 85.2575225,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234262",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676234291",
+   "slug": "dristy-eye-hospital-koderma",
+   "name": "Dristy Eye Hospital",
+   "category": "hospital",
+   "partition": "jh-koderma",
+   "isDemo": false,
+   "overview": "Dristy Eye Hospital is a hospital in Koderma, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chaithi More, Chouparan",
+    "cityId": "jh-koderma",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "825406"
+   },
+   "geo": {
+    "lat": 24.3808217,
+    "lng": 85.2637921,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676234291",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}

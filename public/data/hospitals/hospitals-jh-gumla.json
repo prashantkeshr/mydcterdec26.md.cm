@@ -1,0 +1,645 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "h-osm-n7012993334",
+   "slug": "nirala-medical-college-hospital-and-research-centre-gumla",
+   "name": "Nirala Medical College Hospital and Research Centre",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Nirala Medical College Hospital and Research Centre is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Chetar Lohardagga Road",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0492778,
+    "lng": 84.5419326,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7012993334",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616461",
+   "slug": "gumla-sadar-hospital-gumla",
+   "name": "Gumla Sadar Hospital",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Gumla Sadar Hospital is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0441912,
+    "lng": 84.5380522,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616461",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616529",
+   "slug": "refferel-hospital-basia-gumla",
+   "name": "Refferel Hospital Basia",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Refferel Hospital Basia is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Basia, Konbir",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835229"
+   },
+   "geo": {
+    "lat": 22.861908,
+    "lng": 84.8073987,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616529",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121616544",
+   "slug": "st-joseph-hospital-gumla",
+   "name": "St. Joseph Hospital",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "St. Joseph Hospital is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gumla, Urmi",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0277332,
+    "lng": 84.5895693,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121616544",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7121765892",
+   "slug": "st-ursula-hospital-konbir-noatoli-gumla",
+   "name": "St. Ursula Hospital Konbir Noatoli",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "St. Ursula Hospital Konbir Noatoli is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Lohardaga, Barwa Toli, College Road",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835302"
+   },
+   "geo": {
+    "lat": 22.852298,
+    "lng": 84.796498,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7121765892",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690134",
+   "slug": "dr-sharma-s-dental-clinic-gumla",
+   "name": "Dr. Sharma's Dental Clinic",
+   "category": "dental",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Dr. Sharma's Dental Clinic is a dental clinic in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Malani Tower, Jashpura Road, Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0371605,
+    "lng": 84.5394436,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690134",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690148",
+   "slug": "sadar-hospital-gumla",
+   "name": "Sadar Hospital",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Sadar Hospital is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.035207,
+    "lng": 84.536621,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690148",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690172",
+   "slug": "kare-advanced-multispeciality-hospital-gumla",
+   "name": "Kare Advanced Multispeciality Hospital",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Kare Advanced Multispeciality Hospital is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gokul Nagar, Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.033313,
+    "lng": 84.541496,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690172",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690177",
+   "slug": "dr-sinha-s-dental-clinic-gumla",
+   "name": "Dr. Sinha's Dental Clinic",
+   "category": "dental",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Dr. Sinha's Dental Clinic is a dental clinic in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Gokul Nagar, Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.035959,
+    "lng": 84.539011,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690177",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690192",
+   "slug": "sailun-general-hospital-gumla",
+   "name": "Sailun General Hospital",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Sailun General Hospital is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Laxman Nagar",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0308831,
+    "lng": 84.5424348,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690192",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690193",
+   "slug": "dr-samiullah-medical-clinic-gumla",
+   "name": "Dr. Samiullah Medical Clinic",
+   "category": "clinic",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Dr. Samiullah Medical Clinic is a clinic in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jhargaon",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835233"
+   },
+   "geo": {
+    "lat": 23.1288575,
+    "lng": 84.5369998,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690193",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690194",
+   "slug": "dr-dasgupta-s-clinic-gumla",
+   "name": "Dr. Dasgupta's Clinic",
+   "category": "clinic",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Dr. Dasgupta's Clinic is a clinic in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Simdega-Randi-Gumla Road, Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0416106,
+    "lng": 84.5482577,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690194",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690195",
+   "slug": "sisai-clinic-gumla",
+   "name": "Sisai Clinic",
+   "category": "clinic",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Sisai Clinic is a clinic in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sisai",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": null
+   },
+   "geo": {
+    "lat": 23.1680537,
+    "lng": 84.7590995,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690195",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690196",
+   "slug": "dr-avinash-dental-clinic-sahu-nursing-home-gumla",
+   "name": "Dr. Avinash Dental Clinic, Sahu Nursing Home",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Dr. Avinash Dental Clinic, Sahu Nursing Home is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Palkot Road, Gokul Nagar, Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.03458,
+    "lng": 84.538648,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690196",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690203",
+   "slug": "sahu-nursing-home-gumla",
+   "name": "Sahu Nursing Home",
+   "category": "hospital",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Sahu Nursing Home is a hospital in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Jawahar Nagar, Gokul Nagar, Gumla",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835207"
+   },
+   "geo": {
+    "lat": 23.0363344,
+    "lng": 84.5451591,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690203",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  },
+  {
+   "id": "h-osm-n7676690207",
+   "slug": "bharosa-clinic-gumla",
+   "name": "Bharosa Clinic",
+   "category": "clinic",
+   "partition": "jh-gumla",
+   "isDemo": false,
+   "overview": "Bharosa Clinic is a clinic in Gumla, Jharkhand. This listing comes from community-maintained OpenStreetMap data. Its departments, facilities, contact details and accreditation have not been verified by mydoctar.",
+   "logo": null,
+   "photos": [],
+   "address": {
+    "line": "Sisai",
+    "cityId": "jh-gumla",
+    "stateId": "in-jharkhand",
+    "countryId": "india",
+    "postalCode": "835324"
+   },
+   "geo": {
+    "lat": 23.1676519,
+    "lng": 84.75937,
+    "precision": "exact"
+   },
+   "contact": {
+    "phone": null,
+    "email": null,
+    "website": null
+   },
+   "departments": [],
+   "facilities": [],
+   "accreditations": [],
+   "sources": [
+    {
+     "sourceId": "src-osm",
+     "url": "https://www.openstreetmap.org/node/7676690207",
+     "retrievedAt": "2026-12-23",
+     "note": "© OpenStreetMap contributors, ODbL 1.0"
+    }
+   ],
+   "updatedAt": "2026-12-23"
+  }
+ ]
+}
