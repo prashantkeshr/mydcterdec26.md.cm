@@ -531,6 +531,215 @@
     "Appendectomy"
    ],
    "parentId": null
+  },
+  {
+   "id": "ent",
+   "slug": "ent",
+   "name": "ENT (Ear, Nose and Throat)",
+   "icon": "Stethoscope",
+   "description": "Care for the ears, nose, throat, head and neck, including hearing and voice problems.",
+   "aliases": [
+    "ent specialist",
+    "otolaryngologist",
+    "otorhinolaryngology",
+    "ent surgeon"
+   ],
+   "layTerms": [
+    "ear doctor",
+    "nose doctor",
+    "throat doctor",
+    "ear nose throat doctor"
+   ],
+   "conditions": [
+    "Hearing loss",
+    "Sinusitis",
+    "Tonsillitis",
+    "Voice disorders"
+   ],
+   "procedures": [
+    "Tonsillectomy",
+    "Cochlear implant",
+    "Sinus surgery"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "neurosurgery",
+   "slug": "neurosurgery",
+   "name": "Neurosurgery",
+   "icon": "Stethoscope",
+   "description": "Surgery of the brain, spine and nervous system.",
+   "aliases": [
+    "neurosurgeon",
+    "brain surgeon"
+   ],
+   "layTerms": [
+    "brain surgeon",
+    "spine surgeon"
+   ],
+   "conditions": [
+    "Brain tumour",
+    "Head injury",
+    "Spinal disc problems"
+   ],
+   "procedures": [
+    "Craniotomy",
+    "Spine surgery"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "anaesthesiology",
+   "slug": "anaesthesiology",
+   "name": "Anaesthesiology",
+   "icon": "Stethoscope",
+   "description": "Anaesthesia, pain relief and critical care around surgery.",
+   "aliases": [
+    "anesthesiology",
+    "anaesthetist",
+    "anesthesiologist"
+   ],
+   "layTerms": [
+    "pain doctor",
+    "anaesthesia doctor"
+   ],
+   "conditions": [
+    "Chronic pain",
+    "Pre-operative assessment"
+   ],
+   "procedures": [
+    "General anaesthesia",
+    "Nerve blocks"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "plastic-surgery",
+   "slug": "plastic-surgery",
+   "name": "Plastic and Burns Surgery",
+   "icon": "Stethoscope",
+   "description": "Reconstructive and cosmetic surgery, and care of burns.",
+   "aliases": [
+    "plastic surgeon",
+    "burns and plastic surgery",
+    "reconstructive surgery"
+   ],
+   "layTerms": [
+    "burn doctor",
+    "cosmetic surgeon"
+   ],
+   "conditions": [
+    "Burns",
+    "Congenital deformities",
+    "Wound reconstruction"
+   ],
+   "procedures": [
+    "Skin grafts",
+    "Reconstructive surgery"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "rehabilitation",
+   "slug": "rehabilitation",
+   "name": "Physical Medicine and Rehabilitation",
+   "icon": "Stethoscope",
+   "description": "Helps people recover movement and independence after illness, injury or surgery.",
+   "aliases": [
+    "pmr",
+    "physiatrist",
+    "physical medicine",
+    "rehabilitation medicine"
+   ],
+   "layTerms": [
+    "rehab doctor",
+    "physiotherapy doctor"
+   ],
+   "conditions": [
+    "Stroke recovery",
+    "Cerebral palsy",
+    "Chronic pain"
+   ],
+   "procedures": [
+    "Rehabilitation programmes"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "cardiothoracic-surgery",
+   "slug": "cardiothoracic-surgery",
+   "name": "Cardiothoracic and Vascular Surgery",
+   "icon": "Stethoscope",
+   "description": "Surgery of the heart, lungs, chest and blood vessels.",
+   "aliases": [
+    "heart surgeon",
+    "cardiac surgeon",
+    "ctvs",
+    "cardiothoracic surgeon"
+   ],
+   "layTerms": [
+    "heart surgeon",
+    "bypass surgeon"
+   ],
+   "conditions": [
+    "Coronary artery disease",
+    "Valve disease"
+   ],
+   "procedures": [
+    "Bypass surgery",
+    "Valve replacement"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "paediatric-surgery",
+   "slug": "paediatric-surgery",
+   "name": "Paediatric Surgery",
+   "icon": "Stethoscope",
+   "description": "Surgery for newborns, infants and children.",
+   "aliases": [
+    "pediatric surgery",
+    "paediatric surgeon",
+    "pediatric surgeon"
+   ],
+   "layTerms": [
+    "child surgeon",
+    "baby surgeon"
+   ],
+   "conditions": [
+    "Congenital anomalies",
+    "Hernia in children"
+   ],
+   "procedures": [
+    "Neonatal surgery"
+   ],
+   "parentId": null
+  },
+  {
+   "id": "critical-care",
+   "slug": "critical-care",
+   "name": "Critical Care Medicine",
+   "icon": "Stethoscope",
+   "description": "Care for patients who are seriously ill and need intensive monitoring and support.",
+   "aliases": [
+    "intensivist",
+    "icu doctor",
+    "critical care specialist"
+   ],
+   "layTerms": [
+    "icu doctor",
+    "intensive care doctor"
+   ],
+   "conditions": [
+    "Sepsis",
+    "Respiratory failure",
+    "Multi-organ failure"
+   ],
+   "procedures": [
+    "Ventilator care",
+    "ICU monitoring"
+   ],
+   "parentId": null
   }
  ]
 }

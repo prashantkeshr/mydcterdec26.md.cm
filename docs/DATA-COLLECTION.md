@@ -47,3 +47,12 @@
 ### Verifying doctors for a new state
 
 Look each doctor up on the National Medical Commission Indian Medical Register and the state council register, then record the result with `applyVerification` (named human reviewer, method, date). Do not bulk-scrape those registers or third-party listing sites.
+
+### Doctors collected so far (Jharkhand)
+
+| Source | Doctors | Notes |
+| --- | --- | --- |
+| AIIMS Deoghar official faculty pages | 54 | Clinical departments only; no contact details or photos |
+| Paras HEC Hospital Ranchi official doctors page | 43 | Registration numbers staged, not published |
+
+To add a hospital: copy `scripts/collect/paras-ranchi.mjs`, change the source and rows, run it, then `npx tsx scripts/import-doctors.ts <csv> jharkhand`. Check the site's robots.txt and terms first. Do not use Practo, Justdial, Google Maps or similar aggregators.

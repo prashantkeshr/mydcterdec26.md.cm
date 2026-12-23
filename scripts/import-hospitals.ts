@@ -28,7 +28,7 @@ wr('locations/states.json', states); wr('locations/cities.json', cities)
 // --- hospitals
 const index = rd('hospitals/hospitals-index.json')
 for (const f of readdirSync(join(D, 'hospitals'))) if (/^hospitals-jh-/.test(f)) rmSync(join(D, 'hospitals', f))
-const keep = index.items.filter((h: any) => !h.id.startsWith('h-osm-'))
+const keep = index.items.filter((h: any) => !h.id.startsWith('h-osm-') && !h.id.startsWith('h-cur-'))
 const used = new Set(keep.map((h: any) => h.slug))
 const parts: Record<string, any[]> = {}; const idx: any[] = []
 const label = { hospital: 'hospital', clinic: 'clinic', dental: 'dental clinic' } as Record<string, string>
@@ -52,6 +52,17 @@ for (const r of staged.items) {
   ;(parts[partition] ??= []).push(h)
   idx.push({ id: h.id, slug: s, name: h.name, category, cityId: cid, stateId: 'in-jharkhand', countryId: 'india', departments: [], partition, isDemo: false, hasContact: !!(phone || website) })
 }
+// curated, first-party sourced hospitals (scripts/collect/curated-hospitals.json)
+const cur = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'collect', 'curated-hospitals.json'), 'utf8')).items
+for (const c of cur) {
+  const cid = cityId(c.city), partition = `jh-${slug(c.city)}`, [lat, lng] = (HQ as Record<string, number[]>)[c.city]
+  const h = { id: `h-cur-${c.slug}`, slug: c.slug, name: c.name, category: c.category, partition, isDemo: false, overview: c.overview, logo: null, photos: [],
+    address: { line: c.address, cityId: cid, stateId: 'in-jharkhand', countryId: 'india', postalCode: null }, geo: { lat, lng, precision: 'city' },
+    contact: { phone: null, email: null, website: c.website }, departments: [], facilities: [], accreditations: [],
+    sources: [{ sourceId: 'src-official-sites', url: c.source.url, retrievedAt: c.source.retrievedAt, note: c.source.note }], updatedAt: c.source.retrievedAt }
+  ;(parts[partition] ??= []).unshift(h)
+  idx.push({ id: h.id, slug: h.slug, name: h.name, category: h.category, cityId: cid, stateId: 'in-jharkhand', countryId: 'india', departments: [], partition, isDemo: false, hasContact: true })
+}
 for (const [p, items] of Object.entries(parts)) wr(`hospitals/hospitals-${p}.json`, { version: 1, items }, true)
 idx.sort((a, b) => Number(b.hasContact) - Number(a.hasContact) || a.name.localeCompare(b.name))
 index.items = [...keep, ...idx]
@@ -60,6 +71,7 @@ wr('hospitals/hospitals-index.json', index, true)
 
 // --- source register
 const src = rd('sources/data-sources.json')
+if (!src.items.some((x: any) => x.id === 'src-official-sites')) src.items.splice(2, 0, { id: 'src-official-sites', name: 'Official hospital and institute websites', type: 'official-website', status: 'active', licence: 'Public pages of the institution. Facts only; no photos or contact details copied.', permittedUse: 'Faculty names, designations and qualifications as published by the institution, with a link to the source page', robotsReviewed: 'No restrictive robots.txt found; pages read at a low rate', notes: 'Unverified until checked against the medical council register. Doctors can ask for correction or removal via the claim-profile page.' })
 if (!src.items.some((x: any) => x.id === 'src-osm')) src.items.splice(1, 0, { id: 'src-osm', name: 'OpenStreetMap (Overpass API)', type: 'community-map', status: 'active', licence: 'ODbL 1.0, credit "© OpenStreetMap contributors"', permittedUse: 'Hospital and clinic locations and basic tags, with attribution', robotsReviewed: 'Public API used with a descriptive User-Agent', notes: 'Community-mapped. Names, types and contact details are unverified. Used for Jharkhand hospitals.' })
 wr('sources/data-sources.json', src)
 console.log(`imported ${idx.length} hospitals in ${Object.keys(parts).length} partitions (${idx.filter((h) => h.hasContact).length} with contact details)`)

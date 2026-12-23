@@ -1,7 +1,8 @@
 // Imports doctor profiles from a CSV (see docs/templates/doctors-template.csv) into public/data.
 //   npx tsx scripts/import-doctors.ts path/to/doctors.csv [partition]     (default partition: jharkhand)
 // Safety rules enforced here:
-//  - rows without consent=yes are skipped
+//  - rows without consent=yes are skipped, EXCEPT consent=public-listing: facts an institution itself publishes
+//    on an official page (needs source_url). These never keep photos, contact details or bios.
 //  - every imported doctor is "unverified" until a human runs the verification workflow
 //  - photos are kept only with a credit AND licence
 //  - registration numbers are published only if show_registration_number=yes
@@ -40,12 +41,17 @@ const index = rd('doctors/doctors-index.json')
 const existingFull: any[] = Object.values(index.partitions as Record<string, string>).flatMap((f) => rd('doctors/' + f).items)
 const findSpec = (t: string) => specialties.find((s: any) => [s.id, s.name, ...s.aliases, ...s.layTerms].some((x: string) => norm(x) === norm(t)))
 
+// Names a human has compared against the source page and confirmed are different people (see scripts/collect/reviewed-distinct.json)
+const reviewedDistinct = new Set<string>((() => { try { return JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'collect', 'reviewed-distinct.json'), 'utf8')).names } catch { return [] } })())
 const added: any[] = []; const review: any[] = []; const errors: string[] = []
 const rows = parseCsv(readFileSync(csvPath, 'utf8'))
 rows.forEach((r, n) => {
   const label = `row ${n + 2} (${r.name || 'no name'})`
   const fail = (m: string) => errors.push(`${label}: ${m}`)
-  if (r.consent.toLowerCase() !== 'yes') return fail('skipped, consent is not "yes"')
+  const listing = r.consent.toLowerCase() === 'public-listing'
+  if (listing && !/^https:\/\//.test(r.source_url)) return fail('public-listing rows need an https source_url')
+  if (!listing && r.consent.toLowerCase() !== 'yes') return fail('skipped, consent is not "yes"')
+  if (listing) { r.photo_url = ''; r.bio = '' }
   if (!r.name) return fail('name is required')
   const spec = findSpec(r.specialty); if (!spec) return fail(`unknown specialty "${r.specialty}"`)
   const hosp = list(r.hospital_slugs).map((s) => hospIdx.find((h: any) => h.slug === s)); if (hosp.some((h) => !h)) return fail('unknown hospital slug in hospital_slugs')
@@ -55,14 +61,14 @@ rows.forEach((r, n) => {
   const name = /^dr\.?\s/i.test(r.name) ? r.name : `Dr. ${r.name}`
   const regNo = r.registration_number || null
   const dup = [...existingFull, ...added].map((e) => ({ e, a: assessDuplicate({ name: e.name, cityId: e.locations[0]?.cityId, specialtyId: e.specialtyId, registrationNumber: e.registrations[0]?.number, registrationAuthority: e.registrations[0]?.authority, hospitalIds: e.hospitalIds }, { name, cityId: city.id, specialtyId: spec.id, registrationNumber: regNo, registrationAuthority: r.registration_authority || null, hospitalIds: hosp.map((h: any) => h.id) }) }))
-    .filter((x) => x.a.decision !== 'distinct' && !x.e.isDemo)
-  if (dup.length) { review.push({ row: n + 2, name, matches: dup.map((x) => ({ id: x.e.id, name: x.e.name, ...x.a })) }); return fail('possible duplicate, sent to review queue') }
-  let s = slug(name); const used = new Set([...existingFull, ...added].map((e) => e.slug)); if (used.has(s)) s += '-' + slug(city.name); if (used.has(s)) s += '-' + (n + 2)
+    .filter((x) => x.a.decision !== 'distinct' && !x.e.isDemo && !(x.e.slug === slug(name) && r.source_url && x.e.sources?.[0]?.url === r.source_url))
+  if (dup.length && !reviewedDistinct.has(name)) { review.push({ row: n + 2, name, matches: dup.map((x) => ({ id: x.e.id, name: x.e.name, ...x.a })) }); return fail('possible duplicate, sent to review queue') }
+  let s = slug(name); const used = new Set([...existingFull.filter((e) => !(e.slug === slug(name) && r.source_url && e.sources?.[0]?.url === r.source_url)), ...added].map((e) => e.slug)); if (used.has(s)) s += '-' + slug(city.name); if (used.has(s)) s += '-' + (n + 2)
   const photoOk = /^https:\/\//.test(r.photo_url) && r.photo_credit && r.photo_licence
   const quals = list(r.qualifications).map((q) => { const [degree, institution, year] = q.split('|'); return { degree: degree.trim(), institution: institution?.trim() || null, country: 'India', year: year ? Number(year) : null } })
   const today = (r.retrieved_on || new Date().toISOString().slice(0, 10))
   const doc = {
-    id: `d-${s.replace(/^dr-/, '')}`, slug: s, isDemo: false, name, title: `Consultant ${spec.name}`, gender: r.gender || null,
+    id: `d-${s.replace(/^dr-/, '')}`, slug: s, isDemo: false, name, title: r.title || `Consultant ${spec.name}`, gender: r.gender || null,
     photo: photoOk ? r.photo_url : null, bio: r.bio || null, specialtyId: spec.id, subspecialtyIds: subIds,
     qualifications: quals, training: [], positions: [], experienceYears: r.experience_years ? Number(r.experience_years) : null, experienceBasis: 'unverified',
     memberships: [], teaching: [], clinicalInterests: [], conditions: [], procedures: [],
@@ -71,8 +77,8 @@ rows.forEach((r, n) => {
     locations: (hosp.length ? hosp : [null]).map((h: any, k: number) => ({ label: h?.name ?? city.name, hospitalId: h?.id ?? null, address: null, cityId: city.id, countryId: city.countryId, primary: k === 0 })),
     awards: [], publications: [], conferences: [],
     registrations: r.registration_authority ? [{ authority: r.registration_authority, number: r.show_registration_number.toLowerCase() === 'yes' ? regNo : null, jurisdiction: r.registration_jurisdiction || city.countryId, year: null, numberDisplay: r.show_registration_number.toLowerCase() === 'yes' && regNo ? 'public' : 'not-collected' }] : [],
-    verification: { status: 'unverified', verifiedAt: null, method: null, notes: 'Submitted profile. Credentials have not yet been checked by mydoctar.' },
-    sources: [{ sourceId: 'src-doctor-submitted', url: r.source_url || null, retrievedAt: today, note: r.source_name || 'Doctor-submitted profile' }],
+    verification: { status: 'unverified', verifiedAt: null, method: null, notes: listing ? 'Listed from the institution\'s own published faculty page. Not yet checked against the medical council register by mydoctar.' : 'Submitted profile. Credentials have not yet been checked by mydoctar.' },
+    sources: [{ sourceId: listing ? 'src-official-sites' : 'src-doctor-submitted', url: r.source_url || null, retrievedAt: today, note: r.source_name || 'Doctor-submitted profile' }],
     imageSource: photoOk ? { credit: r.photo_credit, licence: r.photo_licence, url: null } : null,
     updatedAt: today, partition,
   }

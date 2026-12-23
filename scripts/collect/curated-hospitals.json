@@ -1,0 +1,15 @@
+{
+  "note": "Hospitals added from official first-party sources. Merged by scripts/import-hospitals.ts.",
+  "items": [
+    {
+      "slug": "aiims-deoghar",
+      "name": "All India Institute of Medical Sciences (AIIMS), Deoghar",
+      "category": "hospital",
+      "city": "Deoghar",
+      "address": "Devipur, Deoghar",
+      "website": "https://www.aiimsdeoghar.edu.in/",
+      "overview": "AIIMS Deoghar is a government medical institute and teaching hospital in Deoghar, Jharkhand, run under the Ministry of Health and Family Welfare. Doctor names, qualifications and designations on mydoctar are copied from the institute's published faculty lists and have not been independently verified.",
+      "source": { "url": "https://www.aiimsdeoghar.edu.in/departments/list", "note": "Official website, department and faculty pages", "retrievedAt": "2026-12-23" }
+    }
+  ]
+}

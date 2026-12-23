@@ -1,9 +1,10 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-23",
  "partitions": {
   "india": "doctors-india.json",
-  "global": "doctors-global.json"
+  "global": "doctors-global.json",
+  "jharkhand": "doctors-jharkhand.json"
  },
  "items": [
   {
@@ -1663,6 +1664,2930 @@
    "verificationStatus": "unverified",
    "partition": "global",
    "isDemo": true
+  },
+  {
+   "id": "d-bhartendu-bharti",
+   "slug": "dr-bhartendu-bharti",
+   "name": "Dr. Bhartendu Bharti",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DLO",
+    "MS ENT (CMC Vellore)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-dheeraj-kumar",
+   "slug": "dr-dheeraj-kumar",
+   "name": "Dr. Dheeraj kumar",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS (ENT)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-suji-p-s",
+   "slug": "dr-suji-p-s",
+   "name": "Dr. Suji P.S",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS",
+    "DNB (ENT)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-priyanka-rai",
+   "slug": "dr-priyanka-rai",
+   "name": "Dr. Priyanka Rai",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "FICOG"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-swati",
+   "slug": "dr-swati",
+   "name": "Dr. Swati",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "DNB",
+    "MRCOG"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-swati-priya",
+   "slug": "dr-swati-priya",
+   "name": "Dr. Swati Priya",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS",
+    "FICO",
+    "FICCP"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vineeta",
+   "slug": "dr-vineeta",
+   "name": "Dr. Vineeta",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "MRCOG"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shikha-sahay",
+   "slug": "dr-shikha-sahay",
+   "name": "Dr. Shikha Sahay",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-divya-m-b",
+   "slug": "dr-divya-m-b",
+   "name": "Dr. Divya M B",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajesh-kumar",
+   "slug": "dr-rajesh-kumar",
+   "name": "Dr. Rajesh Kumar",
+   "title": "Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhishek-onkar",
+   "slug": "dr-abhishek-onkar",
+   "name": "Dr. Abhishek Onkar",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS (Ophthalmology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-tajinder-pal",
+   "slug": "dr-tajinder-pal",
+   "name": "Dr. Tajinder Pal",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "FVR",
+    "FAICO"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sujit-das",
+   "slug": "dr-sujit-das",
+   "name": "Dr. Sujit Das",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-manish-raj",
+   "slug": "dr-manish-raj",
+   "name": "Dr. Manish Raj",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vikash-raj",
+   "slug": "dr-vikash-raj",
+   "name": "Dr. Vikash Raj",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-satya-ranjan-patra",
+   "slug": "dr-satya-ranjan-patra",
+   "name": "Dr. Satya Ranjan Patra",
+   "title": "Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amardeep-kumar",
+   "slug": "dr-amardeep-kumar",
+   "name": "Dr. Amardeep Kumar",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "FMBS",
+    "FNB (Minimal Access Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-niranjan-kumar",
+   "slug": "dr-niranjan-kumar",
+   "name": "Dr. Niranjan Kumar",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhinav-prakash-arya",
+   "slug": "dr-abhinav-prakash-arya",
+   "name": "Dr. Abhinav Prakash Arya",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nishit-ranjan",
+   "slug": "dr-nishit-ranjan",
+   "name": "Dr. Nishit Ranjan",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-arvind-kumar",
+   "slug": "dr-arvind-kumar",
+   "name": "Dr. Arvind Kumar",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-bimal-krishna-sahay",
+   "slug": "dr-bimal-krishna-sahay",
+   "name": "Dr. Bimal Krishna Sahay",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-somashekhar-nimbalkar",
+   "slug": "dr-somashekhar-nimbalkar",
+   "name": "Dr. Somashekhar Nimbalkar",
+   "title": "Professor and Head, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Pediatrics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sarthak-das",
+   "slug": "dr-sarthak-das",
+   "name": "Dr. Sarthak Das",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-saroj-kumar-tripathy",
+   "slug": "dr-saroj-kumar-tripathy",
+   "name": "Dr. Saroj Kumar Tripathy",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajan-kumar",
+   "slug": "dr-rajan-kumar",
+   "name": "Dr. Rajan Kumar",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD",
+    "DPAA"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-soumi-kundu",
+   "slug": "dr-soumi-kundu",
+   "name": "Dr. Soumi Kundu",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-md-ehtesham-ansari",
+   "slug": "dr-md-ehtesham-ansari",
+   "name": "Dr. Md. Ehtesham Ansari",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ashok-kumar",
+   "slug": "dr-ashok-kumar",
+   "name": "Dr. Ashok Kumar",
+   "title": "Professor and Head, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MDS (Pediatric & Preventive Dentistry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-gaurav-jain",
+   "slug": "dr-gaurav-jain",
+   "name": "Dr. Gaurav Jain",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MDS (Oral and Maxillofacial Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ibadat-preet-kaur",
+   "slug": "dr-ibadat-preet-kaur",
+   "name": "Dr. Ibadat Preet Kaur",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MDS (Endodontics & Conservative Dentistry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-santanu-nath",
+   "slug": "dr-santanu-nath",
+   "name": "Dr. Santanu Nath",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Psychiatry)",
+    "DNB (Psychiatry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-adesh-kumar-agarwal",
+   "slug": "dr-adesh-kumar-agarwal",
+   "name": "Dr. Adesh Kumar Agarwal",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Psychiatry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-saumya-mishra",
+   "slug": "dr-saumya-mishra",
+   "name": "Dr. Saumya Mishra",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Psychiatry)",
+    "DM (Addiction Psychiatry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kaustav-kundu",
+   "slug": "dr-kaustav-kundu",
+   "name": "Dr. Kaustav Kundu",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Psychiatry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ghazal-ahmed",
+   "slug": "dr-ghazal-ahmed",
+   "name": "Dr. Ghazal Ahmed",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD",
+    "DNB (Dermatology, Venereology & Leprology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-archana-malik",
+   "slug": "dr-archana-malik",
+   "name": "Dr. Archana Malik",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Pulmonary Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anand-datta",
+   "slug": "dr-anand-datta",
+   "name": "Dr. Anand Datta",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amiy-arnav",
+   "slug": "dr-amiy-arnav",
+   "name": "Dr. Amiy Arnav",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS (General Surgery)",
+    "DrNB (Surgical Oncology)",
+    "FEBS (Surgical Oncology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajat-agarwal",
+   "slug": "dr-rajat-agarwal",
+   "name": "Dr. Rajat Agarwal",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "MCh"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-deepak-kumar",
+   "slug": "dr-deepak-kumar",
+   "name": "Dr. Deepak Kumar",
+   "title": "Professor and Head, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "rehabilitation",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (PMR)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-labani-biswas",
+   "slug": "dr-labani-biswas",
+   "name": "Dr. Labani Biswas",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "rehabilitation",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (PMR)",
+    "PDCC (Pain Management)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-raktim-swarnakar",
+   "slug": "dr-raktim-swarnakar",
+   "name": "Dr. Raktim Swarnakar",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "rehabilitation",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (PMR)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sanjay-kumar",
+   "slug": "dr-sanjay-kumar",
+   "name": "Dr. Sanjay Kumar",
+   "title": "Additional Professor and Acting Head, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rishabh-jaju",
+   "slug": "dr-rishabh-jaju",
+   "name": "Dr. Rishabh Jaju",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vikash-bansal",
+   "slug": "dr-vikash-bansal",
+   "name": "Dr. Vikash Bansal",
+   "title": "Associate Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-baikuntha-panigrahi",
+   "slug": "dr-baikuntha-panigrahi",
+   "name": "Dr. Baikuntha Panigrahi",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)",
+    "DM (Neurology)",
+    "DrNB (Neurology)",
+    "MNAMS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sandip-kumar-rahul",
+   "slug": "dr-sandip-kumar-rahul",
+   "name": "Dr. Sandip Kumar Rahul",
+   "title": "Additional Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatric-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS",
+    "MCh (Paediatric Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rupesh-keshri",
+   "slug": "dr-rupesh-keshri",
+   "name": "Dr. Rupesh Keshri",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "paediatric-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS",
+    "MCh (Paediatric Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ashutosh-kumar-tiwary",
+   "slug": "dr-ashutosh-kumar-tiwary",
+   "name": "Dr. Ashutosh Kumar Tiwary",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Urology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhishek-kumar-rai",
+   "slug": "dr-abhishek-kumar-rai",
+   "name": "Dr. Abhishek Kumar Rai",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "plastic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-chandrima-biswas",
+   "slug": "dr-chandrima-biswas",
+   "name": "Dr. Chandrima Biswas",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anil-kumar",
+   "slug": "dr-anil-kumar",
+   "name": "Dr. Anil Kumar",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-dharmendra-singh",
+   "slug": "dr-dharmendra-singh",
+   "name": "Dr. Dharmendra Singh",
+   "title": "Assistant Professor, AIIMS Deoghar",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-aiims-deoghar"
+   ],
+   "cityId": "jh-deoghar",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MD (Radiotherapy)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ashutosh-kumar-thakur",
+   "slug": "dr-ashutosh-kumar-thakur",
+   "name": "Dr. Ashutosh Kumar Thakur",
+   "title": "Director and Head of Department, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Internal Medicine)",
+    "MRCP (UK)",
+    "Fellowship in Diabetes (UK)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kunal-hazari",
+   "slug": "dr-kunal-hazari",
+   "name": "Dr. Kunal Hazari",
+   "title": "Director and Head of Department, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Cardiothoracic Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ashok-kumar-baidya",
+   "slug": "dr-ashok-kumar-baidya",
+   "name": "Dr. Ashok Kumar Baidya",
+   "title": "Director, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DNB (Nephrology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-brig-alok-chandra",
+   "slug": "dr-brig-alok-chandra",
+   "name": "Dr. Brig Alok Chandra",
+   "title": "Director, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DNB (Gastroenterology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-arun-kumar",
+   "slug": "dr-arun-kumar",
+   "name": "Dr. Arun Kumar",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DrNB (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-awkash-kumar",
+   "slug": "dr-awkash-kumar",
+   "name": "Dr. Awkash Kumar",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)",
+    "DNB",
+    "MRCS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-gunjesh-kumar-singh",
+   "slug": "dr-gunjesh-kumar-singh",
+   "name": "Dr. Gunjesh Kumar Singh",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Radiotherapy)",
+    "DM (Medical Oncology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kunal-kumar-singh",
+   "slug": "dr-kunal-kumar-singh",
+   "name": "Dr. Kunal Kumar Singh",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Urology and Renal Transplant)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-madan-prasad-gupta",
+   "slug": "dr-madan-prasad-gupta",
+   "name": "Dr. Madan Prasad Gupta",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Otorhinolaryngology and Head and Neck Surgery)",
+    "MCh (Head and Neck Surgical Oncology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mahesh-kushwaha",
+   "slug": "dr-mahesh-kushwaha",
+   "name": "Dr. Mahesh Kushwaha",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)",
+    "DM (Cardiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nibha-niharika-kumar",
+   "slug": "dr-nibha-niharika-kumar",
+   "name": "Dr. Nibha Niharika Kumar",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Otolaryngology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nirmal-kumar",
+   "slug": "dr-nirmal-kumar",
+   "name": "Dr. Nirmal Kumar",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "D.Ortho",
+    "DNB (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-onkar-kumar-jha",
+   "slug": "dr-onkar-kumar-jha",
+   "name": "Dr. Onkar Kumar Jha",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Pulmonary Medicine)",
+    "DM (Pulmonary Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-pathak-kumar-nishant-shivram",
+   "slug": "dr-pathak-kumar-nishant-shivram",
+   "name": "Dr. Pathak Kumar Nishant Shivram",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Paediatrics)",
+    "DrNB (Neonatology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-preeti-singh",
+   "slug": "dr-preeti-singh",
+   "name": "Dr. Preeti Singh",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rupesh-kumar-singh",
+   "slug": "dr-rupesh-kumar-singh",
+   "name": "Dr. Rupesh Kumar Singh",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Otorhinolaryngology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sanjiv-kumar-sharma",
+   "slug": "dr-sanjiv-kumar-sharma",
+   "name": "Dr. Sanjiv Kumar Sharma",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Neurology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-saumik-chatterjee",
+   "slug": "dr-saumik-chatterjee",
+   "name": "Dr. Saumik Chatterjee",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Urology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vikas-anand",
+   "slug": "dr-vikas-anand",
+   "name": "Dr. Vikas Anand",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Paediatrics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vivek-kumar-david",
+   "slug": "dr-vivek-kumar-david",
+   "name": "Dr. Vivek Kumar David",
+   "title": "Senior Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shiv-akshat",
+   "slug": "dr-shiv-akshat",
+   "name": "Dr. Shiv Akshat",
+   "title": "Consultant and Head of Department, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Anaesthesia)",
+    "DM (Critical Care Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhijeet-kumar",
+   "slug": "dr-abhijeet-kumar",
+   "name": "Dr. Abhijeet Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "DrNB (Cardiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhinav-shekhar",
+   "slug": "dr-abhinav-shekhar",
+   "name": "Dr. Abhinav Shekhar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DNB (Surgical Oncology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhishek-kumar",
+   "slug": "dr-abhishek-kumar",
+   "name": "Dr. Abhishek Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Cardiothoracic and Vascular Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amarendra-kumar",
+   "slug": "dr-amarendra-kumar",
+   "name": "Dr. Amarendra Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (General Surgery)",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amit-kumar",
+   "slug": "dr-amit-kumar",
+   "name": "Dr. Amit Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DrNB (Urology and Kidney Transplant)",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-aniket-kumar",
+   "slug": "dr-aniket-kumar",
+   "name": "Dr. Aniket Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Internal Medicine)",
+    "DrNB (Medical Gastroenterology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-dhiraj-kumar",
+   "slug": "dr-dhiraj-kumar",
+   "name": "Dr. Dhiraj Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)",
+    "DrNB (Nephrology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kumar-dushyant",
+   "slug": "dr-kumar-dushyant",
+   "name": "Dr. Kumar Dushyant",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Anaesthesia)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-manisha-thapa",
+   "slug": "dr-manisha-thapa",
+   "name": "Dr. Manisha Thapa",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Dermatology, Venereology and Leprology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nandita-kujur",
+   "slug": "dr-nandita-kujur",
+   "name": "Dr. Nandita Kujur",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-naveen-kumar",
+   "slug": "dr-naveen-kumar",
+   "name": "Dr. Naveen Kumar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nishant-bhardwaj",
+   "slug": "dr-nishant-bhardwaj",
+   "name": "Dr. Nishant Bhardwaj",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Radiation Oncology)",
+    "FCPM (Palliative Care)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-om-prakash-kunwar",
+   "slug": "dr-om-prakash-kunwar",
+   "name": "Dr. Om Prakash Kunwar",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)",
+    "DM (Neurology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-parmar-shiv-krishan",
+   "slug": "dr-parmar-shiv-krishan",
+   "name": "Dr. Parmar Shiv Krishan",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Internal Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-pragya-sharma",
+   "slug": "dr-pragya-sharma",
+   "name": "Dr. Pragya Sharma",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Internal Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajeev-ranjan-sahoo",
+   "slug": "dr-rajeev-ranjan-sahoo",
+   "name": "Dr. Rajeev Ranjan Sahoo",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Psychiatry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ritika-pathak",
+   "slug": "dr-ritika-pathak",
+   "name": "Dr. Ritika Pathak",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Obstetrics and Gynaecology)",
+    "DNB (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-snigdha-chatterjee",
+   "slug": "dr-snigdha-chatterjee",
+   "name": "Dr. Snigdha Chatterjee",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "Diploma (Obstetrics and Gynaecology)",
+    "DNB (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vivek-goswami",
+   "slug": "dr-vivek-goswami",
+   "name": "Dr. Vivek Goswami",
+   "title": "Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "plastic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DNB (Plastic and Reconstructive Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-niraj-anand",
+   "slug": "dr-niraj-anand",
+   "name": "Dr. Niraj Anand",
+   "title": "Associate Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "FMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sumit-arora",
+   "slug": "dr-sumit-arora",
+   "name": "Dr. Sumit Arora",
+   "title": "Associate Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sumit-kumar",
+   "slug": "dr-sumit-kumar",
+   "name": "Dr. Sumit Kumar",
+   "title": "Associate Consultant, Paras HEC Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w517618331"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Paediatrics)",
+    "Fellowship in Neonatology (IAP)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
   }
  ]
 }

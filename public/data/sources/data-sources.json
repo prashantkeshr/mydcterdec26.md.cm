@@ -22,6 +22,16 @@
    "notes": "Community-mapped. Names, types and contact details are unverified. Used for Jharkhand hospitals."
   },
   {
+   "id": "src-official-sites",
+   "name": "Official hospital and institute websites",
+   "type": "official-website",
+   "status": "active",
+   "licence": "Public pages of the institution. Facts only; no photos or contact details copied.",
+   "permittedUse": "Faculty names, designations and qualifications as published by the institution, with a link to the source page",
+   "robotsReviewed": "No restrictive robots.txt found; pages read at a low rate",
+   "notes": "Unverified until checked against the medical council register. Doctors can ask for correction or removal via the claim-profile page."
+  },
+  {
    "id": "src-medical-registries",
    "name": "Official medical registries",
    "type": "registry",
