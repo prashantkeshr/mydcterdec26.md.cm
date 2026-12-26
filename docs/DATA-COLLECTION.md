@@ -54,5 +54,8 @@ Look each doctor up on the National Medical Commission Indian Medical Register a
 | --- | --- | --- |
 | AIIMS Deoghar official faculty pages | 54 | Clinical departments only; no contact details or photos |
 | Paras HEC Hospital Ranchi official doctors page | 43 | Registration numbers staged, not published |
+| Sheikh Bhikhari Medical College, Hazaribagh, teaching staff page | 26 | Designation and department only; no qualifications published. The college also posts a newer PDF list (Sept 2026) that could not be read automatically |
+| Wellmark Hospital, Bokaro, consultants section | 22 | Role only; no qualifications published |
+| Narayana Health doctor directory, Jamshedpur | 23 | Qualifications published; one entry located in Bangalore was left out |
 
 To add a hospital: copy `scripts/collect/paras-ranchi.mjs`, change the source and rows, run it, then `npx tsx scripts/import-doctors.ts <csv> jharkhand`. Check the site's robots.txt and terms first. Do not use Practo, Justdial, Google Maps or similar aggregators.

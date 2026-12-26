@@ -7501,6 +7501,4850 @@
    "imageSource": null,
    "updatedAt": "2026-12-23",
    "partition": "jharkhand"
+  },
+  {
+   "id": "d-anukaran-purty",
+   "slug": "dr-anukaran-purty",
+   "isDemo": false,
+   "name": "Dr. Anukaran Purty",
+   "title": "Professor and Head of Department, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-smita-priyadarshini",
+   "slug": "dr-smita-priyadarshini",
+   "isDemo": false,
+   "name": "Dr. Smita Priyadarshini",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-himanshu-kr-bhaiya",
+   "slug": "dr-himanshu-kr-bhaiya",
+   "isDemo": false,
+   "name": "Dr. Himanshu Kr. Bhaiya",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-soma-oraon",
+   "slug": "dr-soma-oraon",
+   "isDemo": false,
+   "name": "Dr. Soma Oraon",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anil-kumar-hazaribagh",
+   "slug": "dr-anil-kumar-hazaribagh",
+   "isDemo": false,
+   "name": "Dr. Anil Kumar",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-nilashish-dey",
+   "slug": "dr-nilashish-dey",
+   "isDemo": false,
+   "name": "Dr. Nilashish Dey",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-k-k-singh",
+   "slug": "dr-k-k-singh",
+   "isDemo": false,
+   "name": "Dr. K K Singh",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sumedha-rana",
+   "slug": "dr-sumedha-rana",
+   "isDemo": false,
+   "name": "Dr. Sumedha Rana",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-utkrisht-kant",
+   "slug": "dr-utkrisht-kant",
+   "isDemo": false,
+   "name": "Dr. Utkrisht Kant",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-abhishek-kumar-hazaribagh",
+   "slug": "dr-abhishek-kumar-hazaribagh",
+   "isDemo": false,
+   "name": "Dr. Abhishek Kumar",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-diwakar-yadav",
+   "slug": "dr-diwakar-yadav",
+   "isDemo": false,
+   "name": "Dr. Diwakar Yadav",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vivek-bhasker",
+   "slug": "dr-vivek-bhasker",
+   "isDemo": false,
+   "name": "Dr. Vivek Bhasker",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mrigendra-rai",
+   "slug": "dr-mrigendra-rai",
+   "isDemo": false,
+   "name": "Dr. Mrigendra Rai",
+   "title": "Associate Professor and Head of Department, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-nutan-dayal",
+   "slug": "dr-nutan-dayal",
+   "isDemo": false,
+   "name": "Dr. Nutan Dayal",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sweta-lal",
+   "slug": "dr-sweta-lal",
+   "isDemo": false,
+   "name": "Dr. Sweta Lal",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-k-k-lal",
+   "slug": "dr-k-k-lal",
+   "isDemo": false,
+   "name": "Dr. K K Lal",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rohit-jha",
+   "slug": "dr-rohit-jha",
+   "isDemo": false,
+   "name": "Dr. Rohit Jha",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rakhi-kumari",
+   "slug": "dr-rakhi-kumari",
+   "isDemo": false,
+   "name": "Dr. Rakhi Kumari",
+   "title": "Faculty, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-chitiz-anand",
+   "slug": "dr-chitiz-anand",
+   "isDemo": false,
+   "name": "Dr. Chitiz Anand",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-shankar-niwas",
+   "slug": "dr-shankar-niwas",
+   "isDemo": false,
+   "name": "Dr. Shankar Niwas",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-pawan-kumar",
+   "slug": "dr-pawan-kumar",
+   "isDemo": false,
+   "name": "Dr. Pawan Kumar",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kumar-satyam",
+   "slug": "dr-kumar-satyam",
+   "isDemo": false,
+   "name": "Dr. Kumar Satyam",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sanjeev-kumar",
+   "slug": "dr-sanjeev-kumar",
+   "isDemo": false,
+   "name": "Dr. Sanjeev Kumar",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-piyush-kumar-sengar",
+   "slug": "dr-piyush-kumar-sengar",
+   "isDemo": false,
+   "name": "Dr. Piyush Kumar Sengar",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-indrajit-gupta",
+   "slug": "dr-indrajit-gupta",
+   "isDemo": false,
+   "name": "Dr. Indrajit Gupta",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rajshree",
+   "slug": "dr-rajshree",
+   "isDemo": false,
+   "name": "Dr. Rajshree",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "locations": [
+    {
+     "label": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+     "hospitalId": "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh",
+     "address": null,
+     "cityId": "jh-hazaribagh",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+     "retrievedAt": "2026-12-24",
+     "note": "Sheikh Bhikhari Medical College & Hospital: official teaching staff page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-satish-kumar",
+   "slug": "dr-satish-kumar",
+   "isDemo": false,
+   "name": "Dr. Satish Kumar",
+   "title": "Chief Clinical Cardiologist and Chairman, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rahul-kumar",
+   "slug": "dr-rahul-kumar",
+   "isDemo": false,
+   "name": "Dr. Rahul Kumar",
+   "title": "Consultant Interventional Cardiologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sujit-pandeya",
+   "slug": "dr-sujit-pandeya",
+   "isDemo": false,
+   "name": "Dr. Sujit Pandeya",
+   "title": "Chief Consultant, General and Laparoscopic Surgery, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-r-n-pradhan",
+   "slug": "dr-r-n-pradhan",
+   "isDemo": false,
+   "name": "Dr. R. N. Pradhan",
+   "title": "Consultant Neuro-Physician, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mukteshwar-rajak",
+   "slug": "dr-mukteshwar-rajak",
+   "isDemo": false,
+   "name": "Dr. Mukteshwar Rajak",
+   "title": "Chief Consultant, Nephrology and Dialysis Unit, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-praveen-pushkar",
+   "slug": "dr-praveen-pushkar",
+   "isDemo": false,
+   "name": "Dr. Praveen Pushkar",
+   "title": "Consultant Urologist and Laparoscopic Surgeon, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-satish-chandra-kumar",
+   "slug": "dr-satish-chandra-kumar",
+   "isDemo": false,
+   "name": "Dr. Satish Chandra Kumar",
+   "title": "Consultant General and Laparoscopic Surgeon and Traumatologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-alok-kumar-singh",
+   "slug": "dr-alok-kumar-singh",
+   "isDemo": false,
+   "name": "Dr. Alok Kumar Singh",
+   "title": "Consultant Orthopaedic and Joint Replacement Surgeon, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-b-n-sinha",
+   "slug": "dr-b-n-sinha",
+   "isDemo": false,
+   "name": "Dr. B. N. Sinha",
+   "title": "Consultant Physician, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-prerna-bardhan",
+   "slug": "dr-prerna-bardhan",
+   "isDemo": false,
+   "name": "Dr. Prerna Bardhan",
+   "title": "Consultant Physician, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-prabhat-kumar",
+   "slug": "dr-prabhat-kumar",
+   "isDemo": false,
+   "name": "Dr. Prabhat Kumar",
+   "title": "Physician and Consultant Psychiatrist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-nasim-azam",
+   "slug": "dr-nasim-azam",
+   "isDemo": false,
+   "name": "Dr. Nasim Azam",
+   "title": "Orthopaedic Surgeon and Traumatologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-t-m-singh",
+   "slug": "dr-t-m-singh",
+   "isDemo": false,
+   "name": "Dr. T. M. Singh",
+   "title": "Cancer Specialist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-awaneesh-shrivastava",
+   "slug": "dr-awaneesh-shrivastava",
+   "isDemo": false,
+   "name": "Dr. Awaneesh Shrivastava",
+   "title": "Consultant Intensivist and Anaesthesiologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-shivam-jaiswal",
+   "slug": "dr-shivam-jaiswal",
+   "isDemo": false,
+   "name": "Dr. Shivam Jaiswal",
+   "title": "Anaesthesiologist and Intensivist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-roopam-singh",
+   "slug": "dr-roopam-singh",
+   "isDemo": false,
+   "name": "Dr. Roopam Singh",
+   "title": "Consultant, Obstetrics and Gynaecology, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-varuna-jha",
+   "slug": "dr-varuna-jha",
+   "isDemo": false,
+   "name": "Dr. Varuna Jha",
+   "title": "Consultant Obstetrician and Gynaecologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-shubhra-verma",
+   "slug": "dr-shubhra-verma",
+   "isDemo": false,
+   "name": "Dr. Shubhra Verma",
+   "title": "Consultant Obstetrician and Gynaecologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-pankaj-bhushan",
+   "slug": "dr-pankaj-bhushan",
+   "isDemo": false,
+   "name": "Dr. Pankaj Bhushan",
+   "title": "Paediatrician and Neonatologist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sunil-kumar",
+   "slug": "dr-sunil-kumar",
+   "isDemo": false,
+   "name": "Dr. Sunil Kumar",
+   "title": "Consultant ENT Surgeon, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-shekhar-swaroop",
+   "slug": "dr-shekhar-swaroop",
+   "isDemo": false,
+   "name": "Dr. Shekhar Swaroop",
+   "title": "Consultant Medical Gastroenterology and Hepatology, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-tarique-jamil-hasan",
+   "slug": "dr-tarique-jamil-hasan",
+   "isDemo": false,
+   "name": "Dr. Tarique Jamil Hasan",
+   "title": "Consultant Brain and Spine Specialist, Wellmark Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "locations": [
+    {
+     "label": "Wellmark Hospital",
+     "hospitalId": "h-cur-wellmark-hospital-bokaro-steel-city",
+     "address": null,
+     "cityId": "jh-bokaro-steel-city",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://wellmarkhospital.com/",
+     "retrievedAt": "2026-12-24",
+     "note": "Wellmark Hospital: official consultants list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rajesh-singh",
+   "slug": "dr-rajesh-singh",
+   "isDemo": false,
+   "name": "Dr. Rajesh Singh",
+   "title": "Visiting Consultant, Orthopaedic Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-p-preetam-hansraj",
+   "slug": "dr-p-preetam-hansraj",
+   "isDemo": false,
+   "name": "Dr. P Preetam Hansraj",
+   "title": "Visiting Consultant, ENT, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (ENT)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-abdul-waheed-khan",
+   "slug": "dr-abdul-waheed-khan",
+   "isDemo": false,
+   "name": "Dr. Abdul Waheed Khan",
+   "title": "Senior Consultant, Nephrology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Nephrology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vivek-mohan-sharma",
+   "slug": "dr-vivek-mohan-sharma",
+   "isDemo": false,
+   "name": "Dr. Vivek Mohan Sharma",
+   "title": "Consultant, Medical Gastroenterology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Gastroenterology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-champai-saren",
+   "slug": "dr-champai-saren",
+   "isDemo": false,
+   "name": "Dr. Champai Saren",
+   "title": "Senior Consultant, Urology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Urology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-albinus-lakra",
+   "slug": "dr-albinus-lakra",
+   "isDemo": false,
+   "name": "Dr. Albinus Lakra",
+   "title": "Senior Consultant, General Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ashish-kumar",
+   "slug": "dr-ashish-kumar",
+   "isDemo": false,
+   "name": "Dr. Ashish Kumar",
+   "title": "Senior Consultant, Surgical Oncology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Surgical Oncology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amitabha-bandyopadhyay",
+   "slug": "dr-amitabha-bandyopadhyay",
+   "isDemo": false,
+   "name": "Dr. Amitabha Bandyopadhyay",
+   "title": "Senior Consultant and Clinical Lead, General Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kalyan-kumar",
+   "slug": "dr-kalyan-kumar",
+   "isDemo": false,
+   "name": "Dr. Kalyan Kumar",
+   "title": "Consultant, General Medicine, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sunil-kumar-kedia",
+   "slug": "dr-sunil-kumar-kedia",
+   "isDemo": false,
+   "name": "Dr. Sunil Kumar Kedia",
+   "title": "Consultant, Adult Critical Care Medicine, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Critical Care Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FNB (Critical Care Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-batsalya-anand",
+   "slug": "dr-batsalya-anand",
+   "isDemo": false,
+   "name": "Dr. Batsalya Anand",
+   "title": "Consultant, Medical Gastroenterology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Medical Gastroenterology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amit-kumar-jamshedpur",
+   "slug": "dr-amit-kumar-jamshedpur",
+   "isDemo": false,
+   "name": "Dr. Amit Kumar",
+   "title": "Senior Consultant, Medical Oncology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Radiotherapy)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-md-aftab-ansari",
+   "slug": "dr-md-aftab-ansari",
+   "isDemo": false,
+   "name": "Dr. Md Aftab Ansari",
+   "title": "Consultant, Nephrology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "DM (Nephrology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-parwaiz-alam",
+   "slug": "dr-parwaiz-alam",
+   "isDemo": false,
+   "name": "Dr. Parwaiz Alam",
+   "title": "Senior Consultant, Paediatric and Congenital Heart Surgery, Adult Cardiac Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Cardiothoracic and Vascular Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-arun-kumar-jamshedpur",
+   "slug": "dr-arun-kumar-jamshedpur",
+   "isDemo": false,
+   "name": "Dr. Arun Kumar",
+   "title": "Senior Consultant, Neurology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Neurology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-akhlaque-ahmed",
+   "slug": "dr-akhlaque-ahmed",
+   "isDemo": false,
+   "name": "Dr. Akhlaque Ahmed",
+   "title": "Consultant, Adult Cardiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Cardiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rahul-deb-das",
+   "slug": "dr-rahul-deb-das",
+   "isDemo": false,
+   "name": "Dr. Rahul Deb Das",
+   "title": "Senior Consultant, Anaesthesiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mullah-layaque-ali",
+   "slug": "dr-mullah-layaque-ali",
+   "isDemo": false,
+   "name": "Dr. Mullah Layaque Ali",
+   "title": "Clinical Director, General Medicine, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-prashant-arya",
+   "slug": "dr-prashant-arya",
+   "isDemo": false,
+   "name": "Dr. Prashant Arya",
+   "title": "Consultant, Orthopaedic Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-umesh-prasad",
+   "slug": "dr-umesh-prasad",
+   "isDemo": false,
+   "name": "Dr. Umesh Prasad",
+   "title": "Senior Consultant, Anaesthesiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DA (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-jagdish-lohia",
+   "slug": "dr-jagdish-lohia",
+   "isDemo": false,
+   "name": "Dr. Jagdish Lohia",
+   "title": "Consultant, Pulmonology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Pulmonary Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "PDCC (Interventional Pulmonology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ajay-kumar-agarwal",
+   "slug": "dr-ajay-kumar-agarwal",
+   "isDemo": false,
+   "name": "Dr. Ajay Kumar Agarwal",
+   "title": "Senior Consultant, Adult Cardiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Cardiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rajiv-maharshi",
+   "slug": "dr-rajiv-maharshi",
+   "isDemo": false,
+   "name": "Dr. Rajiv Maharshi",
+   "title": "Senior Consultant, Neurosurgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Neurosurgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "locations": [
+    {
+     "label": "Brahmananda Narayana Multispeciality Hospital",
+     "hospitalId": "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur",
+     "address": null,
+     "cityId": "jh-jamshedpur",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+     "retrievedAt": "2026-12-24",
+     "note": "Narayana Health: official doctor directory for Jamshedpur"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-24",
+   "partition": "jharkhand"
   }
  ]
 }

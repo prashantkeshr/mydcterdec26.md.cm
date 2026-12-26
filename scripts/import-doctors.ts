@@ -61,9 +61,9 @@ rows.forEach((r, n) => {
   const name = /^dr\.?\s/i.test(r.name) ? r.name : `Dr. ${r.name}`
   const regNo = r.registration_number || null
   const dup = [...existingFull, ...added].map((e) => ({ e, a: assessDuplicate({ name: e.name, cityId: e.locations[0]?.cityId, specialtyId: e.specialtyId, registrationNumber: e.registrations[0]?.number, registrationAuthority: e.registrations[0]?.authority, hospitalIds: e.hospitalIds }, { name, cityId: city.id, specialtyId: spec.id, registrationNumber: regNo, registrationAuthority: r.registration_authority || null, hospitalIds: hosp.map((h: any) => h.id) }) }))
-    .filter((x) => x.a.decision !== 'distinct' && !x.e.isDemo && !(x.e.slug === slug(name) && r.source_url && x.e.sources?.[0]?.url === r.source_url))
+    .filter((x) => x.a.decision !== 'distinct' && !x.e.isDemo && !(x.e.name === name && r.source_url && x.e.sources?.[0]?.url === r.source_url))
   if (dup.length && !reviewedDistinct.has(name)) { review.push({ row: n + 2, name, matches: dup.map((x) => ({ id: x.e.id, name: x.e.name, ...x.a })) }); return fail('possible duplicate, sent to review queue') }
-  let s = slug(name); const used = new Set([...existingFull.filter((e) => !(e.slug === slug(name) && r.source_url && e.sources?.[0]?.url === r.source_url)), ...added].map((e) => e.slug)); if (used.has(s)) s += '-' + slug(city.name); if (used.has(s)) s += '-' + (n + 2)
+  let s = slug(name); const used = new Set([...existingFull.filter((e) => !(e.name === name && r.source_url && e.sources?.[0]?.url === r.source_url)), ...added].map((e) => e.slug)); if (used.has(s)) s += '-' + slug(city.name); if (used.has(s)) s += '-' + (n + 2)
   const photoOk = /^https:\/\//.test(r.photo_url) && r.photo_credit && r.photo_licence
   const quals = list(r.qualifications).map((q) => { const [degree, institution, year] = q.split('|'); return { degree: degree.trim(), institution: institution?.trim() || null, country: 'India', year: year ? Number(year) : null } })
   const today = (r.retrieved_on || new Date().toISOString().slice(0, 10))

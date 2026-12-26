@@ -1,5 +1,29 @@
 {
   "note": "Possible-duplicate warnings that a person reviewed and confirmed are different doctors. Add a name only after comparing the source pages.",
-  "names": ["Dr. Arvind Kumar", "Dr. Amardeep Kumar"],
-  "reviews": [{ "name": "Dr. Arvind Kumar", "comparedWith": "Dr. Amardeep Kumar", "basis": "AIIMS Deoghar General Surgery faculty page lists both as separate faculty with different qualifications", "date": "2026-12-23" }]
+  "names": [
+    "Dr. Arvind Kumar",
+    "Dr. Amardeep Kumar",
+    "Dr. Amit Kumar",
+    "Dr. Ashish Kumar"
+  ],
+  "reviews": [
+    {
+      "name": "Dr. Arvind Kumar",
+      "comparedWith": "Dr. Amardeep Kumar",
+      "basis": "AIIMS Deoghar General Surgery faculty page lists both as separate faculty with different qualifications",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Dr. Amit Kumar",
+      "comparedWith": "Dr. Amit Kumar (Paras HEC Ranchi, urology)",
+      "basis": "Narayana Jamshedpur lists a medical oncologist with MD (Radiotherapy); Paras Ranchi lists a urologist with DrNB (Urology). Different specialty, city and hospital.",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Dr. Ashish Kumar",
+      "comparedWith": "Dr. Amit Kumar (Narayana Jamshedpur, medical oncology)",
+      "basis": "The Narayana Jamshedpur directory lists both separately: Ashish Kumar, surgical oncology (DrNB); Amit Kumar, medical oncology (MD Radiotherapy).",
+      "date": "2026-12-24"
+    }
+  ]
 }

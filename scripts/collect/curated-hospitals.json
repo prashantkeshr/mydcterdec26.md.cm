@@ -9,7 +9,53 @@
       "address": "Devipur, Deoghar",
       "website": "https://www.aiimsdeoghar.edu.in/",
       "overview": "AIIMS Deoghar is a government medical institute and teaching hospital in Deoghar, Jharkhand, run under the Ministry of Health and Family Welfare. Doctor names, qualifications and designations on mydoctar are copied from the institute's published faculty lists and have not been independently verified.",
-      "source": { "url": "https://www.aiimsdeoghar.edu.in/departments/list", "note": "Official website, department and faculty pages", "retrievedAt": "2026-12-23" }
+      "source": {
+        "url": "https://www.aiimsdeoghar.edu.in/departments/list",
+        "note": "Official website, department and faculty pages",
+        "retrievedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "sheikh-bhikhari-medical-college-hospital-hazaribagh",
+      "name": "Sheikh Bhikhari Medical College and Hospital, Hazaribagh",
+      "category": "hospital",
+      "city": "Hazaribagh",
+      "address": "Hazaribagh",
+      "website": "https://hazaribagmedicalcollege.org/",
+      "overview": "Sheikh Bhikhari Medical College and Hospital (formerly Hazaribagh Medical College) is a government medical college and teaching hospital in Hazaribagh, Jharkhand. Doctor names and designations on mydoctar come from the college's published teaching staff list and have not been independently verified.",
+      "source": {
+        "url": "https://hazaribagmedicalcollege.org/index.php/teachstaff/",
+        "note": "Official website, teaching staff page",
+        "retrievedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "wellmark-hospital-bokaro-steel-city",
+      "name": "Wellmark Hospital",
+      "category": "hospital",
+      "city": "Bokaro Steel City",
+      "address": "Bokaro Steel City",
+      "website": "https://wellmarkhospital.com/",
+      "overview": "Wellmark Hospital is a multispeciality hospital in Bokaro Steel City, Jharkhand. Consultant names and roles on mydoctar come from the hospital's own website and have not been independently verified.",
+      "source": {
+        "url": "https://wellmarkhospital.com/",
+        "note": "Official website, consultants section",
+        "retrievedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "brahmananda-narayana-multispeciality-hospital-jamshedpur",
+      "name": "Brahmananda Narayana Multispeciality Hospital",
+      "category": "hospital",
+      "city": "Jamshedpur",
+      "address": "Jamshedpur",
+      "website": "https://www.narayanahealth.org/",
+      "overview": "Brahmananda Narayana Multispeciality Hospital is a Narayana Health hospital in Jamshedpur, Jharkhand. Doctor names, roles and qualifications on mydoctar come from Narayana Health's published doctor directory and have not been independently verified.",
+      "source": {
+        "url": "https://www.narayanahealth.org/ocaapp/doctors/jamshedpur",
+        "note": "Official doctor directory",
+        "retrievedAt": "2026-12-24"
+      }
     }
   ]
 }

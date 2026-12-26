@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23",
+ "generatedAt": "2026-12-24",
  "partitions": {
   "india": "doctors-india.json",
   "global": "doctors-global.json",
@@ -4581,6 +4581,2004 @@
     "MBBS",
     "DNB (Paediatrics)",
     "Fellowship in Neonatology (IAP)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anukaran-purty",
+   "slug": "dr-anukaran-purty",
+   "name": "Dr. Anukaran Purty",
+   "title": "Professor and Head of Department, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-smita-priyadarshini",
+   "slug": "dr-smita-priyadarshini",
+   "name": "Dr. Smita Priyadarshini",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-himanshu-kr-bhaiya",
+   "slug": "dr-himanshu-kr-bhaiya",
+   "name": "Dr. Himanshu Kr. Bhaiya",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-soma-oraon",
+   "slug": "dr-soma-oraon",
+   "name": "Dr. Soma Oraon",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anil-kumar-hazaribagh",
+   "slug": "dr-anil-kumar-hazaribagh",
+   "name": "Dr. Anil Kumar",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nilashish-dey",
+   "slug": "dr-nilashish-dey",
+   "name": "Dr. Nilashish Dey",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-k-k-singh",
+   "slug": "dr-k-k-singh",
+   "name": "Dr. K K Singh",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sumedha-rana",
+   "slug": "dr-sumedha-rana",
+   "name": "Dr. Sumedha Rana",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-utkrisht-kant",
+   "slug": "dr-utkrisht-kant",
+   "name": "Dr. Utkrisht Kant",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhishek-kumar-hazaribagh",
+   "slug": "dr-abhishek-kumar-hazaribagh",
+   "name": "Dr. Abhishek Kumar",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-diwakar-yadav",
+   "slug": "dr-diwakar-yadav",
+   "name": "Dr. Diwakar Yadav",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vivek-bhasker",
+   "slug": "dr-vivek-bhasker",
+   "name": "Dr. Vivek Bhasker",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mrigendra-rai",
+   "slug": "dr-mrigendra-rai",
+   "name": "Dr. Mrigendra Rai",
+   "title": "Associate Professor and Head of Department, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nutan-dayal",
+   "slug": "dr-nutan-dayal",
+   "name": "Dr. Nutan Dayal",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sweta-lal",
+   "slug": "dr-sweta-lal",
+   "name": "Dr. Sweta Lal",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-k-k-lal",
+   "slug": "dr-k-k-lal",
+   "name": "Dr. K K Lal",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rohit-jha",
+   "slug": "dr-rohit-jha",
+   "name": "Dr. Rohit Jha",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rakhi-kumari",
+   "slug": "dr-rakhi-kumari",
+   "name": "Dr. Rakhi Kumari",
+   "title": "Faculty, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-chitiz-anand",
+   "slug": "dr-chitiz-anand",
+   "name": "Dr. Chitiz Anand",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shankar-niwas",
+   "slug": "dr-shankar-niwas",
+   "name": "Dr. Shankar Niwas",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-pawan-kumar",
+   "slug": "dr-pawan-kumar",
+   "name": "Dr. Pawan Kumar",
+   "title": "Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kumar-satyam",
+   "slug": "dr-kumar-satyam",
+   "name": "Dr. Kumar Satyam",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sanjeev-kumar",
+   "slug": "dr-sanjeev-kumar",
+   "name": "Dr. Sanjeev Kumar",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-piyush-kumar-sengar",
+   "slug": "dr-piyush-kumar-sengar",
+   "name": "Dr. Piyush Kumar Sengar",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-indrajit-gupta",
+   "slug": "dr-indrajit-gupta",
+   "name": "Dr. Indrajit Gupta",
+   "title": "Assistant Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajshree",
+   "slug": "dr-rajshree",
+   "name": "Dr. Rajshree",
+   "title": "Associate Professor, Sheikh Bhikhari Medical College, Hazaribagh",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-sheikh-bhikhari-medical-college-hospital-hazaribagh"
+   ],
+   "cityId": "jh-hazaribagh",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-satish-kumar",
+   "slug": "dr-satish-kumar",
+   "name": "Dr. Satish Kumar",
+   "title": "Chief Clinical Cardiologist and Chairman, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rahul-kumar",
+   "slug": "dr-rahul-kumar",
+   "name": "Dr. Rahul Kumar",
+   "title": "Consultant Interventional Cardiologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sujit-pandeya",
+   "slug": "dr-sujit-pandeya",
+   "name": "Dr. Sujit Pandeya",
+   "title": "Chief Consultant, General and Laparoscopic Surgery, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-r-n-pradhan",
+   "slug": "dr-r-n-pradhan",
+   "name": "Dr. R. N. Pradhan",
+   "title": "Consultant Neuro-Physician, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mukteshwar-rajak",
+   "slug": "dr-mukteshwar-rajak",
+   "name": "Dr. Mukteshwar Rajak",
+   "title": "Chief Consultant, Nephrology and Dialysis Unit, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-praveen-pushkar",
+   "slug": "dr-praveen-pushkar",
+   "name": "Dr. Praveen Pushkar",
+   "title": "Consultant Urologist and Laparoscopic Surgeon, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-satish-chandra-kumar",
+   "slug": "dr-satish-chandra-kumar",
+   "name": "Dr. Satish Chandra Kumar",
+   "title": "Consultant General and Laparoscopic Surgeon and Traumatologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-alok-kumar-singh",
+   "slug": "dr-alok-kumar-singh",
+   "name": "Dr. Alok Kumar Singh",
+   "title": "Consultant Orthopaedic and Joint Replacement Surgeon, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-b-n-sinha",
+   "slug": "dr-b-n-sinha",
+   "name": "Dr. B. N. Sinha",
+   "title": "Consultant Physician, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-prerna-bardhan",
+   "slug": "dr-prerna-bardhan",
+   "name": "Dr. Prerna Bardhan",
+   "title": "Consultant Physician, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-prabhat-kumar",
+   "slug": "dr-prabhat-kumar",
+   "name": "Dr. Prabhat Kumar",
+   "title": "Physician and Consultant Psychiatrist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nasim-azam",
+   "slug": "dr-nasim-azam",
+   "name": "Dr. Nasim Azam",
+   "title": "Orthopaedic Surgeon and Traumatologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-t-m-singh",
+   "slug": "dr-t-m-singh",
+   "name": "Dr. T. M. Singh",
+   "title": "Cancer Specialist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-awaneesh-shrivastava",
+   "slug": "dr-awaneesh-shrivastava",
+   "name": "Dr. Awaneesh Shrivastava",
+   "title": "Consultant Intensivist and Anaesthesiologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shivam-jaiswal",
+   "slug": "dr-shivam-jaiswal",
+   "name": "Dr. Shivam Jaiswal",
+   "title": "Anaesthesiologist and Intensivist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-roopam-singh",
+   "slug": "dr-roopam-singh",
+   "name": "Dr. Roopam Singh",
+   "title": "Consultant, Obstetrics and Gynaecology, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-varuna-jha",
+   "slug": "dr-varuna-jha",
+   "name": "Dr. Varuna Jha",
+   "title": "Consultant Obstetrician and Gynaecologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shubhra-verma",
+   "slug": "dr-shubhra-verma",
+   "name": "Dr. Shubhra Verma",
+   "title": "Consultant Obstetrician and Gynaecologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-pankaj-bhushan",
+   "slug": "dr-pankaj-bhushan",
+   "name": "Dr. Pankaj Bhushan",
+   "title": "Paediatrician and Neonatologist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sunil-kumar",
+   "slug": "dr-sunil-kumar",
+   "name": "Dr. Sunil Kumar",
+   "title": "Consultant ENT Surgeon, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shekhar-swaroop",
+   "slug": "dr-shekhar-swaroop",
+   "name": "Dr. Shekhar Swaroop",
+   "title": "Consultant Medical Gastroenterology and Hepatology, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-tarique-jamil-hasan",
+   "slug": "dr-tarique-jamil-hasan",
+   "name": "Dr. Tarique Jamil Hasan",
+   "title": "Consultant Brain and Spine Specialist, Wellmark Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-wellmark-hospital-bokaro-steel-city"
+   ],
+   "cityId": "jh-bokaro-steel-city",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajesh-singh",
+   "slug": "dr-rajesh-singh",
+   "name": "Dr. Rajesh Singh",
+   "title": "Visiting Consultant, Orthopaedic Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-p-preetam-hansraj",
+   "slug": "dr-p-preetam-hansraj",
+   "name": "Dr. P Preetam Hansraj",
+   "title": "Visiting Consultant, ENT, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (ENT)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abdul-waheed-khan",
+   "slug": "dr-abdul-waheed-khan",
+   "name": "Dr. Abdul Waheed Khan",
+   "title": "Senior Consultant, Nephrology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DrNB (Nephrology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vivek-mohan-sharma",
+   "slug": "dr-vivek-mohan-sharma",
+   "name": "Dr. Vivek Mohan Sharma",
+   "title": "Consultant, Medical Gastroenterology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Gastroenterology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-champai-saren",
+   "slug": "dr-champai-saren",
+   "name": "Dr. Champai Saren",
+   "title": "Senior Consultant, Urology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DrNB (Urology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-albinus-lakra",
+   "slug": "dr-albinus-lakra",
+   "name": "Dr. Albinus Lakra",
+   "title": "Senior Consultant, General Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ashish-kumar",
+   "slug": "dr-ashish-kumar",
+   "name": "Dr. Ashish Kumar",
+   "title": "Senior Consultant, Surgical Oncology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DrNB (Surgical Oncology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amitabha-bandyopadhyay",
+   "slug": "dr-amitabha-bandyopadhyay",
+   "name": "Dr. Amitabha Bandyopadhyay",
+   "title": "Senior Consultant and Clinical Lead, General Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kalyan-kumar",
+   "slug": "dr-kalyan-kumar",
+   "name": "Dr. Kalyan Kumar",
+   "title": "Consultant, General Medicine, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sunil-kumar-kedia",
+   "slug": "dr-sunil-kumar-kedia",
+   "name": "Dr. Sunil Kumar Kedia",
+   "title": "Consultant, Adult Critical Care Medicine, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Anaesthesiology)",
+    "DrNB (Critical Care Medicine)",
+    "FNB (Critical Care Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-batsalya-anand",
+   "slug": "dr-batsalya-anand",
+   "name": "Dr. Batsalya Anand",
+   "title": "Consultant, Medical Gastroenterology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DrNB (Medical Gastroenterology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amit-kumar-jamshedpur",
+   "slug": "dr-amit-kumar-jamshedpur",
+   "name": "Dr. Amit Kumar",
+   "title": "Senior Consultant, Medical Oncology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Radiotherapy)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-md-aftab-ansari",
+   "slug": "dr-md-aftab-ansari",
+   "name": "Dr. Md Aftab Ansari",
+   "title": "Consultant, Nephrology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "DM (Nephrology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-parwaiz-alam",
+   "slug": "dr-parwaiz-alam",
+   "name": "Dr. Parwaiz Alam",
+   "title": "Senior Consultant, Paediatric and Congenital Heart Surgery, Adult Cardiac Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Cardiothoracic and Vascular Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-arun-kumar-jamshedpur",
+   "slug": "dr-arun-kumar-jamshedpur",
+   "name": "Dr. Arun Kumar",
+   "title": "Senior Consultant, Neurology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Neurology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-akhlaque-ahmed",
+   "slug": "dr-akhlaque-ahmed",
+   "name": "Dr. Akhlaque Ahmed",
+   "title": "Consultant, Adult Cardiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Cardiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rahul-deb-das",
+   "slug": "dr-rahul-deb-das",
+   "name": "Dr. Rahul Deb Das",
+   "title": "Senior Consultant, Anaesthesiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Anaesthesiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mullah-layaque-ali",
+   "slug": "dr-mullah-layaque-ali",
+   "name": "Dr. Mullah Layaque Ali",
+   "title": "Clinical Director, General Medicine, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-prashant-arya",
+   "slug": "dr-prashant-arya",
+   "name": "Dr. Prashant Arya",
+   "title": "Consultant, Orthopaedic Surgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-umesh-prasad",
+   "slug": "dr-umesh-prasad",
+   "name": "Dr. Umesh Prasad",
+   "title": "Senior Consultant, Anaesthesiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DA (Anaesthesiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-jagdish-lohia",
+   "slug": "dr-jagdish-lohia",
+   "name": "Dr. Jagdish Lohia",
+   "title": "Consultant, Pulmonology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Pulmonary Medicine)",
+    "PDCC (Interventional Pulmonology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ajay-kumar-agarwal",
+   "slug": "dr-ajay-kumar-agarwal",
+   "name": "Dr. Ajay Kumar Agarwal",
+   "title": "Senior Consultant, Adult Cardiology, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Cardiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajiv-maharshi",
+   "slug": "dr-rajiv-maharshi",
+   "name": "Dr. Rajiv Maharshi",
+   "title": "Senior Consultant, Neurosurgery, Brahmananda Narayana Multispeciality Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-brahmananda-narayana-multispeciality-hospital-jamshedpur"
+   ],
+   "cityId": "jh-jamshedpur",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (General Surgery)",
+    "DrNB (Neurosurgery)"
    ],
    "conditions": [],
    "procedures": [],
