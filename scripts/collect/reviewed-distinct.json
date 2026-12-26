@@ -4,7 +4,11 @@
     "Dr. Arvind Kumar",
     "Dr. Amardeep Kumar",
     "Dr. Amit Kumar",
-    "Dr. Ashish Kumar"
+    "Dr. Ashish Kumar",
+    "Dr. Samir Kumar",
+    "Dr. Sudhir Kumar",
+    "Dr. Abhishek Kumar",
+    "Dr. Ajay Kumar"
   ],
   "reviews": [
     {
@@ -24,6 +28,30 @@
       "comparedWith": "Dr. Amit Kumar (Narayana Jamshedpur, medical oncology)",
       "basis": "The Narayana Jamshedpur directory lists both separately: Ashish Kumar, surgical oncology (DrNB); Amit Kumar, medical oncology (MD Radiotherapy).",
       "date": "2026-12-24"
+    },
+    {
+      "name": "Dr. Samir Kumar",
+      "comparedWith": "Dr. Santosh Kumar",
+      "basis": "Patliputra lists both on its own doctors page as separate doctors.",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Dr. Sudhir Kumar",
+      "comparedWith": "Dr. Sudhir Kumar (Patliputra, dentistry)",
+      "basis": "Asian Dhanbad nephrologist (DrNB) versus Patliputra dentist (MDS): different specialty and hospital.",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Dr. Abhishek Kumar",
+      "comparedWith": "Dr. Ajay Kumar",
+      "basis": "The Koderma district portal lists both as separate medical officers.",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Dr. Ajay Kumar",
+      "comparedWith": "Dr. Abhishek Kumar",
+      "basis": "The Koderma district portal lists both as separate medical officers.",
+      "date": "2026-12-26"
     }
   ]
 }

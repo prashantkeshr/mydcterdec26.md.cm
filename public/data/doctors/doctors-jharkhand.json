@@ -12345,6 +12345,5976 @@
    "imageSource": null,
    "updatedAt": "2026-12-24",
    "partition": "jharkhand"
+  },
+  {
+   "id": "d-santosh-kumar",
+   "slug": "dr-santosh-kumar",
+   "isDemo": false,
+   "name": "Dr. Santosh Kumar",
+   "title": "Consultant General Surgeon, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-y-k-sushma-singh",
+   "slug": "dr-y-k-sushma-singh",
+   "isDemo": false,
+   "name": "Dr. Y.K. Sushma Singh",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": "Kolkata",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Cardiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kunal-kishore",
+   "slug": "dr-kunal-kishore",
+   "isDemo": false,
+   "name": "Dr. Kunal Kishore",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Neurosurgery and Spine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-prakash-kr-jha",
+   "slug": "dr-prakash-kr-jha",
+   "isDemo": false,
+   "name": "Dr. Prakash Kr. Jha",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": "RIMS",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-pratik-sharan",
+   "slug": "dr-pratik-sharan",
+   "isDemo": false,
+   "name": "Dr. Pratik Sharan",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Urology and Renal Transplant)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-pradeep-kr-sinha",
+   "slug": "dr-pradeep-kr-sinha",
+   "isDemo": false,
+   "name": "Dr. Pradeep Kr. Sinha",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MS (Surgery)",
+     "institution": "Kolkata",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Urology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anamika-verma",
+   "slug": "dr-anamika-verma",
+   "isDemo": false,
+   "name": "Dr. Anamika Verma",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Pulmonary and Critical Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MNAMS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-nikhil-drolia",
+   "slug": "dr-nikhil-drolia",
+   "isDemo": false,
+   "name": "Dr. Nikhil Drolia",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Trauma and Joint Replacement)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-jafar-aqueel",
+   "slug": "dr-jafar-aqueel",
+   "isDemo": false,
+   "name": "Dr. Jafar Aqueel",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "plastic-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-smita-priyadarshini-dhanbad",
+   "slug": "dr-smita-priyadarshini-dhanbad",
+   "isDemo": false,
+   "name": "Dr. Smita Priyadarshini",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Nephrology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-b-b-kumar",
+   "slug": "dr-b-b-kumar",
+   "isDemo": false,
+   "name": "Dr. B.B. Kumar",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "rheumatology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FIPM",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Rheumatology (Johns Hopkins, US)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-neha-kumari",
+   "slug": "dr-neha-kumari",
+   "isDemo": false,
+   "name": "Dr. Neha Kumari",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Paediatrics)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FPID",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Paediatric Immunology",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vidisha-drolia",
+   "slug": "dr-vidisha-drolia",
+   "isDemo": false,
+   "name": "Dr. Vidisha Drolia",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "DNB",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-archana-kumari",
+   "slug": "dr-archana-kumari",
+   "isDemo": false,
+   "name": "Dr. Archana Kumari",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "DGO",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sadhana-verma",
+   "slug": "dr-sadhana-verma",
+   "isDemo": false,
+   "name": "Dr. Sadhana Verma",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "DGO",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-s-k-pathak",
+   "slug": "dr-s-k-pathak",
+   "isDemo": false,
+   "name": "Dr. S.K. Pathak",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mani-kumar",
+   "slug": "dr-mani-kumar",
+   "isDemo": false,
+   "name": "Dr. Mani Kumar",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sanjay-mukherjee",
+   "slug": "dr-sanjay-mukherjee",
+   "isDemo": false,
+   "name": "Dr. Sanjay Mukherjee",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-v-s-v-prasad",
+   "slug": "dr-v-s-v-prasad",
+   "isDemo": false,
+   "name": "Dr. V.S.V. Prasad",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-satish-chandra",
+   "slug": "dr-satish-chandra",
+   "isDemo": false,
+   "name": "Dr. Satish Chandra",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-g-chatterjee",
+   "slug": "dr-g-chatterjee",
+   "isDemo": false,
+   "name": "Dr. G. Chatterjee",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ajay-patwari",
+   "slug": "dr-ajay-patwari",
+   "isDemo": false,
+   "name": "Dr. Ajay Patwari",
+   "title": "Consultant, Diabetology, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-marinal-jha",
+   "slug": "dr-marinal-jha",
+   "isDemo": false,
+   "name": "Dr. Marinal Jha",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-shilpi-kumari",
+   "slug": "dr-shilpi-kumari",
+   "isDemo": false,
+   "name": "Dr. Shilpi Kumari",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-b-k-purohit",
+   "slug": "dr-b-k-purohit",
+   "isDemo": false,
+   "name": "Dr. B.K. Purohit",
+   "title": "Consultant General Surgeon, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-arun-agarwalla",
+   "slug": "dr-arun-agarwalla",
+   "isDemo": false,
+   "name": "Dr. Arun Agarwalla",
+   "title": "Consultant General Surgeon, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-samir-kumar",
+   "slug": "dr-samir-kumar",
+   "isDemo": false,
+   "name": "Dr. Samir Kumar",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-jayant-chakraborty",
+   "slug": "dr-jayant-chakraborty",
+   "isDemo": false,
+   "name": "Dr. Jayant Chakraborty",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-m-junaid-alam",
+   "slug": "dr-m-junaid-alam",
+   "isDemo": false,
+   "name": "Dr. M. Junaid Alam",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-gurcharan-singh",
+   "slug": "dr-gurcharan-singh",
+   "isDemo": false,
+   "name": "Dr. Gurcharan Singh",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sudhir-kumar",
+   "slug": "dr-sudhir-kumar",
+   "isDemo": false,
+   "name": "Dr. Sudhir Kumar",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MDS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "BDS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vikash-kumar",
+   "slug": "dr-vikash-kumar",
+   "isDemo": false,
+   "name": "Dr. Vikash Kumar",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "BDS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-arvind-jha",
+   "slug": "dr-arvind-jha",
+   "isDemo": false,
+   "name": "Dr. Arvind Jha",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "DCH",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-t-sharma",
+   "slug": "dr-t-sharma",
+   "isDemo": false,
+   "name": "Dr. T. Sharma",
+   "title": "Consultant, Patliputra Multispeciality Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "DCH",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-patliputra-multispeciality-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Patliputra Multispeciality Hospital",
+     "hospitalId": "h-cur-patliputra-multispeciality-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.patliputrahospital.com/doctors.php",
+     "retrievedAt": "2026-12-26",
+     "note": "Patliputra Multispeciality Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-abhishek-sharma",
+   "slug": "dr-abhishek-sharma",
+   "isDemo": false,
+   "name": "Dr. Abhishek Sharma",
+   "title": "Head and Senior Consultant, Critical Care, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-dinesh-kumar-prasad",
+   "slug": "dr-dinesh-kumar-prasad",
+   "isDemo": false,
+   "name": "Dr. Dinesh Kumar Prasad",
+   "title": "Head and Senior Consultant, Critical Care Medicine, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Delhi University",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": "Delhi University",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FNB (Critical Care Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-inder-prasad-rajak",
+   "slug": "dr-inder-prasad-rajak",
+   "isDemo": false,
+   "name": "Dr. Inder Prasad Rajak",
+   "title": "Senior Consultant, Internal Medicine, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": 2002
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": 2006
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anu-bharti",
+   "slug": "dr-anu-bharti",
+   "isDemo": false,
+   "name": "Dr. Anu Bharti",
+   "title": "Consultant, Gynaecology and Obstetrics, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "LHMC, Delhi University",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": "Kasturba Hospital, Delhi University",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-aishwarya",
+   "slug": "dr-aishwarya",
+   "isDemo": false,
+   "name": "Dr. Aishwarya",
+   "title": "Consultant, Anaesthesiology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-bimal-kumar-mandal",
+   "slug": "dr-bimal-kumar-mandal",
+   "isDemo": false,
+   "name": "Dr. Bimal Kumar Mandal",
+   "title": "Consultant, Orthopaedics, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-dipti-jha",
+   "slug": "dr-dipti-jha",
+   "isDemo": false,
+   "name": "Dr. Dipti Jha",
+   "title": "Consultant, Obstetrics and Gynaecology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Government Medical College Hospital, Nagpur",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Obstetrics and Gynaecology)",
+     "institution": "Tata Main Hospital, Jamshedpur",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kumar-saurabh",
+   "slug": "dr-kumar-saurabh",
+   "isDemo": false,
+   "name": "Dr. Kumar Saurabh",
+   "title": "Consultant, Interventional Cardiology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS (Hons.)",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": "A.K.U., Patna",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Cardiology)",
+     "institution": "Apollo Multispeciality Hospital, Kolkata",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-neeraj-pratap-singh",
+   "slug": "dr-neeraj-pratap-singh",
+   "isDemo": false,
+   "name": "Dr. Neeraj Pratap Singh",
+   "title": "Consultant, Neurosurgery, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Neurosurgery)",
+     "institution": "Apollo Hospital, Delhi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-naushad-alam",
+   "slug": "dr-naushad-alam",
+   "isDemo": false,
+   "name": "Dr. Naushad Alam",
+   "title": "Consultant, Paediatrics, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "ANMMCH Gaya",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DCH",
+     "institution": "PMCH Patna",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rizwan-farooquee",
+   "slug": "dr-rizwan-farooquee",
+   "isDemo": false,
+   "name": "Dr. Rizwan Farooquee",
+   "title": "Consultant, Paediatrics and Neonatology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Paediatrics)",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sudhir-kumar-dhanbad",
+   "slug": "dr-sudhir-kumar-dhanbad",
+   "isDemo": false,
+   "name": "Dr. Sudhir Kumar",
+   "title": "Consultant, Nephrology and Transplant Physician, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Rajiv Gandhi University of Health Sciences",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Nephrology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sarvesh-gupta",
+   "slug": "dr-sarvesh-gupta",
+   "isDemo": false,
+   "name": "Dr. Sarvesh Gupta",
+   "title": "Associate Consultant, Respiratory Medicine, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "AIIMS Patna",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Respiratory Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sharwan-kumar",
+   "slug": "dr-sharwan-kumar",
+   "isDemo": false,
+   "name": "Dr. Sharwan Kumar",
+   "title": "Visiting Consultant, Urology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Urology)",
+     "institution": "Indraprastha Apollo Hospital, New Delhi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sunil-kumar-nayak",
+   "slug": "dr-sunil-kumar-nayak",
+   "isDemo": false,
+   "name": "Dr. Sunil Kumar Nayak",
+   "title": "Visiting Consultant, General Surgery, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FNB (Minimal Access Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vivek-dokania",
+   "slug": "dr-vivek-dokania",
+   "isDemo": false,
+   "name": "Dr. Vivek Dokania",
+   "title": "Visiting Consultant, ENT and Head and Neck Surgery, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (ENT)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-zafar-aqueel",
+   "slug": "dr-zafar-aqueel",
+   "isDemo": false,
+   "name": "Dr. Zafar Aqueel",
+   "title": "Visiting Consultant, Plastic Surgery, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "plastic-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-a-m-ray",
+   "slug": "dr-a-m-ray",
+   "isDemo": false,
+   "name": "Dr. A.M. Ray",
+   "title": "Anaesthesiologist, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-avinash-kumar-sinha",
+   "slug": "dr-avinash-kumar-sinha",
+   "isDemo": false,
+   "name": "Dr. Avinash Kumar Sinha",
+   "title": "Visiting Consultant, Orthopaedics, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-gaurav-prakash",
+   "slug": "dr-gaurav-prakash",
+   "isDemo": false,
+   "name": "Dr. Gaurav Prakash",
+   "title": "Visiting Consultant, Urology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Patna Medical College and Hospital",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Surgery)",
+     "institution": "King George's Medical University, Lucknow",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Urology)",
+     "institution": "King George's Medical University, Lucknow",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-jitendra-kumar",
+   "slug": "dr-jitendra-kumar",
+   "isDemo": false,
+   "name": "Dr. Jitendra Kumar",
+   "title": "Consultant, Neurology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "MGM Medical College, Jamshedpur",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Neurology)",
+     "institution": "TKMC, Tamil Nadu",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mayank-gupta",
+   "slug": "dr-mayank-gupta",
+   "isDemo": false,
+   "name": "Dr. Mayank Gupta",
+   "title": "Associate Consultant, Internal Medicine, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Internal Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sandeep-kapoor-verma",
+   "slug": "dr-sandeep-kapoor-verma",
+   "isDemo": false,
+   "name": "Dr. Sandeep Kapoor Verma",
+   "title": "Visiting Consultant, Clinical Oncology, Asian Hospital Dhanbad",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Delhi University",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Radiotherapy)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7012907933"
+   ],
+   "locations": [
+    {
+     "label": "Asian Dwarkadas Jalan Super Speciality Hospital",
+     "hospitalId": "h-osm-n7012907933",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://asiandhanbad.aimsindia.com/find-a-doctor/",
+     "retrievedAt": "2026-12-26",
+     "note": "Asian Hospital Dhanbad: official doctors pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-neetu-kumari-singh",
+   "slug": "dr-neetu-kumari-singh",
+   "isDemo": false,
+   "name": "Dr. Neetu Kumari Singh",
+   "title": "Obstetrician and Gynaecologist, Alkari Devi Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RIMS",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-alkari-devi-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Alkari Devi Hospital",
+     "hospitalId": "h-cur-alkari-devi-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://alkaridevihospital.com/doctors/",
+     "retrievedAt": "2026-12-26",
+     "note": "Alkari Devi Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-manish-kumar",
+   "slug": "dr-manish-kumar",
+   "isDemo": false,
+   "name": "Dr. Manish Kumar",
+   "title": "Child Specialist and Anaesthesiologist, Alkari Devi Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DCH",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DA",
+     "institution": "RIMS",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FIMS (USA)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-alkari-devi-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Alkari Devi Hospital",
+     "hospitalId": "h-cur-alkari-devi-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://alkaridevihospital.com/doctors/",
+     "retrievedAt": "2026-12-26",
+     "note": "Alkari Devi Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sunil-sinha",
+   "slug": "dr-sunil-sinha",
+   "isDemo": false,
+   "name": "Dr. Sunil Sinha",
+   "title": "General Physician, Alkari Devi Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "PGDCC",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "CCEBDM",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-alkari-devi-hospital-dhanbad"
+   ],
+   "locations": [
+    {
+     "label": "Alkari Devi Hospital",
+     "hospitalId": "h-cur-alkari-devi-hospital-dhanbad",
+     "address": null,
+     "cityId": "jh-dhanbad",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://alkaridevihospital.com/doctors/",
+     "retrievedAt": "2026-12-26",
+     "note": "Alkari Devi Hospital: official doctors page"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ajay-kumar",
+   "slug": "dr-ajay-kumar",
+   "isDemo": false,
+   "name": "Dr. Ajay Kumar",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sharad-kumar",
+   "slug": "dr-sharad-kumar",
+   "isDemo": false,
+   "name": "Dr. Sharad Kumar",
+   "title": "Dental Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-neetu-sinha",
+   "slug": "dr-neetu-sinha",
+   "isDemo": false,
+   "name": "Dr. Neetu Sinha",
+   "title": "Dentist, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dentistry",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-manoj-kumar",
+   "slug": "dr-manoj-kumar",
+   "isDemo": false,
+   "name": "Dr. Manoj Kumar",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-praveen-kumar",
+   "slug": "dr-praveen-kumar",
+   "isDemo": false,
+   "name": "Dr. Praveen Kumar",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kuldeep-kumar",
+   "slug": "dr-kuldeep-kumar",
+   "isDemo": false,
+   "name": "Dr. Kuldeep Kumar",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-bharti-sinha",
+   "slug": "dr-bharti-sinha",
+   "isDemo": false,
+   "name": "Dr. Bharti Sinha",
+   "title": "Paediatrician, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sandeep-kumar-singh",
+   "slug": "dr-sandeep-kumar-singh",
+   "isDemo": false,
+   "name": "Dr. Sandeep Kumar Singh",
+   "title": "Anaesthetist, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-abhishek-kumar-koderma",
+   "slug": "dr-abhishek-kumar-koderma",
+   "isDemo": false,
+   "name": "Dr. Abhishek Kumar",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-twinkal-krishna",
+   "slug": "dr-twinkal-krishna",
+   "isDemo": false,
+   "name": "Dr. Twinkal Krishna",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mohd-haviwur-rahman",
+   "slug": "dr-mohd-haviwur-rahman",
+   "isDemo": false,
+   "name": "Dr. Mohd. Haviwur Rahman",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-brajesh-singh",
+   "slug": "dr-brajesh-singh",
+   "isDemo": false,
+   "name": "Dr. Brajesh Singh",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-chelna-jain",
+   "slug": "dr-chelna-jain",
+   "isDemo": false,
+   "name": "Dr. Chelna Jain",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vishal-kumar",
+   "slug": "dr-vishal-kumar",
+   "isDemo": false,
+   "name": "Dr. Vishal Kumar",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-prabha-kumari",
+   "slug": "dr-prabha-kumari",
+   "isDemo": false,
+   "name": "Dr. Prabha Kumari",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-versha-kumari",
+   "slug": "dr-versha-kumari",
+   "isDemo": false,
+   "name": "Dr. Versha Kumari",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ravikant-kumar-singh",
+   "slug": "dr-ravikant-kumar-singh",
+   "isDemo": false,
+   "name": "Dr. Ravikant Kumar Singh",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rupa-kumari",
+   "slug": "dr-rupa-kumari",
+   "isDemo": false,
+   "name": "Dr. Rupa Kumari",
+   "title": "Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sunil-kumar-koderma",
+   "slug": "dr-sunil-kumar-koderma",
+   "isDemo": false,
+   "name": "Dr. Sunil Kumar",
+   "title": "Eye Surgeon, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amit-anand",
+   "slug": "dr-amit-anand",
+   "isDemo": false,
+   "name": "Dr. Amit Anand",
+   "title": "Surgeon, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sujata",
+   "slug": "dr-sujata",
+   "isDemo": false,
+   "name": "Dr. Sujata",
+   "title": "Skin Medical Officer, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anup-mahto",
+   "slug": "dr-anup-mahto",
+   "isDemo": false,
+   "name": "Dr. Anup Mahto",
+   "title": "Paediatrician, Sadar Hospital Koderma",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-n7121765883"
+   ],
+   "locations": [
+    {
+     "label": "Sadar Hospital, Koderma",
+     "hospitalId": "h-osm-n7121765883",
+     "address": null,
+     "cityId": "jh-koderma",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://koderma.nic.in/sadarhospitalkoderma/",
+     "retrievedAt": "2026-12-26",
+     "note": "Koderma district portal: Sadar Hospital medical officers list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2026-12-26",
+   "partition": "jharkhand"
   }
  ]
 }

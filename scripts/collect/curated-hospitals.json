@@ -56,6 +56,34 @@
         "note": "Official doctor directory",
         "retrievedAt": "2026-12-24"
       }
+    },
+    {
+      "slug": "patliputra-multispeciality-hospital-dhanbad",
+      "name": "Patliputra Multispeciality Hospital",
+      "category": "hospital",
+      "city": "Dhanbad",
+      "address": "Dhanbad",
+      "website": "https://www.patliputrahospital.com/",
+      "overview": "Patliputra Multispeciality Hospital is a hospital in Dhanbad, Jharkhand. Doctor names and qualifications on mydoctar come from the hospital's own website and have not been independently verified.",
+      "source": {
+        "url": "https://www.patliputrahospital.com/doctors.php",
+        "note": "Official website, doctors page",
+        "retrievedAt": "2026-12-26"
+      }
+    },
+    {
+      "slug": "alkari-devi-hospital-dhanbad",
+      "name": "Alkari Devi Hospital",
+      "category": "hospital",
+      "city": "Dhanbad",
+      "address": "R.K. Nagar, Nawadih, Dhanbad",
+      "website": "https://alkaridevihospital.com/",
+      "overview": "Alkari Devi Hospital is a hospital in Dhanbad, Jharkhand. Doctor names and qualifications on mydoctar come from the hospital's own website and have not been independently verified.",
+      "source": {
+        "url": "https://alkaridevihospital.com/doctors/",
+        "note": "Official website, doctors page",
+        "retrievedAt": "2026-12-26"
+      }
     }
   ]
 }
