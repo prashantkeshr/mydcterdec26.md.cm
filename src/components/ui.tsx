@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import {
   Activity, AlertTriangle, Baby, Bean, Bone, Brain, ChevronLeft, ChevronRight, Dna, Droplets, Eye, Flower2, Gauge, Hand, HeartPulse, Info, Loader2, Pill, ScanFace, Scissors, Smile, Stethoscope, Wind, BadgeCheck, ShieldCheck, ShieldQuestion, UserCheck, CircleHelp,
 } from 'lucide-react'
-import { initials } from '@/lib/format'
+import { DoctorPortrait, PatternBand } from './art'
 import { VERIFICATION } from '@/config/site'
 import type { VerificationStatus } from '@/types/schemas'
 
@@ -14,11 +14,7 @@ export function SpecialtyIcon({ name, size = 22 }: { name: string; size?: number
 }
 
 export function Avatar({ name, size = 64 }: { name: string; size?: number }) {
-  return (
-    <div className="shrink-0 rounded-md bg-navy-2 text-white border border-white/25 grid place-items-center font-display" style={{ width: size, height: size, fontSize: size * 0.36 }} aria-hidden="true">
-      {initials(name)}
-    </div>
-  )
+  return <DoctorPortrait seed={name} size={size} rounded={size >= 80 ? 'rounded-2xl' : 'rounded-xl'} className="ring-1 ring-line" />
 }
 
 const V_ICON: Record<VerificationStatus, typeof BadgeCheck> = { unverified: ShieldQuestion, 'partially-verified': ShieldCheck, 'professionally-verified': BadgeCheck, 'doctor-claimed': UserCheck }
@@ -53,8 +49,9 @@ export function Breadcrumbs({ items }: { items: { name: string; to?: string }[] 
 
 export function PageHeader({ title, intro, crumbs, children }: { title: string; intro?: ReactNode; crumbs?: { name: string; to?: string }[]; children?: ReactNode }) {
   return (
-    <header className="bg-navy text-white">
-      <div className="container-x py-10 lg:py-14">
+    <header className="bg-navy text-white relative overflow-hidden">
+      <PatternBand className="absolute inset-y-0 right-0 h-full w-2/3 max-w-2xl pointer-events-none hidden sm:block" />
+      <div className="container-x py-10 lg:py-14 relative">
         {crumbs && <div className="mb-5 [&_*]:!text-white/70 [&_[aria-current]]:!text-white"><Breadcrumbs items={crumbs} /></div>}
         <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem] max-w-3xl">{title}</h1>
         {intro && <p className="mt-4 max-w-2xl text-white/80 text-lg">{intro}</p>}
@@ -67,7 +64,7 @@ export function PageHeader({ title, intro, crumbs, children }: { title: string; 
 export function SectionHead({ title, intro, action }: { title: string; intro?: string; action?: ReactNode }) {
   return (
     <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
-      <div className="rule-heading max-w-2xl">
+      <div className="max-w-2xl"><span className="block w-10 h-1 rounded-full bg-brand mb-3" aria-hidden="true" />
         <h2 className="text-2xl sm:text-3xl">{title}</h2>
         {intro && <p className="mt-2 text-muted">{intro}</p>}
       </div>

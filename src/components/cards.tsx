@@ -4,6 +4,7 @@ import { Building2, Check, Clock, Globe2, GitCompareArrows, MapPin, Video } from
 import type { DoctorIndex, HospitalIndex, Specialty } from '@/types/schemas'
 import { useTax } from '@/context/useTax'
 import { useApp } from '@/context/AppContext'
+import { HospitalBanner } from './art'
 import { Avatar, DemoBadge, SpecialtyIcon, VerificationBadge } from './ui'
 import { HOSPITAL_CATEGORY_LABEL, SITE } from '@/config/site'
 import { join } from '@/lib/format'
@@ -49,9 +50,10 @@ export function HospitalCard({ hospital: h, doctorCount }: { hospital: HospitalI
   const tax = useTax()
   const city = tax.cityById.get(h.cityId), country = tax.countryById.get(h.countryId)
   return (
-    <article className="card card-link p-5 flex flex-col gap-3 h-full">
+    <article className="card card-link flex flex-col h-full overflow-hidden">
+      <HospitalBanner seed={h.id} className="w-full h-28 border-b border-line" />
+      <div className="p-5 flex flex-col gap-3 flex-1">
       <div className="flex gap-3 items-start">
-        <div className="size-12 shrink-0 rounded-md bg-brand-soft text-brand grid place-items-center"><Building2 size={22} strokeWidth={1.6} aria-hidden="true" /></div>
         <div>
           <h3 className="text-xl leading-tight"><Link to={`/hospitals/${h.slug}/`} className="hover:text-brand">{h.name}</Link></h3>
           <p className="text-sm text-muted">{HOSPITAL_CATEGORY_LABEL[h.category]}</p>
@@ -63,6 +65,7 @@ export function HospitalCard({ hospital: h, doctorCount }: { hospital: HospitalI
         <span className="text-muted">{doctorCount != null ? `${doctorCount} doctor${doctorCount === 1 ? '' : 's'} listed` : ''}</span>
         {h.isDemo && <DemoBadge />}
       </div>
+      </div>
     </article>
   )
 }
@@ -70,7 +73,7 @@ export function HospitalCard({ hospital: h, doctorCount }: { hospital: HospitalI
 export function SpecialtyCard({ specialty: s, count }: { specialty: Specialty; count?: number }) {
   return (
     <Link to={`/specialties/${s.slug}/`} className="card card-link p-5 flex gap-4 items-start h-full">
-      <span className="size-11 shrink-0 rounded-md bg-brand-soft text-brand grid place-items-center"><SpecialtyIcon name={s.icon} /></span>
+      <span className="size-12 shrink-0 rounded-xl bg-gradient-to-br from-brand-soft to-surface-2 text-brand grid place-items-center ring-1 ring-line"><SpecialtyIcon name={s.icon} size={24} /></span>
       <span>
         <span className="block font-semibold">{s.name}</span>
         <span className="block text-sm text-muted mt-0.5 line-clamp-2">{s.description}</span>

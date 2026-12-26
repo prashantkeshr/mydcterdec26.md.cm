@@ -34,7 +34,7 @@ export default function GlobalSearch({ variant = 'hero', initialQuery = '' }: { 
   }
   const hero = variant === 'hero'
   return (
-    <form onSubmit={go} role="search" aria-label="Find doctors" className={`grid gap-3 ${hero ? 'md:grid-cols-[1fr_14rem_auto] bg-surface text-fg p-3 rounded-lg' : 'md:grid-cols-[1fr_14rem_auto]'}`}>
+    <form onSubmit={go} role="search" aria-label="Find doctors" className={`grid gap-3 ${hero ? 'md:grid-cols-[1fr_14rem_auto] bg-surface text-fg p-3 rounded-lg ring-1 ring-line' : 'md:grid-cols-[1fr_14rem_auto]'}`}>
       <div className="relative" ref={box} onBlur={(e) => { if (!box.current?.contains(e.relatedTarget as Node)) setOpen(false) }}>
         <label htmlFor={id} className="sr-only">Search by doctor, specialty, condition, treatment or hospital</label>
         <Search size={18} className="absolute left-3 top-1/2 -translate-y-1/2 text-muted pointer-events-none" aria-hidden="true" />

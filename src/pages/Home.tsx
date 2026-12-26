@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, CalendarCheck, FileSearch, Handshake, Languages, Lock, MessageSquareText, Plane, ScanSearch, Search, ShieldCheck, Stethoscope, Video } from 'lucide-react'
 import GlobalSearch from '@/components/GlobalSearch'
 import CityMap from '@/components/CityMap'
+import { GlobeArt, HeroArt } from '@/components/art'
 import ContactSection from '@/components/ContactSection'
 import { DoctorCard, HospitalCard, SpecialtyCard } from '@/components/cards'
 import { Loading, SectionHead, SpecialtyIcon } from '@/components/ui'
@@ -46,22 +47,21 @@ export default function Home() {
 
   return (
     <>
-      <section className="bg-navy text-white relative overflow-hidden" aria-labelledby="hero-h">
-        <CityMap cities={tax.cities} decorative className="absolute inset-0 w-full h-full text-white opacity-60 pointer-events-none" />
-        <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-navy/20 pointer-events-none" aria-hidden="true" />
-        <div className="container-x relative py-16 lg:py-24">
-          <div className="hero-rise max-w-3xl">
-            <p className="text-[#2dd4bf] font-semibold">Global doctor discovery and appointment assistance</p>
-            <h1 id="hero-h" className="mt-3 text-4xl sm:text-5xl lg:text-6xl">Find the right doctor, in the right hospital, wherever you are.</h1>
-            <p className="mt-5 text-lg text-white/80 max-w-2xl">Explore detailed professional profiles, compare specialists, and let our coordination team request your appointment.</p>
-            <div className="mt-8"><GlobalSearch /></div>
-            <p className="mt-4 text-sm text-white/70 flex flex-wrap gap-x-4 gap-y-1">Try:
-              {POPULAR.map((p) => <Link key={p} className="underline underline-offset-4 decoration-white/40 hover:decoration-white" to={`/doctors/?q=${encodeURIComponent(p)}`}>{p}</Link>)}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
+      <section className="relative overflow-hidden bg-gradient-to-b from-brand-soft/60 via-bg to-bg" aria-labelledby="hero-h">
+        <div className="container-x relative py-12 lg:py-20 grid lg:grid-cols-[1.1fr_1fr] gap-10 items-center">
+          <div className="hero-rise">
+            <p className="inline-flex items-center gap-2 rounded-full bg-surface ring-1 ring-line px-3 py-1 text-sm font-semibold text-brand"><span className="size-2 rounded-full bg-brand" aria-hidden="true" />Global doctor discovery and appointment assistance</p>
+            <h1 id="hero-h" className="mt-5 text-4xl sm:text-5xl lg:text-[3.4rem]">Find the right doctor, in the right hospital, wherever you are.</h1>
+            <p className="mt-5 text-lg text-muted max-w-xl">Explore detailed professional profiles, compare specialists, and let our coordination team request your appointment.</p>
+            <div className="mt-8 shadow-xl shadow-navy/10 rounded-lg"><GlobalSearch /></div>
+            <p className="mt-4 text-sm text-muted flex flex-wrap gap-x-4 gap-y-1">Try:
+              {POPULAR.map((p) => <Link key={p} className="text-brand underline underline-offset-4 decoration-brand/30 hover:decoration-brand" to={`/doctors/?q=${encodeURIComponent(p)}`}>{p}</Link>)}</p>
+            <div className="mt-7 flex flex-wrap gap-3">
               <Link to="/appointment/" className="btn btn-primary"><CalendarCheck size={17} aria-hidden="true" />Request Appointment</Link>
-              <Link to="/doctors/" className="btn btn-on-navy"><Search size={17} aria-hidden="true" />Browse all doctors</Link>
+              <Link to="/doctors/" className="btn btn-outline"><Search size={17} aria-hidden="true" />Browse all doctors</Link>
             </div>
           </div>
+          <HeroArt className="w-full h-auto max-w-lg mx-auto lg:max-w-none" />
         </div>
       </section>
 
@@ -98,27 +98,27 @@ export default function Home() {
       <section className="section bg-surface-2" aria-labelledby="how-h"><div className="container-x">
         <SectionHead title="How appointment assistance works" intro="A request is not a booking. Here is exactly what happens." />
         <ol className="grid md:grid-cols-4 gap-6">{STEPS.map((s, i) => (
-          <li key={s.t} className="relative"><span className="font-display text-4xl text-brand">{i + 1}</span><h3 className="text-xl mt-2">{s.t}</h3><p className="text-muted mt-2 text-sm">{s.d}</p></li>))}</ol>
+          <li key={s.t} className="relative card p-6"><span className="size-10 rounded-full bg-brand text-on-brand grid place-items-center font-display text-xl">{i + 1}</span><h3 className="text-xl mt-2">{s.t}</h3><p className="text-muted mt-2 text-sm">{s.d}</p></li>))}</ol>
       </div></section>
 
       <section className="section" aria-labelledby="svc-h"><div className="container-x">
         <SectionHead title="Our healthcare consultancy services" />
         <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{SERVICES.map((s) => (
-          <li key={s.t}><Link to={s.to} className="card card-link p-6 block h-full"><s.icon className="text-brand" size={26} strokeWidth={1.5} aria-hidden="true" /><h3 className="text-xl mt-4">{s.t}</h3><p className="text-muted text-sm mt-2">{s.d}</p></Link></li>))}</ul>
+          <li key={s.t}><Link to={s.to} className="card card-link p-6 block h-full"><span className="size-12 rounded-xl bg-gradient-to-br from-brand-soft to-surface-2 text-brand grid place-items-center ring-1 ring-line"><s.icon size={24} strokeWidth={1.6} aria-hidden="true" /></span><h3 className="text-xl mt-4">{s.t}</h3><p className="text-muted text-sm mt-2">{s.d}</p></Link></li>))}</ul>
       </div></section>
 
-      <section className="bg-navy text-white" aria-labelledby="intl-h"><div className="container-x py-16 grid lg:grid-cols-2 gap-10 items-center">
+      <section className="bg-navy text-white relative overflow-hidden" aria-labelledby="intl-h"><GlobeArt className="absolute -right-24 -top-10 w-[26rem] opacity-30 pointer-events-none hidden md:block" /><div className="container-x py-16 grid lg:grid-cols-2 gap-10 items-center relative">
         <div><h2 id="intl-h" className="text-3xl sm:text-4xl">Care across borders, explained clearly</h2>
           <p className="mt-4 text-white/80 max-w-xl">Seeking treatment in another country raises practical questions about records, language, travel and follow-up. We help you ask the right ones and coordinate with providers.</p>
           <Link to="/services/international-patient/" className="btn btn-primary mt-6">International patient assistance</Link></div>
         <ul className="grid sm:grid-cols-2 gap-4 text-sm">{[[Languages, 'Doctors filtered by consultation language'], [Stethoscope, 'Teleconsultation options where offered'], [Plane, 'Guidance on preparing to travel for care'], [FileSearch, 'Second opinion coordination']].map(([I, t]) => { const Ic = I as typeof Plane; return (
-          <li key={t as string} className="border border-white/20 rounded-md p-4 flex gap-3"><Ic size={20} className="text-[#2dd4bf] shrink-0" aria-hidden="true" />{t as string}</li>) })}</ul>
+          <li key={t as string} className="border border-white/20 bg-white/5 backdrop-blur rounded-xl p-4 flex gap-3"><Ic size={20} className="text-[#2dd4bf] shrink-0" aria-hidden="true" />{t as string}</li>) })}</ul>
       </div></section>
 
       <section className="section" aria-labelledby="why-h"><div className="container-x">
         <SectionHead title="Why people use mydoctar" />
         <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">{WHY.map((w) => (
-          <li key={w.t}><w.icon className="text-brand" size={26} strokeWidth={1.5} aria-hidden="true" /><h3 className="text-xl mt-3">{w.t}</h3><p className="text-sm text-muted mt-2">{w.d}</p></li>))}</ul>
+          <li key={w.t}><span className="size-12 rounded-xl bg-gradient-to-br from-brand-soft to-surface-2 text-brand grid place-items-center ring-1 ring-line"><w.icon size={24} strokeWidth={1.6} aria-hidden="true" /></span><h3 className="text-xl mt-3">{w.t}</h3><p className="text-sm text-muted mt-2">{w.d}</p></li>))}</ul>
       </div></section>
 
       <section className="section bg-surface-2" aria-labelledby="kb-h"><div className="container-x">
