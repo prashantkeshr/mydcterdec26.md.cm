@@ -73,7 +73,7 @@ export function HospitalCard({ hospital: h, doctorCount }: { hospital: HospitalI
 export function SpecialtyCard({ specialty: s, count }: { specialty: Specialty; count?: number }) {
   return (
     <Link to={`/specialties/${s.slug}/`} className="card card-link p-5 flex gap-4 items-start h-full">
-      <span className="size-12 shrink-0 rounded-xl bg-gradient-to-br from-brand-soft to-surface-2 text-brand grid place-items-center ring-1 ring-line"><SpecialtyIcon name={s.icon} size={24} /></span>
+      <span className="shrink-0 text-brand mt-0.5"><SpecialtyIcon name={s.icon} size={26} /></span>
       <span>
         <span className="block font-semibold">{s.name}</span>
         <span className="block text-sm text-muted mt-0.5 line-clamp-2">{s.description}</span>

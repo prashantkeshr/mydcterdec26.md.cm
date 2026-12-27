@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import {
   Activity, AlertTriangle, Baby, Bean, Bone, Brain, ChevronLeft, ChevronRight, Dna, Droplets, Eye, Flower2, Gauge, Hand, HeartPulse, Info, Loader2, Pill, ScanFace, Scissors, Smile, Stethoscope, Wind, BadgeCheck, ShieldCheck, ShieldQuestion, UserCheck, CircleHelp,
 } from 'lucide-react'
-import { DoctorPortrait, PatternBand } from './art'
+import { Monogram, PatternBand } from './art'
 import { VERIFICATION } from '@/config/site'
 import type { VerificationStatus } from '@/types/schemas'
 
@@ -14,7 +14,7 @@ export function SpecialtyIcon({ name, size = 22 }: { name: string; size?: number
 }
 
 export function Avatar({ name, size = 64 }: { name: string; size?: number }) {
-  return <DoctorPortrait seed={name} size={size} rounded={size >= 80 ? 'rounded-2xl' : 'rounded-xl'} className="ring-1 ring-line" />
+  return <Monogram name={name} size={size} />
 }
 
 const V_ICON: Record<VerificationStatus, typeof BadgeCheck> = { unverified: ShieldQuestion, 'partially-verified': ShieldCheck, 'professionally-verified': BadgeCheck, 'doctor-claimed': UserCheck }
@@ -49,7 +49,7 @@ export function Breadcrumbs({ items }: { items: { name: string; to?: string }[] 
 
 export function PageHeader({ title, intro, crumbs, children }: { title: string; intro?: ReactNode; crumbs?: { name: string; to?: string }[]; children?: ReactNode }) {
   return (
-    <header className="bg-navy text-white relative overflow-hidden">
+    <header className="grain bg-navy text-white relative overflow-hidden">
       <PatternBand className="absolute inset-y-0 right-0 h-full w-2/3 max-w-2xl pointer-events-none hidden sm:block" />
       <div className="container-x py-10 lg:py-14 relative">
         {crumbs && <div className="mb-5 [&_*]:!text-white/70 [&_[aria-current]]:!text-white"><Breadcrumbs items={crumbs} /></div>}
@@ -63,9 +63,9 @@ export function PageHeader({ title, intro, crumbs, children }: { title: string; 
 
 export function SectionHead({ title, intro, action }: { title: string; intro?: string; action?: ReactNode }) {
   return (
-    <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
-      <div className="max-w-2xl"><span className="block w-10 h-1 rounded-full bg-brand mb-3" aria-hidden="true" />
-        <h2 className="text-2xl sm:text-3xl">{title}</h2>
+    <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 mb-8 pb-5 border-b border-line">
+      <div className="max-w-2xl">
+        <h2 className="text-2xl sm:text-[2rem]">{title}</h2>
         {intro && <p className="mt-2 text-muted">{intro}</p>}
       </div>
       {action}

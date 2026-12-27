@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, CalendarCheck, FileSearch, Handshake, Languages, Lock, MessageSquareText, Plane, ScanSearch, Search, ShieldCheck, Stethoscope, Video } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, FileSearch, Languages, Plane, Stethoscope } from 'lucide-react'
 import GlobalSearch from '@/components/GlobalSearch'
 import CityMap from '@/components/CityMap'
-import { GlobeArt, HeroArt } from '@/components/art'
 import ContactSection from '@/components/ContactSection'
+import { GlobeArt, HeroArt } from '@/components/art'
 import { DoctorCard, HospitalCard, SpecialtyCard } from '@/components/cards'
 import { Loading, SectionHead, SpecialtyIcon } from '@/components/ui'
 import { useTax } from '@/context/useTax'
@@ -14,23 +14,23 @@ import { SITE } from '@/config/site'
 
 const POPULAR = ['heart specialist', 'bone doctor', 'brain specialist', 'skin doctor', 'eye doctor', 'child doctor']
 const STEPS = [
-  { t: 'Search and compare', d: 'Find doctors by specialty, condition, hospital or place. Compare up to three side by side.' },
-  { t: 'Send a request', d: 'Choose your preferred doctor, location, consultation type, date and time.' },
-  { t: 'We coordinate', d: 'Our team contacts the healthcare provider and handles the back-and-forth.' },
-  { t: 'Provider confirms', d: 'You receive confirmation only after the provider has confirmed your appointment.' },
+  { t: 'Search and compare', d: 'Find doctors by specialty, condition, hospital or place, and compare up to three side by side.' },
+  { t: 'Send a request', d: 'Tell us the doctor, place, type of consultation and the dates that suit you.' },
+  { t: 'We coordinate', d: 'We contact the provider for you and handle the back-and-forth.' },
+  { t: 'The provider confirms', d: 'You hear from us as confirmed only once the provider has confirmed.' },
 ]
 const SERVICES = [
-  { icon: CalendarCheck, t: 'Appointment assistance', d: 'We request and coordinate your appointment with the provider.', to: '/services/appointment-assistance/' },
-  { icon: FileSearch, t: 'Second opinion coordination', d: 'Arrange an independent specialist review of your existing reports.', to: '/services/second-opinion/' },
-  { icon: Video, t: 'Teleconsultation discovery', d: 'Find doctors who offer online consultations in your language.', to: '/services/teleconsultation/' },
-  { icon: Handshake, t: 'Hospital selection help', d: 'Shortlist hospitals by department, location and facilities.', to: '/services/hospital-selection/' },
-  { icon: Plane, t: 'International patient support', d: 'Practical guidance for people seeking care outside their country.', to: '/services/international-patient/' },
+  { t: 'Appointment assistance', d: 'We request and coordinate your appointment with the provider.', to: '/services/appointment-assistance/' },
+  { t: 'Second opinion coordination', d: 'An independent specialist review of the reports you already have.', to: '/services/second-opinion/' },
+  { t: 'Teleconsultation discovery', d: 'Doctors who consult online, in the language you are comfortable in.', to: '/services/teleconsultation/' },
+  { t: 'Hospital selection help', d: 'A shortlist by department, location and facilities.', to: '/services/hospital-selection/' },
+  { t: 'International patient support', d: 'Practical guidance if you are travelling for care.', to: '/services/international-patient/' },
 ]
 const WHY = [
-  { icon: ShieldCheck, t: 'Verification you can read', d: 'Every profile shows what has been checked, when, and by what method. Unchecked means unchecked.' },
-  { icon: ScanSearch, t: 'No invented details', d: 'Missing information is labelled “Not provided”. We never fill gaps or show fake availability.' },
-  { icon: MessageSquareText, t: 'A person on your side', d: 'A coordination team handles provider contact, so you are not left chasing replies.' },
-  { icon: Lock, t: 'Minimal data', d: 'We ask only what is needed to coordinate a request, and never for medical records up front.' },
+  { t: 'Verification you can read', d: 'Every profile says what has been checked, when, and how. If nothing has been checked, it says that instead.' },
+  { t: 'Nothing invented', d: 'Where we do not know something, the page says “Not provided”. We do not fill gaps, and we never show made-up availability.' },
+  { t: 'A person on your side', d: 'Our coordination team contacts providers for you, so you are not left chasing replies.' },
+  { t: 'Only what is needed', d: 'We ask for what a request needs and nothing more. We never ask for medical records up front.' },
 ]
 
 export default function Home() {
@@ -41,27 +41,37 @@ export default function Home() {
   const faqs = useAsync(loadFaqs, [])
   const counts = (key: 'specialtyId' | 'countryId' | 'cityId') => { const m: Record<string, number> = {}; docs.data?.forEach((d) => { m[d[key]] = (m[d[key]] ?? 0) + 1 }); return m }
   const bySpec = counts('specialtyId'), byCountry = counts('countryId'), byCity = counts('cityId')
+  const real = docs.data?.filter((d) => !d.isDemo) ?? []
+  const realByCity: Record<string, number> = {}; real.forEach((d) => { realByCity[d.cityId] = (realByCity[d.cityId] ?? 0) + 1 })
+  const liveCities = tax.cities.filter((c) => realByCity[c.id]).sort((a, b) => realByCity[b.id] - realByCity[a.id])
   const featured = docs.data ? [...new Map(docs.data.map((d) => [d.specialtyId, d])).values()].slice(0, 6) : []
   const popular = ['cardiology', 'neurology', 'orthopaedics', 'oncology', 'dermatology', 'paediatrics', 'ophthalmology', 'gynaecology'].map((id) => tax.specialtyById.get(id)!).filter(Boolean)
   const docCountByHospital = (id: string) => docs.data?.filter((d) => d.hospitalIds.includes(id)).length
 
   return (
     <>
-      <section className="relative overflow-hidden bg-gradient-to-b from-brand-soft/60 via-bg to-bg" aria-labelledby="hero-h">
-        <div className="container-x relative py-12 lg:py-20 grid lg:grid-cols-[1.1fr_1fr] gap-10 items-center">
+      <section className="grain bg-surface-2/60 border-b border-line" aria-labelledby="hero-h">
+        <div className="container-x py-12 lg:py-20 grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-center">
           <div className="hero-rise">
-            <p className="inline-flex items-center gap-2 rounded-full bg-surface ring-1 ring-line px-3 py-1 text-sm font-semibold text-brand"><span className="size-2 rounded-full bg-brand" aria-hidden="true" />Global doctor discovery and appointment assistance</p>
-            <h1 id="hero-h" className="mt-5 text-4xl sm:text-5xl lg:text-[3.4rem]">Find the right doctor, in the right hospital, wherever you are.</h1>
-            <p className="mt-5 text-lg text-muted max-w-xl">Explore detailed professional profiles, compare specialists, and let our coordination team request your appointment.</p>
-            <div className="mt-8 shadow-xl shadow-navy/10 rounded-lg"><GlobalSearch /></div>
+            <h1 id="hero-h" className="text-[2.6rem] sm:text-5xl lg:text-[3.6rem]">Find the right doctor, in the right hospital, wherever you are.</h1>
+            <p className="mt-6 text-lg text-muted max-w-xl">
+              {real.length > 0
+                ? <>We have started in Jharkhand, with {real.length} doctors listed from their own hospitals’ pages. Each profile shows where its information came from, and what nobody has checked yet.</>
+                : <>Explore professional profiles, compare specialists, and let our coordination team request your appointment.</>}
+            </p>
+            <div className="mt-8"><GlobalSearch /></div>
             <p className="mt-4 text-sm text-muted flex flex-wrap gap-x-4 gap-y-1">Try:
-              {POPULAR.map((p) => <Link key={p} className="text-brand underline underline-offset-4 decoration-brand/30 hover:decoration-brand" to={`/doctors/?q=${encodeURIComponent(p)}`}>{p}</Link>)}</p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link to="/appointment/" className="btn btn-primary"><CalendarCheck size={17} aria-hidden="true" />Request Appointment</Link>
-              <Link to="/doctors/" className="btn btn-outline"><Search size={17} aria-hidden="true" />Browse all doctors</Link>
-            </div>
+              {POPULAR.map((p) => <Link key={p} className="text-fg underline underline-offset-4 decoration-line hover:decoration-brand" to={`/doctors/?q=${encodeURIComponent(p)}`}>{p}</Link>)}</p>
+            {liveCities.length > 0 && (
+              <div className="mt-8 pt-5 border-t border-line max-w-xl">
+                <p className="text-sm text-muted mb-2">Browse Jharkhand by city</p>
+                <ul className="flex flex-wrap gap-x-5 gap-y-1.5 font-display text-lg">
+                  {liveCities.map((c) => <li key={c.id}><Link className="hover:text-brand" to={`/locations/india/jharkhand/${c.slug}/`}>{c.name}<sup className="ml-0.5 text-xs font-sans text-muted">{realByCity[c.id]}</sup></Link></li>)}
+                </ul>
+              </div>
+            )}
           </div>
-          <HeroArt className="w-full h-auto max-w-lg mx-auto lg:max-w-none" />
+          <HeroArt className="w-full h-auto max-w-md mx-auto lg:max-w-none" />
         </div>
       </section>
 
@@ -70,8 +80,8 @@ export default function Home() {
         <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">{popular.map((s) => <li key={s.id}><SpecialtyCard specialty={s} count={bySpec[s.id] ?? 0} /></li>)}</ul>
       </div></section>
 
-      <section className="section bg-surface-2" aria-labelledby="doc-h"><div className="container-x">
-        <SectionHead title="Doctors in the directory" intro="A cross-section of listed profiles. Each shows its verification status openly." action={<Link className="btn btn-outline" to="/doctors/">Find doctors <ArrowRight size={16} aria-hidden="true" /></Link>} />
+      <section className="section bg-surface-2/60 border-y border-line" aria-labelledby="doc-h"><div className="container-x">
+        <SectionHead title="Doctors in the directory" intro="A cross-section of listed profiles. Each one shows its verification status openly." action={<Link className="btn btn-outline" to="/doctors/">Find doctors <ArrowRight size={16} aria-hidden="true" /></Link>} />
         {docs.loading ? <Loading /> : <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{featured.map((d) => <li key={d.id}><DoctorCard doctor={d} compact /></li>)}</ul>}
       </div></section>
 
@@ -80,55 +90,55 @@ export default function Home() {
         <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{[...tax.hospitals.filter((h) => !h.isDemo && h.hasContact).slice(0, 3), ...tax.hospitals.filter((h) => h.isDemo && ['multispecialty', 'specialty', 'institution'].includes(h.category)).slice(0, 3)].map((h) => <li key={h.id}><HospitalCard hospital={h} doctorCount={docCountByHospital(h.id)} /></li>)}</ul>
       </div></section>
 
-      <section className="section bg-surface-2" aria-labelledby="geo-h"><div className="container-x">
+      <section className="section bg-surface-2/60 border-y border-line" aria-labelledby="geo-h"><div className="container-x">
         <SectionHead title="Browse by country" intro="Doctors and hospitals are organised by country, region and city." action={<Link className="btn btn-outline" to="/locations/">All locations <ArrowRight size={16} aria-hidden="true" /></Link>} />
         <div className="grid lg:grid-cols-[1fr_1.2fr] gap-8 items-start">
-          <ul className="grid sm:grid-cols-2 gap-3">{tax.countries.map((c) => (
-            <li key={c.id}><Link className="card card-link p-4 flex justify-between items-center" to={`/locations/${c.slug}/`}><span className="font-semibold">{c.name}</span><span className="text-sm text-muted">{byCountry[c.id] ?? 0}</span></Link></li>))}</ul>
-          <div className="card p-4 bg-navy text-white overflow-hidden"><CityMap cities={tax.cities} counts={byCity} className="w-full h-auto" /></div>
+          <ul className="border-t border-line">{tax.countries.map((c) => (
+            <li key={c.id}><Link className="flex justify-between items-baseline py-3.5 border-b border-line hover:text-brand group" to={`/locations/${c.slug}/`}><span className="font-display text-xl">{c.name}</span><span className="text-sm text-muted flex items-center gap-2">{byCountry[c.id] ?? 0} listed<ArrowUpRight size={15} className="opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true" /></span></Link></li>))}</ul>
+          <div className="rounded-xl p-4 bg-navy text-white overflow-hidden"><CityMap cities={tax.cities} counts={byCity} className="w-full h-auto" /></div>
         </div>
       </div></section>
 
       <section className="section" aria-labelledby="dept-h"><div className="container-x">
         <SectionHead title="Browse by medical department" />
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-1">{tax.specialties.map((s) => (
-          <li key={s.id}><Link to={`/specialties/${s.slug}/`} className="flex items-center gap-3 py-3 border-b border-line hover:text-brand"><span className="text-brand"><SpecialtyIcon name={s.icon} size={20} /></span>{s.name}<span className="ml-auto text-sm text-muted">{bySpec[s.id] ?? 0}</span></Link></li>))}</ul>
+        <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10">{tax.specialties.map((s) => (
+          <li key={s.id}><Link to={`/specialties/${s.slug}/`} className="flex items-center gap-3 py-3.5 border-b border-line hover:text-brand"><span className="text-brand"><SpecialtyIcon name={s.icon} size={19} /></span>{s.name}<span className="ml-auto text-sm text-muted">{bySpec[s.id] ?? 0}</span></Link></li>))}</ul>
       </div></section>
 
-      <section className="section bg-surface-2" aria-labelledby="how-h"><div className="container-x">
-        <SectionHead title="How appointment assistance works" intro="A request is not a booking. Here is exactly what happens." />
-        <ol className="grid md:grid-cols-4 gap-6">{STEPS.map((s, i) => (
-          <li key={s.t} className="relative card p-6"><span className="size-10 rounded-full bg-brand text-on-brand grid place-items-center font-display text-xl">{i + 1}</span><h3 className="text-xl mt-2">{s.t}</h3><p className="text-muted mt-2 text-sm">{s.d}</p></li>))}</ol>
+      <section className="section bg-surface-2/60 border-y border-line" aria-labelledby="how-h"><div className="container-x">
+        <SectionHead title="How appointment assistance works" intro="A request is not a booking. This is exactly what happens." />
+        <ol className="grid md:grid-cols-4 gap-x-8 gap-y-8">{STEPS.map((s, i) => (
+          <li key={s.t} className="border-t-2 border-fg pt-4"><span className="font-display text-3xl text-brand">{i + 1}</span><h3 className="text-xl mt-3">{s.t}</h3><p className="text-muted mt-2 text-sm">{s.d}</p></li>))}</ol>
       </div></section>
 
       <section className="section" aria-labelledby="svc-h"><div className="container-x">
         <SectionHead title="Our healthcare consultancy services" />
-        <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">{SERVICES.map((s) => (
-          <li key={s.t}><Link to={s.to} className="card card-link p-6 block h-full"><span className="size-12 rounded-xl bg-gradient-to-br from-brand-soft to-surface-2 text-brand grid place-items-center ring-1 ring-line"><s.icon size={24} strokeWidth={1.6} aria-hidden="true" /></span><h3 className="text-xl mt-4">{s.t}</h3><p className="text-muted text-sm mt-2">{s.d}</p></Link></li>))}</ul>
+        <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-10">{SERVICES.map((s) => (
+          <li key={s.t}><Link to={s.to} className="group block py-6 border-b border-line"><h3 className="text-xl flex items-start justify-between gap-3 group-hover:text-brand">{s.t}<ArrowUpRight size={18} className="mt-1 shrink-0 text-muted group-hover:text-brand" aria-hidden="true" /></h3><p className="text-muted text-sm mt-2">{s.d}</p></Link></li>))}</ul>
       </div></section>
 
-      <section className="bg-navy text-white relative overflow-hidden" aria-labelledby="intl-h"><GlobeArt className="absolute -right-24 -top-10 w-[26rem] opacity-30 pointer-events-none hidden md:block" /><div className="container-x py-16 grid lg:grid-cols-2 gap-10 items-center relative">
+      <section className="grain bg-navy text-white relative overflow-hidden" aria-labelledby="intl-h"><GlobeArt className="absolute -right-20 -top-16 w-[28rem] opacity-60 pointer-events-none hidden md:block" /><div className="container-x py-16 grid lg:grid-cols-2 gap-10 items-center relative">
         <div><h2 id="intl-h" className="text-3xl sm:text-4xl">Care across borders, explained clearly</h2>
           <p className="mt-4 text-white/80 max-w-xl">Seeking treatment in another country raises practical questions about records, language, travel and follow-up. We help you ask the right ones and coordinate with providers.</p>
           <Link to="/services/international-patient/" className="btn btn-primary mt-6">International patient assistance</Link></div>
-        <ul className="grid sm:grid-cols-2 gap-4 text-sm">{[[Languages, 'Doctors filtered by consultation language'], [Stethoscope, 'Teleconsultation options where offered'], [Plane, 'Guidance on preparing to travel for care'], [FileSearch, 'Second opinion coordination']].map(([I, t]) => { const Ic = I as typeof Plane; return (
-          <li key={t as string} className="border border-white/20 bg-white/5 backdrop-blur rounded-xl p-4 flex gap-3"><Ic size={20} className="text-[#2dd4bf] shrink-0" aria-hidden="true" />{t as string}</li>) })}</ul>
+        <ul className="text-sm border-t border-white/20">{[[Languages, 'Doctors filtered by consultation language'], [Stethoscope, 'Teleconsultation options where offered'], [Plane, 'Guidance on preparing to travel for care'], [FileSearch, 'Second opinion coordination']].map(([I, t]) => { const Ic = I as typeof Plane; return (
+          <li key={t as string} className="border-b border-white/20 py-4 flex gap-3 items-center"><Ic size={19} className="text-[#7fd8cc] shrink-0" aria-hidden="true" />{t as string}</li>) })}</ul>
       </div></section>
 
-      <section className="section" aria-labelledby="why-h"><div className="container-x">
-        <SectionHead title="Why people use mydoctar" />
-        <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">{WHY.map((w) => (
-          <li key={w.t}><span className="size-12 rounded-xl bg-gradient-to-br from-brand-soft to-surface-2 text-brand grid place-items-center ring-1 ring-line"><w.icon size={24} strokeWidth={1.6} aria-hidden="true" /></span><h3 className="text-xl mt-3">{w.t}</h3><p className="text-sm text-muted mt-2">{w.d}</p></li>))}</ul>
+      <section className="section" aria-labelledby="why-h"><div className="container-x grid lg:grid-cols-[1fr_2fr] gap-10">
+        <h2 id="why-h" className="text-3xl sm:text-4xl self-start">Why people use mydoctar</h2>
+        <dl className="border-t border-line">{WHY.map((w) => (
+          <div key={w.t} className="grid sm:grid-cols-[14rem_1fr] gap-x-8 gap-y-1 py-5 border-b border-line"><dt className="font-display text-xl">{w.t}</dt><dd className="text-muted">{w.d}</dd></div>))}</dl>
       </div></section>
 
-      <section className="section bg-surface-2" aria-labelledby="kb-h"><div className="container-x">
+      <section className="section bg-surface-2/60 border-y border-line" aria-labelledby="kb-h"><div className="container-x">
         <SectionHead title="Health Knowledge Centre" intro="Educational guides for choosing doctors, hospitals and care abroad." action={<Link className="btn btn-outline" to="/health-library/">All articles <ArrowRight size={16} aria-hidden="true" /></Link>} />
         {arts.data && <ul className="grid md:grid-cols-3 gap-5">{arts.data.slice(0, 3).map((a) => (
           <li key={a.id}><Link to={`/health-library/${a.slug}/`} className="card card-link p-6 block h-full"><p className="text-sm text-brand font-semibold">{a.category}</p><h3 className="text-xl mt-2">{a.title}</h3><p className="text-sm text-muted mt-2">{a.summary}</p><p className="text-xs text-muted mt-4">{a.readMinutes} min read</p></Link></li>))}</ul>}
       </div></section>
 
       <section className="section" aria-labelledby="faq-h"><div className="container-x grid lg:grid-cols-[1fr_2fr] gap-10">
-        <div className="rule-heading self-start"><h2 id="faq-h" className="text-3xl">Frequently asked questions</h2></div>
+        <h2 id="faq-h" className="text-3xl sm:text-4xl self-start">Frequently asked questions</h2>
         <div className="border-t border-line">{faqs.data?.slice(0, 6).map((f) => (
           <details key={f.question} className="border-b border-line group py-4"><summary className="font-semibold cursor-pointer list-none flex justify-between gap-4">{f.question}<span className="text-brand group-open:rotate-45 transition-transform text-xl leading-none" aria-hidden="true">+</span></summary><p className="mt-3 text-muted max-w-[65ch]">{f.answer}</p></details>))}</div>
       </div></section>
