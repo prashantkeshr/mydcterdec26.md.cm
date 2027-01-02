@@ -49,7 +49,7 @@ export function Breadcrumbs({ items }: { items: { name: string; to?: string }[] 
 
 export function PageHeader({ title, intro, crumbs, children }: { title: string; intro?: ReactNode; crumbs?: { name: string; to?: string }[]; children?: ReactNode }) {
   return (
-    <header className="grain bg-navy text-white relative overflow-hidden">
+    <header className="grain bg-gradient-to-r from-navy via-navy to-navy-2 text-white relative overflow-hidden">
       <PatternBand className="absolute inset-y-0 right-0 h-full w-2/3 max-w-2xl pointer-events-none hidden sm:block" />
       <div className="container-x py-10 lg:py-14 relative">
         {crumbs && <div className="mb-5 [&_*]:!text-white/70 [&_[aria-current]]:!text-white"><Breadcrumbs items={crumbs} /></div>}

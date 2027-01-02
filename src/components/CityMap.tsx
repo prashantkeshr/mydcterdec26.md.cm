@@ -16,7 +16,7 @@ export default function CityMap({ cities, counts, decorative = false, className 
       </g>
       {cities.map((c) => {
         const n = counts?.[c.id]
-        const dot = <g><circle cx={px(c.lng)} cy={py(c.lat)} r={decorative ? 3 : 4.5} fill="#2dd4bf" /><circle cx={px(c.lng)} cy={py(c.lat)} r={decorative ? 8 : 10} fill="none" stroke="#2dd4bf" strokeOpacity=".4" />
+        const dot = <g><circle cx={px(c.lng)} cy={py(c.lat)} r={decorative ? 3 : 4.5} fill="#5fd3c2" /><circle cx={px(c.lng)} cy={py(c.lat)} r={decorative ? 8 : 10} fill="none" stroke="#5fd3c2" strokeOpacity=".4" />
           {!decorative && <text x={px(c.lng) + 12} y={py(c.lat) + 4} fontSize="11" fill="currentColor">{c.name}{n != null ? ` (${n})` : ''}</text>}</g>
         return decorative ? <g key={c.id}>{dot}</g> : <Link key={c.id} to={`/doctors/?city=${c.id}`}><title>{c.name}</title>{dot}</Link>
       })}

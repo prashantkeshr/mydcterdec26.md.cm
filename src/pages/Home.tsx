@@ -50,7 +50,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="grain bg-surface-2/60 border-b border-line" aria-labelledby="hero-h">
+      <section className="grain bg-gradient-to-br from-brand-soft via-bg to-accent-soft/50 pb-14 lg:pb-20" aria-labelledby="hero-h">
         <div className="container-x py-12 lg:py-20 grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-center">
           <div className="hero-rise">
             <h1 id="hero-h" className="text-[2.6rem] sm:text-5xl lg:text-[3.6rem]">Find the right doctor, in the right hospital, wherever you are.</h1>
@@ -74,6 +74,13 @@ export default function Home() {
           <HeroArt className="w-full h-auto max-w-md mx-auto lg:max-w-none" />
         </div>
       </section>
+
+      <section className="relative z-10 -mt-10 lg:-mt-14" aria-label="The directory at a glance"><div className="container-x">
+        <dl className="card grid grid-cols-2 lg:grid-cols-4 gap-y-6 p-6 lg:p-8 shadow-[0_24px_48px_-28px_rgba(10,42,79,.45)]">
+          {[[real.length, 'Doctors listed'], [tax.hospitals.filter((h) => !h.isDemo).length, 'Hospitals and clinics'], [liveCities.length, 'Jharkhand cities covered'], [tax.specialties.length, 'Medical specialties']].map(([n, l], i) => (
+            <div key={l as string} className={`px-4 lg:px-8 ${i > 0 ? 'lg:border-l border-line' : ''} ${i % 2 ? 'border-l border-line' : ''}`}><dd className="font-display text-4xl lg:text-5xl text-brand">{(n as number).toLocaleString('en-IN')}</dd><dt className="text-sm text-muted mt-1">{l as string}</dt></div>))}
+        </dl>
+      </div></section>
 
       <section className="section" aria-labelledby="spec-h"><div className="container-x">
         <SectionHead title="Popular medical specialties" intro="Start from the area of medicine you need." action={<Link className="btn btn-outline" to="/specialties/">All specialties <ArrowRight size={16} aria-hidden="true" /></Link>} />
@@ -122,7 +129,7 @@ export default function Home() {
           <p className="mt-4 text-white/80 max-w-xl">Seeking treatment in another country raises practical questions about records, language, travel and follow-up. We help you ask the right ones and coordinate with providers.</p>
           <Link to="/services/international-patient/" className="btn btn-primary mt-6">International patient assistance</Link></div>
         <ul className="text-sm border-t border-white/20">{[[Languages, 'Doctors filtered by consultation language'], [Stethoscope, 'Teleconsultation options where offered'], [Plane, 'Guidance on preparing to travel for care'], [FileSearch, 'Second opinion coordination']].map(([I, t]) => { const Ic = I as typeof Plane; return (
-          <li key={t as string} className="border-b border-white/20 py-4 flex gap-3 items-center"><Ic size={19} className="text-[#7fd8cc] shrink-0" aria-hidden="true" />{t as string}</li>) })}</ul>
+          <li key={t as string} className="border-b border-white/20 py-4 flex gap-3 items-center"><Ic size={19} className="text-[#5fd3c2] shrink-0" aria-hidden="true" />{t as string}</li>) })}</ul>
       </div></section>
 
       <section className="section" aria-labelledby="why-h"><div className="container-x grid lg:grid-cols-[1fr_2fr] gap-10">

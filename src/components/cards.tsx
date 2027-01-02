@@ -4,7 +4,7 @@ import { Building2, Check, Clock, Globe2, GitCompareArrows, MapPin, Video } from
 import type { DoctorIndex, HospitalIndex, Specialty } from '@/types/schemas'
 import { useTax } from '@/context/useTax'
 import { useApp } from '@/context/AppContext'
-import { HospitalBanner } from './art'
+import { DeptBadge, HospitalBanner } from './art'
 import { Avatar, DemoBadge, SpecialtyIcon, VerificationBadge } from './ui'
 import { HOSPITAL_CATEGORY_LABEL, SITE } from '@/config/site'
 import { join } from '@/lib/format'
@@ -73,7 +73,7 @@ export function HospitalCard({ hospital: h, doctorCount }: { hospital: HospitalI
 export function SpecialtyCard({ specialty: s, count }: { specialty: Specialty; count?: number }) {
   return (
     <Link to={`/specialties/${s.slug}/`} className="card card-link p-5 flex gap-4 items-start h-full">
-      <span className="shrink-0 text-brand mt-0.5"><SpecialtyIcon name={s.icon} size={26} /></span>
+      <DeptBadge id={s.id}><SpecialtyIcon name={s.icon} size={24} /></DeptBadge>
       <span>
         <span className="block font-semibold">{s.name}</span>
         <span className="block text-sm text-muted mt-0.5 line-clamp-2">{s.description}</span>

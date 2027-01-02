@@ -7,7 +7,7 @@ import ThemeToggle from './ThemeToggle'
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link to="/" className={`flex items-center gap-2 font-display text-2xl ${light ? 'text-white' : 'text-fg'}`} aria-label={`${SITE.name} home`}>
-      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b2545" /><path d="M16 7v18M7 16h18" stroke="#2dd4bf" strokeWidth="3.2" strokeLinecap="round" /></svg>
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b2545" /><path d="M16 7v18M7 16h18" stroke="#5fd3c2" strokeWidth="3.2" strokeLinecap="round" /></svg>
       <span>{SITE.name}</span>
     </Link>
   )
