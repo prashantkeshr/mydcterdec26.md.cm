@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26",
+ "generatedAt": "2027-01-02",
  "partitions": {
   "india": "doctors-india.json",
   "global": "doctors-global.json",
@@ -8978,6 +8978,2134 @@
    ],
    "experienceYears": null,
    "qualifications": [],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vijay-kumar-mishra",
+   "slug": "dr-vijay-kumar-mishra",
+   "name": "Dr. Vijay Kumar Mishra",
+   "title": "Chairman, Critical Care, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "FRCA",
+    "FICCM"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-tejveer-singh",
+   "slug": "dr-tejveer-singh",
+   "name": "Dr. Tejveer Singh",
+   "title": "Consultant and HOD, Respiratory, Sleep Medicine and Interventional Pulmonology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Pulmonary Medicine)",
+    "Fellowship in Interventional Pulmonology"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-a-nilekya-naidu",
+   "slug": "dr-a-nilekya-naidu",
+   "name": "Dr. A Nilekya Naidu",
+   "title": "Consultant, Internal Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (General Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-abhinav-mishra",
+   "slug": "dr-abhinav-mishra",
+   "name": "Dr. Abhinav Mishra",
+   "title": "Consultant, Orthopaedics, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)",
+    "DNB (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-aman-sainky",
+   "slug": "dr-aman-sainky",
+   "name": "Dr. Aman Sainky",
+   "title": "Consultant, Obstetrics and Gynaecology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB",
+    "FMAS",
+    "CIMP"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amar-prem",
+   "slug": "dr-amar-prem",
+   "name": "Dr. Amar Prem",
+   "title": "Consultant, Surgical Oncology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Surgical Oncology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amit-kumar-ranchi",
+   "slug": "dr-amit-kumar-ranchi",
+   "name": "Dr. Amit Kumar",
+   "title": "Senior Consultant, Neurosurgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "MCh"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amit-prakash-chandra",
+   "slug": "dr-amit-prakash-chandra",
+   "name": "Dr. Amit Prakash Chandra",
+   "title": "Senior Consultant, Cardiac Anaesthesiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Anaesthesiology)",
+    "FNB"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anjana-gandhi",
+   "slug": "dr-anjana-gandhi",
+   "name": "Dr. Anjana Gandhi",
+   "title": "Senior Consultant, General Surgery, Laser and Laparoscopic Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "DGO"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-antriksh-kumar",
+   "slug": "dr-antriksh-kumar",
+   "name": "Dr. Antriksh Kumar",
+   "title": "Consultant, Gastroenterology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "DM"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-archana-kumari-ranchi",
+   "slug": "dr-archana-kumari-ranchi",
+   "name": "Dr. Archana Kumari",
+   "title": "Consultant, Ophthalmology and Retina Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "FVRS (Fellowship in Vitreous Retina Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-deepak-chandra-prakash",
+   "slug": "dr-deepak-chandra-prakash",
+   "name": "Dr. Deepak Chandra Prakash",
+   "title": "Senior Consultant, Neurology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Neurology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-deepak-kumar-ranchi",
+   "slug": "dr-deepak-kumar-ranchi",
+   "name": "Dr. Deepak Kumar",
+   "title": "Consultant, Cardiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)",
+    "DM (Cardiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-gaganjot-kaur",
+   "slug": "dr-gaganjot-kaur",
+   "name": "Dr. Gaganjot Kaur",
+   "title": "Consultant and HOD, Internal Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-gautam-chandra",
+   "slug": "dr-gautam-chandra",
+   "name": "Dr. Gautam Chandra",
+   "title": "Senior Consultant, General and Minimal Invasive Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "Fellowship in Minimal Access Surgery"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kumar-prateek",
+   "slug": "dr-kumar-prateek",
+   "name": "Dr. Kumar Prateek",
+   "title": "Consultant, Dermatology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Dermatology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-kumar-ujjwal",
+   "slug": "dr-kumar-ujjwal",
+   "name": "Dr. Kumar Ujjwal",
+   "title": "Consultant, Cardiothoracic and Vascular Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DrNB (Cardiovascular and Thoracic Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-manoj-kumar-ray",
+   "slug": "dr-manoj-kumar-ray",
+   "name": "Dr. Manoj Kumar Ray",
+   "title": "Consultant, Critical Care Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Anaesthesiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-nidhi-jha",
+   "slug": "dr-nidhi-jha",
+   "name": "Dr. Nidhi Jha",
+   "title": "Associate Consultant, Internal Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (General Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-pankaj-kumar-mishra",
+   "slug": "dr-pankaj-kumar-mishra",
+   "name": "Dr. Pankaj Kumar Mishra",
+   "title": "Senior Consultant, Nephrology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "DNB"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rajesh-kumar-singh",
+   "slug": "dr-rajesh-kumar-singh",
+   "name": "Dr. Rajesh Kumar Singh",
+   "title": "Senior Consultant, Critical Care Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Internal Medicine)",
+    "FNB (Critical Care Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rakesh-agarwal",
+   "slug": "dr-rakesh-agarwal",
+   "name": "Dr. Rakesh Agarwal",
+   "title": "Senior Consultant, Orthopaedics, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rakhi-jha",
+   "slug": "dr-rakhi-jha",
+   "name": "Dr. Rakhi Jha",
+   "title": "Consultant, ENT, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DORL",
+    "DNB (ENT)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rashmi-singh",
+   "slug": "dr-rashmi-singh",
+   "name": "Dr. Rashmi Singh",
+   "title": "Consultant, Obstetrics and Gynaecology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Obstetrics and Gynaecology)",
+    "FMAS",
+    "DMAS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ritika",
+   "slug": "dr-ritika",
+   "name": "Dr. Ritika",
+   "title": "Consultant, Ophthalmology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Ophthalmology)",
+    "Fellowship in Vitreoretina (FMRF)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rohit-keshav",
+   "slug": "dr-rohit-keshav",
+   "name": "Dr. Rohit Keshav",
+   "title": "Consultant, Neurology and Movement Disorders, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)",
+    "DM (Neurology)",
+    "Post-Doctoral Fellowship in Parkinson's Disease and Movement Disorders"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rohit-kumar",
+   "slug": "dr-rohit-kumar",
+   "name": "Dr. Rohit Kumar",
+   "title": "Consultant, Cardiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "DM (Cardiology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-samir-saurabh",
+   "slug": "dr-samir-saurabh",
+   "name": "Dr. Samir Saurabh",
+   "title": "Consultant, Anaesthesia and Pain Management, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Anaesthesiology)",
+    "Fellowship in Advanced Regional Anaesthesia and Perioperative Pain Management",
+    "Fellowship in Interventional Pain Management"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-satish-sharma",
+   "slug": "dr-satish-sharma",
+   "name": "Dr. Satish Sharma",
+   "title": "Consultant, Medical Oncology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Medicine)",
+    "DM (Medical Oncology)",
+    "ECMO (European Certified Medical Oncologist)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-saurabh-toppo",
+   "slug": "dr-saurabh-toppo",
+   "name": "Dr. Saurabh Toppo",
+   "title": "Consultant, Anaesthesiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Anaesthesia)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-shailendra-mohan-shukla",
+   "slug": "dr-shailendra-mohan-shukla",
+   "name": "Dr. Shailendra Mohan Shukla",
+   "title": "Senior Consultant, Urology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Urology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-siddharth-kumar",
+   "slug": "dr-siddharth-kumar",
+   "name": "Dr. Siddharth Kumar",
+   "title": "Senior Consultant, Urology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (General Surgery)",
+    "MCh (Urology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vikram-singh",
+   "slug": "dr-vikram-singh",
+   "name": "Dr. Vikram Singh",
+   "title": "Senior Consultant, Neurosurgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MCh (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vinod-kumar",
+   "slug": "dr-vinod-kumar",
+   "name": "Dr. Vinod Kumar",
+   "title": "Consultant, Paediatrics, Manipal Hospitals Ranchi",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DCH",
+    "Fellowship in Neonatology",
+    "PGPN"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ashutosh-charan",
+   "slug": "dr-ashutosh-charan",
+   "name": "Dr. Ashutosh Charan",
+   "title": "Internal Medicine, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mohit-narayan",
+   "slug": "dr-mohit-narayan",
+   "name": "Dr. Mohit Narayan",
+   "title": "Internal Medicine, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-r-k-maroo",
+   "slug": "dr-r-k-maroo",
+   "name": "Dr. R. K. Maroo",
+   "title": "General Surgery, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Surgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-r-s-das",
+   "slug": "dr-r-s-das",
+   "name": "Dr. R. S. Das",
+   "title": "General Surgery, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS (Hons)",
+    "MS (General Surgery)",
+    "FICS"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-r-p-shrivastva",
+   "slug": "dr-r-p-shrivastva",
+   "name": "Dr. R. P. Shrivastva",
+   "title": "General Surgery, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MS",
+    "FRCS (England)",
+    "FRCS (Glasgow)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anju-kumar",
+   "slug": "dr-anju-kumar",
+   "name": "Dr. Anju Kumar",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Obstetrics and Gynaecology)",
+    "DGO"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rashmi-rai",
+   "slug": "dr-rashmi-rai",
+   "name": "Dr. Rashmi Rai",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MRCOG"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mukta-narayan",
+   "slug": "dr-mukta-narayan",
+   "name": "Dr. Mukta Narayan",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DGO"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sakshi-singh",
+   "slug": "dr-sakshi-singh",
+   "name": "Dr. Sakshi Singh",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS (Gold Medal)",
+    "MS (Obstetrics and Gynaecology)",
+    "DNB (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vipula-verma",
+   "slug": "dr-vipula-verma",
+   "name": "Dr. Vipula Verma",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-agnes-minz",
+   "slug": "dr-agnes-minz",
+   "name": "Dr. Agnes Minz",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DGO",
+    "DNB"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ajit-sahay",
+   "slug": "dr-ajit-sahay",
+   "name": "Dr. Ajit Sahay",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "MAP",
+    "FCCP"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anitabh-kumar",
+   "slug": "dr-anitabh-kumar",
+   "name": "Dr. Anitabh Kumar",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Paediatrics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-amit-mohan",
+   "slug": "dr-amit-mohan",
+   "name": "Dr. Amit Mohan",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DCH",
+    "MRCPCH (UK)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-mahesh-kumar",
+   "slug": "dr-mahesh-kumar",
+   "name": "Dr. Mahesh Kumar",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Paediatrics)",
+    "Fellowship in Neonatology (IAP)",
+    "PGPN"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-purva",
+   "slug": "dr-purva",
+   "name": "Dr. Purva",
+   "title": "Dermatology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS (Hons)",
+    "DVD"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-pankaj-chaudhary",
+   "slug": "dr-pankaj-chaudhary",
+   "name": "Dr. Pankaj Chaudhary",
+   "title": "Orthopaedics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Orthopaedics)",
+    "DNB (Orthopaedics)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-rohit-kumar-rungta",
+   "slug": "dr-rohit-kumar-rungta",
+   "name": "Dr. Rohit Kumar Rungta",
+   "title": "Orthopaedics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Orthopaedics)",
+    "D.Ortho",
+    "Fellowship in Knee and Hip Replacement"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anup-kumar-sahu",
+   "slug": "dr-anup-kumar-sahu",
+   "name": "Dr. Anup Kumar Sahu",
+   "title": "Urology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "FICS",
+    "DNB (Urology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ajay-chhabra",
+   "slug": "dr-ajay-chhabra",
+   "name": "Dr. Ajay Chhabra",
+   "title": "Diabetology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "Diploma in Diabetology"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-varun-kumar",
+   "slug": "dr-varun-kumar",
+   "name": "Dr. Varun Kumar",
+   "title": "Cardiology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD",
+    "DM"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-anil-kumar-ranchi",
+   "slug": "dr-anil-kumar-ranchi",
+   "name": "Dr. Anil Kumar",
+   "title": "Psychiatry, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Psychiatry)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-r-k-jha",
+   "slug": "dr-r-k-jha",
+   "name": "Dr. R. K. Jha",
+   "title": "ENT, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (ENT)",
+    "Fellowship in Functional Endoscopic Sinus Surgery"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-tarun-kumar-adukia",
+   "slug": "dr-tarun-kumar-adukia",
+   "name": "Dr. Tarun Kumar Adukia",
+   "title": "Neurosurgery, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS",
+    "DNB",
+    "MNAMS",
+    "MCh"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-ajay-kumar-ranchi",
+   "slug": "dr-ajay-kumar-ranchi",
+   "name": "Dr. Ajay Kumar",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DCH",
+    "DNB"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-arvind-c-mangal",
+   "slug": "dr-arvind-c-mangal",
+   "name": "Dr. Arvind C. Mangal",
+   "title": "Nephrology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Medicine)",
+    "DNB (Nephrology)",
+    "Fellow, American Society of Nephrology"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vinay-k-dhandhania",
+   "slug": "dr-vinay-k-dhandhania",
+   "name": "Dr. Vinay K. Dhandhania",
+   "title": "Diabetology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "Diploma in Diabetology"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vivek-raj",
+   "slug": "dr-vivek-raj",
+   "name": "Dr. Vivek Raj",
+   "title": "Neurosurgery, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Neurosurgery)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-chandra-kiran",
+   "slug": "dr-chandra-kiran",
+   "name": "Dr. Chandra Kiran",
+   "title": "Psychiatry, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-richa-katiyar-agrawal",
+   "slug": "dr-richa-katiyar-agrawal",
+   "name": "Dr. Richa Katiyar Agrawal",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DGO",
+    "MS (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-siddharth-jain-patodi",
+   "slug": "dr-siddharth-jain-patodi",
+   "name": "Dr. Siddharth Jain Patodi",
+   "title": "Paediatrics and Paediatric Gastroenterology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DNB (Paediatrics and Neonatology)",
+    "Fellowship in Paediatric Gastroenterology"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-heena-shadiyah",
+   "slug": "dr-heena-shadiyah",
+   "name": "Dr. Heena Shadiyah",
+   "title": "ENT, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (ENT and Head and Neck Surgery)",
+    "DAA"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-suman-sinha",
+   "slug": "dr-suman-sinha",
+   "name": "Dr. Suman Sinha",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "DGO"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-vinita-gupta",
+   "slug": "dr-vinita-gupta",
+   "name": "Dr. Vinita Gupta",
+   "title": "Obstetrics and Gynaecology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MS (Obstetrics and Gynaecology)",
+    "DNB (Obstetrics and Gynaecology)"
+   ],
+   "conditions": [],
+   "procedures": [],
+   "interests": [],
+   "verificationStatus": "unverified",
+   "partition": "jharkhand",
+   "isDemo": false
+  },
+  {
+   "id": "d-sumedha-gargy",
+   "slug": "dr-sumedha-gargy",
+   "name": "Dr. Sumedha Gargy",
+   "title": "Gynaecological Oncology, Santevita Hospital",
+   "gender": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "cityId": "jh-ranchi",
+   "stateId": "in-jharkhand",
+   "countryId": "india",
+   "languages": [],
+   "consultationTypes": [
+    "in-person"
+   ],
+   "experienceYears": null,
+   "qualifications": [
+    "MBBS",
+    "MD (Obstetrics and Gynaecology)"
+   ],
    "conditions": [],
    "procedures": [],
    "interests": [],

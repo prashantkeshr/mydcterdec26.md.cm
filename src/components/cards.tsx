@@ -30,7 +30,7 @@ export function DoctorCard({ doctor: d, compact = false }: { doctor: DoctorIndex
         <li className="flex gap-2"><MapPin size={15} className="mt-0.5 shrink-0" aria-hidden="true" />{join(city?.name, country?.name)}</li>
         {hosp[0] && <li className="flex gap-2"><Building2 size={15} className="mt-0.5 shrink-0" aria-hidden="true" /><span>{hosp[0].name.replace(/^Demo /, '')}{hosp.length > 1 && ` +${hosp.length - 1} more`}</span></li>}
         {!compact && d.experienceYears != null && <li className="flex gap-2"><Clock size={15} className="mt-0.5 shrink-0" aria-hidden="true" />{d.experienceYears} years (unverified)</li>}
-        {!compact && <li className="flex gap-2"><Globe2 size={15} className="mt-0.5 shrink-0" aria-hidden="true" />{d.languages.join(', ')}</li>}
+        {!compact && d.languages.length > 0 && <li className="flex gap-2"><Globe2 size={15} className="mt-0.5 shrink-0" aria-hidden="true" />{d.languages.join(', ')}</li>}
         {!compact && d.consultationTypes.includes('online') && <li className="flex gap-2"><Video size={15} className="mt-0.5 shrink-0" aria-hidden="true" />Online consultation offered</li>}
       </ul>
       <div className="mt-auto pt-3 border-t border-line flex flex-wrap items-center gap-x-3 gap-y-2 justify-between">

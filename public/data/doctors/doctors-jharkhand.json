@@ -18315,6 +18315,5598 @@
    "imageSource": null,
    "updatedAt": "2026-12-26",
    "partition": "jharkhand"
+  },
+  {
+   "id": "d-vijay-kumar-mishra",
+   "slug": "dr-vijay-kumar-mishra",
+   "isDemo": false,
+   "name": "Dr. Vijay Kumar Mishra",
+   "title": "Chairman, Critical Care, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FRCA",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FICCM",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-tejveer-singh",
+   "slug": "dr-tejveer-singh",
+   "isDemo": false,
+   "name": "Dr. Tejveer Singh",
+   "title": "Consultant and HOD, Respiratory, Sleep Medicine and Interventional Pulmonology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "pulmonology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Pulmonary Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Interventional Pulmonology",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-a-nilekya-naidu",
+   "slug": "dr-a-nilekya-naidu",
+   "isDemo": false,
+   "name": "Dr. A Nilekya Naidu",
+   "title": "Consultant, Internal Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-abhinav-mishra",
+   "slug": "dr-abhinav-mishra",
+   "isDemo": false,
+   "name": "Dr. Abhinav Mishra",
+   "title": "Consultant, Orthopaedics, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": "AIIMS Delhi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Orthopaedics)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-aman-sainky",
+   "slug": "dr-aman-sainky",
+   "isDemo": false,
+   "name": "Dr. Aman Sainky",
+   "title": "Consultant, Obstetrics and Gynaecology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FMAS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "CIMP",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amar-prem",
+   "slug": "dr-amar-prem",
+   "isDemo": false,
+   "name": "Dr. Amar Prem",
+   "title": "Consultant, Surgical Oncology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Surgical Oncology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amit-kumar-ranchi",
+   "slug": "dr-amit-kumar-ranchi",
+   "isDemo": false,
+   "name": "Dr. Amit Kumar",
+   "title": "Senior Consultant, Neurosurgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amit-prakash-chandra",
+   "slug": "dr-amit-prakash-chandra",
+   "isDemo": false,
+   "name": "Dr. Amit Prakash Chandra",
+   "title": "Senior Consultant, Cardiac Anaesthesiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FNB",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anjana-gandhi",
+   "slug": "dr-anjana-gandhi",
+   "isDemo": false,
+   "name": "Dr. Anjana Gandhi",
+   "title": "Senior Consultant, General Surgery, Laser and Laparoscopic Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DGO",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-antriksh-kumar",
+   "slug": "dr-antriksh-kumar",
+   "isDemo": false,
+   "name": "Dr. Antriksh Kumar",
+   "title": "Consultant, Gastroenterology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gastroenterology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-archana-kumari-ranchi",
+   "slug": "dr-archana-kumari-ranchi",
+   "isDemo": false,
+   "name": "Dr. Archana Kumari",
+   "title": "Consultant, Ophthalmology and Retina Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FVRS (Fellowship in Vitreous Retina Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-deepak-chandra-prakash",
+   "slug": "dr-deepak-chandra-prakash",
+   "isDemo": false,
+   "name": "Dr. Deepak Chandra Prakash",
+   "title": "Senior Consultant, Neurology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Neurology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-deepak-kumar-ranchi",
+   "slug": "dr-deepak-kumar-ranchi",
+   "isDemo": false,
+   "name": "Dr. Deepak Kumar",
+   "title": "Consultant, Cardiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Cardiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-gaganjot-kaur",
+   "slug": "dr-gaganjot-kaur",
+   "isDemo": false,
+   "name": "Dr. Gaganjot Kaur",
+   "title": "Consultant and HOD, Internal Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-gautam-chandra",
+   "slug": "dr-gautam-chandra",
+   "isDemo": false,
+   "name": "Dr. Gautam Chandra",
+   "title": "Senior Consultant, General and Minimal Invasive Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Minimal Access Surgery",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kumar-prateek",
+   "slug": "dr-kumar-prateek",
+   "isDemo": false,
+   "name": "Dr. Kumar Prateek",
+   "title": "Consultant, Dermatology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Dermatology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-kumar-ujjwal",
+   "slug": "dr-kumar-ujjwal",
+   "isDemo": false,
+   "name": "Dr. Kumar Ujjwal",
+   "title": "Consultant, Cardiothoracic and Vascular Surgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiothoracic-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DrNB (Cardiovascular and Thoracic Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-manoj-kumar-ray",
+   "slug": "dr-manoj-kumar-ray",
+   "isDemo": false,
+   "name": "Dr. Manoj Kumar Ray",
+   "title": "Consultant, Critical Care Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-nidhi-jha",
+   "slug": "dr-nidhi-jha",
+   "isDemo": false,
+   "name": "Dr. Nidhi Jha",
+   "title": "Associate Consultant, Internal Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (General Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-pankaj-kumar-mishra",
+   "slug": "dr-pankaj-kumar-mishra",
+   "isDemo": false,
+   "name": "Dr. Pankaj Kumar Mishra",
+   "title": "Senior Consultant, Nephrology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rajesh-kumar-singh",
+   "slug": "dr-rajesh-kumar-singh",
+   "isDemo": false,
+   "name": "Dr. Rajesh Kumar Singh",
+   "title": "Senior Consultant, Critical Care Medicine, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "critical-care",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Internal Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FNB (Critical Care Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rakesh-agarwal",
+   "slug": "dr-rakesh-agarwal",
+   "isDemo": false,
+   "name": "Dr. Rakesh Agarwal",
+   "title": "Senior Consultant, Orthopaedics, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rakhi-jha",
+   "slug": "dr-rakhi-jha",
+   "isDemo": false,
+   "name": "Dr. Rakhi Jha",
+   "title": "Consultant, ENT, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DORL",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (ENT)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rashmi-singh",
+   "slug": "dr-rashmi-singh",
+   "isDemo": false,
+   "name": "Dr. Rashmi Singh",
+   "title": "Consultant, Obstetrics and Gynaecology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FMAS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DMAS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ritika",
+   "slug": "dr-ritika",
+   "isDemo": false,
+   "name": "Dr. Ritika",
+   "title": "Consultant, Ophthalmology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ophthalmology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Ophthalmology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Vitreoretina (FMRF)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rohit-keshav",
+   "slug": "dr-rohit-keshav",
+   "isDemo": false,
+   "name": "Dr. Rohit Keshav",
+   "title": "Consultant, Neurology and Movement Disorders, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Neurology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Post-Doctoral Fellowship in Parkinson's Disease and Movement Disorders",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rohit-kumar",
+   "slug": "dr-rohit-kumar",
+   "isDemo": false,
+   "name": "Dr. Rohit Kumar",
+   "title": "Consultant, Cardiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Cardiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-samir-saurabh",
+   "slug": "dr-samir-saurabh",
+   "isDemo": false,
+   "name": "Dr. Samir Saurabh",
+   "title": "Consultant, Anaesthesia and Pain Management, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesiology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Advanced Regional Anaesthesia and Perioperative Pain Management",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Interventional Pain Management",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-satish-sharma",
+   "slug": "dr-satish-sharma",
+   "isDemo": false,
+   "name": "Dr. Satish Sharma",
+   "title": "Consultant, Medical Oncology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM (Medical Oncology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "ECMO (European Certified Medical Oncologist)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-saurabh-toppo",
+   "slug": "dr-saurabh-toppo",
+   "isDemo": false,
+   "name": "Dr. Saurabh Toppo",
+   "title": "Consultant, Anaesthesiology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "anaesthesiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Anaesthesia)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-shailendra-mohan-shukla",
+   "slug": "dr-shailendra-mohan-shukla",
+   "isDemo": false,
+   "name": "Dr. Shailendra Mohan Shukla",
+   "title": "Senior Consultant, Urology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Urology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-siddharth-kumar",
+   "slug": "dr-siddharth-kumar",
+   "isDemo": false,
+   "name": "Dr. Siddharth Kumar",
+   "title": "Senior Consultant, Urology, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh (Urology)",
+     "institution": "AIIMS Rishikesh",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vikram-singh",
+   "slug": "dr-vikram-singh",
+   "isDemo": false,
+   "name": "Dr. Vikram Singh",
+   "title": "Senior Consultant, Neurosurgery, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MCh (Neurosurgery)",
+     "institution": "NIMHANS",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vinod-kumar",
+   "slug": "dr-vinod-kumar",
+   "isDemo": false,
+   "name": "Dr. Vinod Kumar",
+   "title": "Consultant, Paediatrics, Manipal Hospitals Ranchi",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DCH",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Neonatology",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "PGPN",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-cur-manipal-hospitals-ranchi"
+   ],
+   "locations": [
+    {
+     "label": "Manipal Hospitals, Ranchi",
+     "hospitalId": "h-cur-manipal-hospitals-ranchi",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+     "retrievedAt": "2027-01-02",
+     "note": "Manipal Hospitals Ranchi: official doctors list"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ashutosh-charan",
+   "slug": "dr-ashutosh-charan",
+   "isDemo": false,
+   "name": "Dr. Ashutosh Charan",
+   "title": "Internal Medicine, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "PMCH Dhanbad",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": "RIMS",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mohit-narayan",
+   "slug": "dr-mohit-narayan",
+   "isDemo": false,
+   "name": "Dr. Mohit Narayan",
+   "title": "Internal Medicine, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-medicine",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-r-k-maroo",
+   "slug": "dr-r-k-maroo",
+   "isDemo": false,
+   "name": "Dr. R. K. Maroo",
+   "title": "General Surgery, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Surgery)",
+     "institution": "Tribhuvan University Teaching Hospital, Kathmandu",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-r-s-das",
+   "slug": "dr-r-s-das",
+   "isDemo": false,
+   "name": "Dr. R. S. Das",
+   "title": "General Surgery, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS (Hons)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (General Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FICS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-r-p-shrivastva",
+   "slug": "dr-r-p-shrivastva",
+   "isDemo": false,
+   "name": "Dr. R. P. Shrivastva",
+   "title": "General Surgery, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "general-surgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MS",
+     "institution": "Banaras Hindu University",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FRCS (England)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FRCS (Glasgow)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anju-kumar",
+   "slug": "dr-anju-kumar",
+   "isDemo": false,
+   "name": "Dr. Anju Kumar",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "NHL Medical College, Ahmedabad",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Obstetrics and Gynaecology)",
+     "institution": "University of Gujarat",
+     "country": "India",
+     "year": 1998
+    },
+    {
+     "degree": "DGO",
+     "institution": "University of Gujarat",
+     "country": "India",
+     "year": 1997
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rashmi-rai",
+   "slug": "dr-rashmi-rai",
+   "isDemo": false,
+   "name": "Dr. Rashmi Rai",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Patna Medical College",
+     "country": "India",
+     "year": 1978
+    },
+    {
+     "degree": "MRCOG",
+     "institution": "London",
+     "country": "India",
+     "year": 1986
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mukta-narayan",
+   "slug": "dr-mukta-narayan",
+   "isDemo": false,
+   "name": "Dr. Mukta Narayan",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Patna Medical College",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DGO",
+     "institution": "Patna Medical College",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sakshi-singh",
+   "slug": "dr-sakshi-singh",
+   "isDemo": false,
+   "name": "Dr. Sakshi Singh",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS (Gold Medal)",
+     "institution": "Kolkata",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Obstetrics and Gynaecology)",
+     "institution": "Kolkata",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vipula-verma",
+   "slug": "dr-vipula-verma",
+   "isDemo": false,
+   "name": "Dr. Vipula Verma",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Nalanda Medical College, Patna",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-agnes-minz",
+   "slug": "dr-agnes-minz",
+   "isDemo": false,
+   "name": "Dr. Agnes Minz",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Lady Hardinge Medical College",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DGO",
+     "institution": "Lady Hardinge Medical College",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB",
+     "institution": "St. Stephen's Hospital, Delhi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ajit-sahay",
+   "slug": "dr-ajit-sahay",
+   "isDemo": false,
+   "name": "Dr. Ajit Sahay",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MAP",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FCCP",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anitabh-kumar",
+   "slug": "dr-anitabh-kumar",
+   "isDemo": false,
+   "name": "Dr. Anitabh Kumar",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Paediatrics)",
+     "institution": "PMCH Patna",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-amit-mohan",
+   "slug": "dr-amit-mohan",
+   "isDemo": false,
+   "name": "Dr. Amit Mohan",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DCH",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MRCPCH (UK)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-mahesh-kumar",
+   "slug": "dr-mahesh-kumar",
+   "isDemo": false,
+   "name": "Dr. Mahesh Kumar",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "VMMC and Safdarjung Hospital, New Delhi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Paediatrics)",
+     "institution": "Dr. RML Hospital, New Delhi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Neonatology (IAP)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "PGPN",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-purva",
+   "slug": "dr-purva",
+   "isDemo": false,
+   "name": "Dr. Purva",
+   "title": "Dermatology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "dermatology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS (Hons)",
+     "institution": "PMCH Dhanbad",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DVD",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-pankaj-chaudhary",
+   "slug": "dr-pankaj-chaudhary",
+   "isDemo": false,
+   "name": "Dr. Pankaj Chaudhary",
+   "title": "Orthopaedics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Shri Siddhartha Medical College",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Orthopaedics)",
+     "institution": "BGH Bokaro",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Orthopaedics)",
+     "institution": "BGH Bokaro",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-rohit-kumar-rungta",
+   "slug": "dr-rohit-kumar-rungta",
+   "isDemo": false,
+   "name": "Dr. Rohit Kumar Rungta",
+   "title": "Orthopaedics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "orthopaedics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "M.S. Ramaiah Medical College, Bangalore",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Orthopaedics)",
+     "institution": "Hardikar Hospital, Pune",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "D.Ortho",
+     "institution": "J.J.M. Medical College, Davangere",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Knee and Hip Replacement",
+     "institution": "Shalby Hospital, Ahmedabad",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anup-kumar-sahu",
+   "slug": "dr-anup-kumar-sahu",
+   "isDemo": false,
+   "name": "Dr. Anup Kumar Sahu",
+   "title": "Urology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "urology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RMCH",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": "MAHE, Manipal",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "FICS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Urology)",
+     "institution": "National Board, Delhi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ajay-chhabra",
+   "slug": "dr-ajay-chhabra",
+   "isDemo": false,
+   "name": "Dr. Ajay Chhabra",
+   "title": "Diabetology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Diploma in Diabetology",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-varun-kumar",
+   "slug": "dr-varun-kumar",
+   "isDemo": false,
+   "name": "Dr. Varun Kumar",
+   "title": "Cardiology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "cardiology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Calcutta National Medical College",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": "IPGME&R, Kolkata",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DM",
+     "institution": "LPS Institute of Cardiology, Kanpur",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-anil-kumar-ranchi",
+   "slug": "dr-anil-kumar-ranchi",
+   "isDemo": false,
+   "name": "Dr. Anil Kumar",
+   "title": "Psychiatry, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Psychiatry)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-r-k-jha",
+   "slug": "dr-r-k-jha",
+   "isDemo": false,
+   "name": "Dr. R. K. Jha",
+   "title": "ENT, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (ENT)",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Functional Endoscopic Sinus Surgery",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-tarun-kumar-adukia",
+   "slug": "dr-tarun-kumar-adukia",
+   "isDemo": false,
+   "name": "Dr. Tarun Kumar Adukia",
+   "title": "Neurosurgery, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MNAMS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MCh",
+     "institution": "PGI Chandigarh",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-ajay-kumar-ranchi",
+   "slug": "dr-ajay-kumar-ranchi",
+   "isDemo": false,
+   "name": "Dr. Ajay Kumar",
+   "title": "Paediatrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "M.A.M. College, New Delhi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DCH",
+     "institution": "New Delhi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB",
+     "institution": "JGH, New Delhi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-arvind-c-mangal",
+   "slug": "dr-arvind-c-mangal",
+   "isDemo": false,
+   "name": "Dr. Arvind C. Mangal",
+   "title": "Nephrology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "nephrology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Medicine)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Nephrology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellow, American Society of Nephrology",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vinay-k-dhandhania",
+   "slug": "dr-vinay-k-dhandhania",
+   "isDemo": false,
+   "name": "Dr. Vinay K. Dhandhania",
+   "title": "Diabetology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "endocrinology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "University of Mumbai",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Diploma in Diabetology",
+     "institution": "University of Mumbai",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vivek-raj",
+   "slug": "dr-vivek-raj",
+   "isDemo": false,
+   "name": "Dr. Vivek Raj",
+   "title": "Neurosurgery, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "neurosurgery",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Kasturba Medical College, Manipal",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Neurosurgery)",
+     "institution": "SSSIHMS, Bangalore",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-chandra-kiran",
+   "slug": "dr-chandra-kiran",
+   "isDemo": false,
+   "name": "Dr. Chandra Kiran",
+   "title": "Psychiatry, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "psychiatry",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "RIMS Ranchi",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD",
+     "institution": "RINPAS, Ranchi",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-richa-katiyar-agrawal",
+   "slug": "dr-richa-katiyar-agrawal",
+   "isDemo": false,
+   "name": "Dr. Richa Katiyar Agrawal",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DGO",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-siddharth-jain-patodi",
+   "slug": "dr-siddharth-jain-patodi",
+   "isDemo": false,
+   "name": "Dr. Siddharth Jain Patodi",
+   "title": "Paediatrics and Paediatric Gastroenterology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "paediatrics",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "KIMS, Bhubaneswar",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Paediatrics and Neonatology)",
+     "institution": "VPIMS, Lucknow",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "Fellowship in Paediatric Gastroenterology",
+     "institution": "ISPGHAN",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-heena-shadiyah",
+   "slug": "dr-heena-shadiyah",
+   "isDemo": false,
+   "name": "Dr. Heena Shadiyah",
+   "title": "ENT, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "ent",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (ENT and Head and Neck Surgery)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DAA",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-suman-sinha",
+   "slug": "dr-suman-sinha",
+   "isDemo": false,
+   "name": "Dr. Suman Sinha",
+   "title": "Obstetrics, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": "Patna Medical College",
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DGO",
+     "institution": "RIMS",
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-vinita-gupta",
+   "slug": "dr-vinita-gupta",
+   "isDemo": false,
+   "name": "Dr. Vinita Gupta",
+   "title": "Obstetrics and Gynaecology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "gynaecology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MS (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "DNB (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
+  },
+  {
+   "id": "d-sumedha-gargy",
+   "slug": "dr-sumedha-gargy",
+   "isDemo": false,
+   "name": "Dr. Sumedha Gargy",
+   "title": "Gynaecological Oncology, Santevita Hospital",
+   "gender": null,
+   "photo": null,
+   "bio": null,
+   "specialtyId": "oncology",
+   "subspecialtyIds": [],
+   "qualifications": [
+    {
+     "degree": "MBBS",
+     "institution": null,
+     "country": "India",
+     "year": null
+    },
+    {
+     "degree": "MD (Obstetrics and Gynaecology)",
+     "institution": null,
+     "country": "India",
+     "year": null
+    }
+   ],
+   "training": [],
+   "positions": [],
+   "experienceYears": null,
+   "experienceBasis": "unverified",
+   "memberships": [],
+   "teaching": [],
+   "clinicalInterests": [],
+   "conditions": [],
+   "procedures": [],
+   "consultation": {
+    "types": [
+     "in-person"
+    ],
+    "languages": [],
+    "fee": null
+   },
+   "hospitalIds": [
+    "h-osm-w287215672"
+   ],
+   "locations": [
+    {
+     "label": "Santevita Hospital",
+     "hospitalId": "h-osm-w287215672",
+     "address": null,
+     "cityId": "jh-ranchi",
+     "countryId": "india",
+     "primary": true
+    }
+   ],
+   "awards": [],
+   "publications": [],
+   "conferences": [],
+   "registrations": [],
+   "verification": {
+    "status": "unverified",
+    "verifiedAt": null,
+    "method": null,
+    "notes": "Listed from the institution's own published faculty page. Not yet checked against the medical council register by mydoctar."
+   },
+   "sources": [
+    {
+     "sourceId": "src-official-sites",
+     "url": "https://www.santevitahospital.com/find-doctor",
+     "retrievedAt": "2027-01-02",
+     "note": "Santevita Hospital: official Find a Doctor pages"
+    }
+   ],
+   "imageSource": null,
+   "updatedAt": "2027-01-02",
+   "partition": "jharkhand"
   }
  ]
 }

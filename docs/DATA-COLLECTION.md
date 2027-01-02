@@ -61,5 +61,7 @@ Look each doctor up on the National Medical Commission Indian Medical Register a
 | Asian Hospital Dhanbad, find-a-doctor and profile pages | 23 | Qualifications from each profile; radiology and pathology left out |
 | Alkari Devi Hospital, Dhanbad, doctors page | 3 | Dr. Santosh Kumar (general surgery) held back: also on the Patliputra list, identity unconfirmed |
 | Koderma district portal, Sadar Hospital staff list | 22 | Posts only, no qualifications; date of the list not shown |
+| Manipal Hospitals Ranchi, official doctors list (5 pages) | 34 | Qualifications published. Emergency, transfusion, radiology and microbiology staff left out; Dr. Dhananjay Kumar and Dr. Shekhar Swaroop held back as possible duplicates |
+| Santevita Hospital Ranchi, Find a Doctor and profile pages | 35 | Qualifications from each profile; clinical psychologist left out; Dr. Pawan Kumar held back as a possible duplicate |
 
 To add a hospital: copy `scripts/collect/paras-ranchi.mjs`, change the source and rows, run it, then `npx tsx scripts/import-doctors.ts <csv> jharkhand`. Check the site's robots.txt and terms first. Do not use Practo, Justdial, Google Maps or similar aggregators.

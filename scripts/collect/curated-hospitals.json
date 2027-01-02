@@ -84,6 +84,20 @@
         "note": "Official website, doctors page",
         "retrievedAt": "2026-12-26"
       }
+    },
+    {
+      "slug": "manipal-hospitals-ranchi",
+      "name": "Manipal Hospitals",
+      "category": "hospital",
+      "city": "Ranchi",
+      "address": "Ranchi",
+      "website": "https://www.manipalhospitals.com/ranchi/",
+      "overview": "Manipal Hospitals, Ranchi is a hospital in Ranchi, Jharkhand. Doctor names, roles and qualifications on mydoctar come from the hospital's own website and have not been independently verified.",
+      "source": {
+        "url": "https://www.manipalhospitals.com/ranchi/doctors-list/",
+        "note": "Official website, doctors list",
+        "retrievedAt": "2027-01-02"
+      }
     }
   ]
 }

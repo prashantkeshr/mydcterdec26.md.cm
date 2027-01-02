@@ -163,7 +163,7 @@ export function searchDoctors(query: string, filters: Filters, sort: Sort, ctx: 
   results.sort((a, b) =>
     sort === 'experience' ? (b.doc.experienceYears ?? -1) - (a.doc.experienceYears ?? -1)
     : sort === 'name' ? a.doc.name.localeCompare(b.doc.name)
-    : b.score - a.score || (b.doc.experienceYears ?? 0) - (a.doc.experienceYears ?? 0) || a.doc.name.localeCompare(b.doc.name))
+    : b.score - a.score || Number(!!a.doc.isDemo) - Number(!!b.doc.isDemo) || (b.doc.experienceYears ?? 0) - (a.doc.experienceYears ?? 0) || a.doc.name.localeCompare(b.doc.name))
   return { results, interpretation: interp }
 }
 
